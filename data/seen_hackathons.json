@@ -4165,5 +4165,14 @@
     "last_notified": "2026-11-28T05:44:29.734922+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1832268": {
+    "title": "NullOrigin: Beyond the Earth CTF | CyberHX International Space Cybersecurity Challenge 2027",
+    "url": "https://unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-cybersecurity-challenge-2027-cyber-hx-1832268",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-11-28T21:58:13.641916+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

@@ -9,12 +9,13 @@
 
 An autonomous intelligence monitor and opportunity radar designed specifically for **developers, students, and hackathon competitors in Nagpur & Vidarbha**. 
 
-It continuously scans **Unstop (Dare2Compete)**, **Devfolio**, **Devpost**, **HackerEarth**, **Major League Hacking (MLH)**, and regional college tech portals, scores each event with a weighted algorithm favoring **Nagpur regional venues**, **Solo eligibility**, and **AI/Software tracks**, and dispatches alerts via **GitHub Issues (zero external API keys needed)**, **Discord**, **Telegram**, and **SMTP Email**.
+It continuously scans **Unstop (Dare2Compete)**, **Devfolio**, **Devpost**, **HackerEarth**, **Major League Hacking (MLH)**, and regional college tech portals, scores each event with a weighted algorithm favoring **Nagpur regional venues**, **Solo eligibility**, and **AI/Software tracks**, and publishes matches to a live **JSON Feed (`docs/hackathons.json`)**, **Web Dashboard**, **Discord**, **Telegram**, and **SMTP Email**.
 
 ---
 
-## 🌐 Live Web App & Dashboard
+## 🌐 Live Web App, JSON Feed & Dashboard
 - 🚀 **Interactive Web Application:** 👉 **[https://pranavdeshmukhhh.github.io/HackRadar-AI/](https://pranavdeshmukhhh.github.io/HackRadar-AI/)** *(Instant search, Nagpur & Solo filters, countdown timers, and direct apply buttons)*
+- 📡 **Live JSON Feed:** 👉 **[`docs/hackathons.json`](https://pranavdeshmukhhh.github.io/HackRadar-AI/hackathons.json)** *(Structured JSON feed updated on every monitor run)*
 - 📄 **Markdown Leaderboard:** 👉 **[View HACKATHONS.md](HACKATHONS.md)**
 
 ---
@@ -68,27 +69,22 @@ Each event is evaluated against customizable weights configured in [`config.yaml
 
 ---
 
-## 🔔 Zero-Config & Multi-Channel Alerts
+## 🔔 Multi-Channel Alerts & JSON Feed
 
-### 1. GitHub Issues (Zero External Keys Needed)
-Whenever a new qualifying hackathon is detected, the GitHub Actions runner automatically opens a formatted GitHub Issue labeled:
-- `hackathon-alert`
-- `solo-friendly` (if solo permitted)
-- `nagpur-local` (if Nagpur venue)
+### 1. Live JSON Feed & Dashboard (`docs/hackathons.json`, `HACKATHONS.md`)
+Every run automatically publishes the latest qualified hackathons to [`docs/hackathons.json`](docs/hackathons.json) (hosted on GitHub Pages at `https://pranavdeshmukhhh.github.io/HackRadar-AI/hackathons.json`) and regenerates the Markdown leaderboard in [`HACKATHONS.md`](HACKATHONS.md).
 
-> **💡 Why this is great:** Anyone watching the repository automatically receives native GitHub push notifications on mobile and email alerts without setting up external bot keys!
-
-### 2. Live Repository Dashboard (`HACKATHONS.md`)
-Every run automatically generates and commits an updated Markdown table and card breakdown back to the repository.
-
-### 3. Discord Webhook (Optional)
+### 2. Discord Webhook
 Sends rich embeds with custom color accents (Gold for Nagpur, Purple for Solo/AI) to your team Discord channel.
 
-### 4. Telegram Bot (Optional)
+### 3. Telegram Bot
 Dispatches immediate alerts with direct register links to your Telegram group or personal chat.
 
-### 5. SMTP Email Alerts (Optional)
+### 4. SMTP Email Alerts (Optional)
 Dispatches formatted HTML emails via Gmail App Passwords, SendGrid, or AWS SES.
+
+### 5. GitHub Issues (Disabled by Default)
+Automated GitHub Issue creation (`notifiers.github_issues.enabled: false` in [`config.yaml`](config.yaml)) is turned off by default to keep the repository issue tracker clean. Historical bot alerts are archived under the `bot-archive` label.
 
 ---
 

@@ -128,7 +128,8 @@ scrapers:
 
 notifiers:
   github_issues:
-    enabled: true
+    # Disabled by default to avoid issue tracker spam; alerts go to docs/hackathons.json, Discord, Telegram, and SMTP.
+    enabled: false
     labels:
       - "hackathon-alert"
       - "nagpur-monitor"

@@ -4174,5 +4174,32 @@
     "last_notified": "2026-11-28T21:58:13.641916+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1832178": {
+    "title": "BuildWithBold India 2026 - National Hackathon",
+    "url": "https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-11-29T11:17:43.555745+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1825414": {
+    "title": "HackxCraft – A 6 hour coding challenge",
+    "url": "https://unstop.com/hackathons/hackxcraft-6-house-house-based-coding-challenge-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1825414",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-11-29T11:17:43.555745+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:31794": {
+    "title": "Code for Change",
+    "url": "https://code-for-change-global.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-11-29T11:17:43.555745+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

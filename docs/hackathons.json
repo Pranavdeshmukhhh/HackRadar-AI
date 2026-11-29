@@ -33,7 +33,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:56.454355+00:00"
+    "discovered_at": "2026-11-29T11:17:43.425014+00:00"
   },
   {
     "id": "unstop:1820854",
@@ -73,7 +73,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.294327+00:00"
+    "discovered_at": "2026-11-29T11:17:36.186257+00:00"
   },
   {
     "id": "unstop:1820851",
@@ -110,7 +110,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.293793+00:00"
+    "discovered_at": "2026-11-29T11:17:36.185694+00:00"
   },
   {
     "id": "unstop:1820895",
@@ -149,7 +149,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.294025+00:00"
+    "discovered_at": "2026-11-29T11:17:36.185945+00:00"
   },
   {
     "id": "unstop:1820868",
@@ -184,14 +184,50 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.294149+00:00"
+    "discovered_at": "2026-11-29T11:17:36.186070+00:00"
+  },
+  {
+    "id": "college:mindsparkorg",
+    "source": "CollegePortal",
+    "title": "MindSpark '26 | 20th Edition Annual National Technical Festival | COEP Tech",
+    "url": "https://mind-spark.org",
+    "description": "College hackathon detected at mind-spark.org. Check official portal for rules and registration.",
+    "organizer": "mind-spark.org",
+    "venue": "mind-spark.org",
+    "mode": "In-Person",
+    "city": null,
+    "state": null,
+    "country": null,
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "min_team_size": 1,
+    "max_team_size": 4,
+    "solo_allowed": true,
+    "eligibility": "College and Engineering Students",
+    "prize_pool": "Prizes & Cash Awards",
+    "tracks": [
+      "Software",
+      "Web Development",
+      "AI/ML"
+    ],
+    "score": 85,
+    "matched_reasons": [
+      "🏢 **Maharashtra Proximity** (+25 pts) [Coep]",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, ML, Web Development]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": true,
+    "is_active": true,
+    "discovered_at": "2026-11-29T11:17:43.306912+00:00"
   },
   {
     "id": "unstop:1829639",
     "source": "Unstop",
-    "title": "Novatrix 2026",
+    "title": "NOVATRIX 2026 | Open Innovation Hackathon",
     "url": "https://unstop.com/hackathons/novatrix-2026-altairx-tech-1829639",
-    "description": "Your Ideas. Your Innovation. Your Future. Welcome to NOVATRIX 2026 , an Open Innovation Hackathon organized by AltairX Tech . NOVATRIX provides a platform for creative thinkers, developers, and aspiring innovators to transform their ideas into impactful solutions. Participants are free to explore any domain, identify real-world challenges, and build innovative solutions using technology and creativity. Event Details: Event: NOVATRIX 2026 Organizer: AltairX Tech Mode: Online Participation: Individual Type: Open Innovation Hackathon Innovation Domains: Participants can build projects in any domain, including: Artificial Intelligence and Machine Learning Web and Mobile App Development FinTech and Business Solutions Healthcare and Education Cybersecurity and Blockchain IoT and Hardware Innovation Sustainability and Social Impact Any other innovative domain of choice Rules and Guidelines: Projects must be original and developed during the official hackathon period. Participants may explore ideas and identify problem statements beforehand, but project development must begin only after the hackathon starts. Previously completed projects and plagiarism are strictly prohibited. Participants must follow the submission guidelines and deadlines. All submissions must include the required project details and supporting materials. Organizers reserve the right to disqualify entries that violate the rules. Evaluation Criteria: Projects will be evaluated based on: Innovation and Creativity Problem Relevance Technical Implementation Feasibility Overall Impact Recognition: Participants will receive an Excellence Certificate and an opportunity to be featured on AltairX Tech's official social media platforms . Ready to Innovate? Come with an idea. Build it within the challenge. Make an impact. Join NOVATRIX 2026 and turn your imagination into innovation!",
+    "description": "Your Ideas. Your Innovation. Your Future. Welcome to NOVATRIX 2026 , an Open Innovation Hackathon organized by AltairX Tech . NOVATRIX provides a platform for creative thinkers, developers, and aspiring innovators to transform their ideas into impactful solutions. Participants are free to explore any domain, identify real-world challenges, and build innovative solutions using technology and creativity. Event Details: Organizer: AltairX Tech Mode: Online Participation: Individual Type: Open Innovation Hackathon Innovation Domains: Participants can build projects in any domain, including: Artificial Intelligence and Machine Learning Web and Mobile App Development FinTech and Business Solutions Healthcare and Education Cybersecurity and Blockchain IoT and Hardware Innovation Sustainability and Social Impact Any other innovative domain of choice Rules and Guidelines: Projects must be original and developed during the official hackathon period. Participants may explore ideas and identify problem statements beforehand, but project development must begin only after the hackathon starts. Previously completed projects and plagiarism are strictly prohibited. Participants must follow the submission guidelines and deadlines. All submissions must include the required project details and supporting materials. Organizers reserve the right to disqualify entries that violate the rules. Evaluation Criteria: Projects will be evaluated based on: Innovation and Creativity Problem Relevance Technical Implementation Feasibility Overall Impact Recognition: Participants will receive an Excellence Certificate and an opportunity to be featured on AltairX Tech's official social media platforms . Ready to Innovate? Come with an idea. Build it within the challenge. Make an impact.",
     "organizer": "AltairX Tech",
     "venue": "Online",
     "mode": "Online",
@@ -220,7 +256,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.406492+00:00"
+    "discovered_at": "2026-11-29T11:17:34.491560+00:00"
   },
   {
     "id": "unstop:1812323",
@@ -261,7 +297,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.292435+00:00"
+    "discovered_at": "2026-11-29T11:17:36.184362+00:00"
   },
   {
     "id": "unstop:1824377",
@@ -301,7 +337,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.294439+00:00"
+    "discovered_at": "2026-11-29T11:17:36.186368+00:00"
   },
   {
     "id": "unstop:1830923",
@@ -337,7 +373,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.405895+00:00"
+    "discovered_at": "2026-11-29T11:17:34.490991+00:00"
   },
   {
     "id": "unstop:1823739",
@@ -374,7 +410,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.294738+00:00"
+    "discovered_at": "2026-11-29T11:17:36.186655+00:00"
   },
   {
     "id": "unstop:1826250",
@@ -416,7 +452,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.293158+00:00"
+    "discovered_at": "2026-11-29T11:17:36.185070+00:00"
   },
   {
     "id": "unstop:1826157",
@@ -454,7 +490,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.293340+00:00"
+    "discovered_at": "2026-11-29T11:17:36.185247+00:00"
   },
   {
     "id": "unstop:1825506",
@@ -488,7 +524,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.293480+00:00"
+    "discovered_at": "2026-11-29T11:17:36.185374+00:00"
   },
   {
     "id": "unstop:1829467",
@@ -522,14 +558,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.406050+00:00"
+    "discovered_at": "2026-11-29T11:17:34.491143+00:00"
   },
   {
     "id": "unstop:1828890",
     "source": "Unstop",
     "title": "Agentic AI Hackathon 2026",
     "url": "https://unstop.com/hackathons/agentic-ai-hackathon-2026-proton-solutions-1828890",
-    "description": "Welcome to Agentic AI Hackathon 2026, an online innovation challenge organized by Proton Solutions. Artificial Intelligence is evolving beyond traditional chatbots and automation tools. Agentic AI introduces a new generation of intelligent systems capable of understanding goals, planning actions, making decisions, using tools, and executing complex tasks with minimal human intervention. This hackathon invites students, developers, researchers, and technology enthusiasts to explore the possibilities of autonomous AI agents and multi-agent systems. Participants are challenged to identify real-world problems and develop innovative Agentic AI solutions that demonstrate intelligence, autonomy, collaboration, and practical impact. Whether you are an individual innovator or part of a team, this is your opportunity to experiment with emerging AI technologies, showcase your technical skills, and transform your ideas into working solutions. Build intelligent agents. Automate possibilities. Shape the future. Organized by : Proton Solutions Event Format : Online Participation : Individual and Team",
+    "description": "All That You Need to Know About Agentic AI Hackathon 2026 Welcome to Agentic AI Hackathon 2026, an online innovation challenge organized by Proton Solutions. Artificial Intelligence is evolving beyond traditional chatbots and automation tools. Agentic AI introduces a new generation of intelligent systems capable of understanding goals, planning actions, making decisions, using tools, and executing complex tasks with minimal human intervention. This hackathon invites students, developers, researchers, and technology enthusiasts to explore the possibilities of autonomous AI agents and multi-agent systems. Participants are challenged to identify real-world problems and develop innovative Agentic AI solutions that demonstrate intelligence, autonomy, collaboration, and practical impact. Whether you are an individual innovator or part of a team, this is your opportunity to experiment with emerging AI technologies, showcase your technical skills, and transform your ideas into working solutions. Important Registration Update Once the registration period ends, participants will receive an email notification regarding their status for the next round. Please ensure that you provide a valid email address during registration and regularly check your inbox and spam folder for updates. Build intelligent agents. Automate possibilities. Shape the future. Event Details - Organized by: Proton Solutions - Event Format: Online - Participation: Individual and Team",
     "organizer": "Proton Solutions",
     "venue": "Online",
     "mode": "Online",
@@ -556,7 +592,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.407311+00:00"
+    "discovered_at": "2026-11-29T11:17:34.493047+00:00"
   },
   {
     "id": "unstop:1820502",
@@ -598,7 +634,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.293726+00:00"
+    "discovered_at": "2026-11-29T11:17:36.185627+00:00"
   },
   {
     "id": "unstop:1828678",
@@ -635,7 +671,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.407271+00:00"
+    "discovered_at": "2026-11-29T11:17:34.492994+00:00"
   },
   {
     "id": "unstop:1829921",
@@ -669,7 +705,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.406367+00:00"
+    "discovered_at": "2026-11-29T11:17:34.491456+00:00"
   },
   {
     "id": "unstop:1817824",
@@ -710,7 +746,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.406679+00:00"
+    "discovered_at": "2026-11-29T11:17:34.491745+00:00"
   },
   {
     "id": "unstop:1829674",
@@ -744,7 +780,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.406545+00:00"
+    "discovered_at": "2026-11-29T11:17:34.491612+00:00"
   },
   {
     "id": "unstop:1825938",
@@ -782,7 +818,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.292633+00:00"
+    "discovered_at": "2026-11-29T11:17:36.184545+00:00"
   },
   {
     "id": "unstop:1824394",
@@ -816,7 +852,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.293860+00:00"
+    "discovered_at": "2026-11-29T11:17:36.185759+00:00"
   },
   {
     "id": "unstop:1823604",
@@ -850,41 +886,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.293536+00:00"
-  },
-  {
-    "id": "unstop:1820870",
-    "source": "Unstop",
-    "title": "AWS Winter League 2026",
-    "url": "https://unstop.com/hackathons/aws-winter-league-2026-rajiv-gandhi-university-of-knowledge-technologies-rgukt-nuzvid-1820870",
-    "description": "Overview Learn. Build. Compete. Win. Three Challenges. One League. Endless Possibilities. Welcome to AWS Winter League 2026 , a multi-stage technology competition designed to encourage students and aspiring developers to explore cloud computing, build real-world applications, and showcase their technical and creative skills using Amazon Web Services (AWS). This league takes participants through three exciting challenges, starting with AWS Builder Center registration and student verification, progressing to professional community engagement on LinkedIn, and culminating in the Main Challenge &mdash; building a website using AWS services and sharing your project journey with the developer community. Whether you're beginning your cloud journey or already building applications, AWS Winter League is an opportunity to learn by doing, demonstrate your skills, connect with the builder community, and compete for exciting rewards. Total Prize Pool: $10,000 USD 100 Best Participants | Rewards Worth Up to $100 Each THE THREE CHALLENGES AWS Winter League 2026 consists of three stages. Each challenge has a specific opening date and submission deadline. Participants must complete the required activities within the announced timeline. Challenge 1: AWS Builder Center Registration &amp; Student Verification 1 December &ndash; 20 December 2026 Your first step into the AWS Builder Community! Get started by creating your AWS Builder ID, completing your student verification, and registering for AWS Winter League 2026. What you need to do: Visit AWS Builder Center. Sign in or create your free AWS Builder ID. Complete your student status verification through the available verification process. Fill out the official Challenge 1 registration form. Important: The registration form link and detailed instructions will be shared through the official communication channels. Challenge 2: LinkedIn Community Challenge 8 December &ndash; 20 December 2026 Share your AWS journey. Build your professional presence! Showcase your participation in AWS Winter League 2026 and your journey with AWS Builder Center through LinkedIn. What you need to do: Create a LinkedIn post highlighting your participation in AWS Winter League 2026 and your AWS Builder Center journey. Mention/tag the official AWS account as instructed in the challenge guidelines. Share your post publicly. Submit your LinkedIn post link through the official Challenge 2 submission form. Note: Detailed posting guidelines, tagging instructions, and the submission form will be shared before the challenge begins. Main Challenge: Build with AWS 15 December &ndash; 20 December 2026 Turn your ideas into real-world applications! This is the main technical challenge of AWS Winter League 2026. Participants will demonstrate their development skills by building a website or web application using AWS services. What you need to do: Build a functional website or web application using one or more AWS services. Implement AWS services meaningfully in your project. Document your project, including its concept, features, technology stack, and AWS services used. Publish a technical project article on AWS Builder Center. Submit your project and published article details according to the official Main Challenge submission guidelines. What can you build? Explore ideas across domains such as: Artificial Intelligence and Generative AI Cloud-powered web applications Serverless applications Data analytics and dashboards Automation and productivity tools Innovative solutions for real-world problems Creativity, meaningful AWS integration, functionality, and project documentation will be important aspects of the challenge. Note: Detailed evaluation criteria, submission instructions, and deadlines will be announced before the Main Challenge starts. Rewards Your skills, creativity, and participation could take you one step closer to exciting rewards! Total Prize Pool: $10,000 USD 100 Best Participants will be selected for rewards worth up to $100 USD per winner . The final reward distribution, winner selection process, and applicable terms will be communicated through the official event channels. Timeline Mark your calendars! Here is the complete AWS Winter League 2026 schedule. Challenge 1 &ndash; AWS Builder Center Registration Opening Date: 1 December 2026 Deadline: 20 December 2026 Challenge 2 &ndash; LinkedIn Community Challenge Opening Date: 8 December 2026 Deadline: 20 December 2026 Main Challenge &ndash; Build with AWS Opening Date: 15 December 2026 Deadline: 20 December 2026 Winners Announcement Date: 25 December 2026 All challenge submissions must be completed by 20 December 2026. Winners will be announced on 25 December 2026 through the official communication channels. GET STARTED WITH AWS BUILDER CENTER AWS Builder Center is a community platform where developers can learn, build, share knowledge, and connect with fellow builders. By joining AWS Builder Center, you can: Explore learning resources on cloud computing, Generative AI, and emerging technologies. Participate in hands-on learning experiences and community activities. Publish technical articles and share your projects. Connect with AWS experts, community builders, and fellow developers. Explore student-focused benefits and opportunities, subject to eligibility and applicable terms. Instructions Complete each challenge within its respective timeline. Follow the official instructions and submission guidelines for every stage. Use your own AWS Builder ID and provide accurate registration information. Submit genuine work and original project content. Keep your LinkedIn post and AWS Builder Center article accessible for verification. Only eligible and verified submissions will be considered for evaluation. Detailed challenge instructions, submission forms, and evaluation criteria will be shared through official communication channels. Rewards are subject to the final selection process, verification, and applicable terms and conditions. YOUR WINTER. YOUR IDEAS. YOUR BUILD. Don't just learn about cloud technology &mdash; build something with it. Take on all three challenges, explore the AWS ecosystem, showcase your creativity, and compete with builders from across the community. AWS WINTER LEAGUE 2026 Learn. Build. Compete. Win. Your cloud-building journey starts here!",
-    "organizer": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-11-20T00:00:00+05:30",
-    "end_date": "2026-12-25T23:59:00+05:30",
-    "registration_deadline": "2026-12-20T23:59:00+05:30",
-    "min_team_size": 1,
-    "max_team_size": 1,
-    "solo_allowed": true,
-    "eligibility": "Open to college students & coders",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "All"
-    ],
-    "score": 75,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, Artificial Intelligence, Generative Ai]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.295226+00:00"
+    "discovered_at": "2026-11-29T11:17:36.185430+00:00"
   },
   {
     "id": "unstop:1826567",
@@ -921,7 +923,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.293004+00:00"
+    "discovered_at": "2026-11-29T11:17:36.184919+00:00"
   },
   {
     "id": "unstop:1821473",
@@ -961,7 +963,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.293400+00:00"
+    "discovered_at": "2026-11-29T11:17:36.185305+00:00"
   },
   {
     "id": "unstop:1827866",
@@ -998,45 +1000,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.291931+00:00"
-  },
-  {
-    "id": "unstop:1821912",
-    "source": "Unstop",
-    "title": "Claude Build Challenge 2026",
-    "url": "https://unstop.com/hackathons/claude-build-challenge-2026-sage-university-bhopal-1821912",
-    "description": "Overview Put your AI knowledge to the test! Claude Build Challenge 2026 is a fast-paced online quiz designed for students, developers, and tech enthusiasts to showcase their understanding of Claude AI, generative AI fundamentals, and prompt engineering. About the Quiz This challenge is a straightforward, knowledge-based competition focused on speed and accuracy. Whether you are just getting started with AI or actively exploring large language models, this quiz is a great way to benchmark your skills and earn recognition. Quiz Format &amp; Details Mode: Online (hosted on Unstop) Participation: Individual (Solo) Format: Multiple Choice Questions (MCQs) Eligibility: Open to all undergraduate/postgraduate students and tech enthusiasts. Rules &amp; Guidelines All participants must complete the quiz within the given time window. Each question carries equal weightage, with no negative marking (update if applicable). Tie-Breaker: In case of a tie in scores, the participant who finishes in less time will be ranked higher. Participants can only attempt the quiz once; multiple entries will lead to disqualification. The decision of the organizing team will be final and binding. Rewards &amp; Certificates Winners: Winner Certificates Participation: Verified Participation Certificates for all participants who successfully complete the quiz.",
-    "organizer": "SAGE University Bhopal",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-11-21T00:00:00+05:30",
-    "end_date": "2026-12-25T23:59:00+05:30",
-    "registration_deadline": "2026-12-25T23:59:00+05:30",
-    "min_team_size": 1,
-    "max_team_size": 1,
-    "solo_allowed": true,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate",
-      "Management",
-      "Arts, Commerce, Sciences & Others"
-    ],
-    "score": 75,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, Generative Ai]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.294995+00:00"
+    "discovered_at": "2026-11-29T11:17:36.183848+00:00"
   },
   {
     "id": "unstop:1826867",
@@ -1070,7 +1034,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.407754+00:00"
+    "discovered_at": "2026-11-29T11:17:34.493152+00:00"
   },
   {
     "id": "unstop:1830705",
@@ -1107,7 +1071,45 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.404923+00:00"
+    "discovered_at": "2026-11-29T11:17:34.490811+00:00"
+  },
+  {
+    "id": "unstop:1832178",
+    "source": "Unstop",
+    "title": "BuildWithBold India 2026 - National Hackathon",
+    "url": "https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
+    "description": "Join the official group for information and updates :&nbsp; https://chat.whatsapp.com/EhfDsGraPmz76lQtOaP0se About: Top three teams: Paid internship opportunities Top three teams&nbsp; prize pool: Rs 30,000 Every participant: One complimentary .xyz domain and .cv domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Every eligible participant: Verifiable digital certificate Rewards: 100+ recipients across the hackathon No. of Rounds: 3 Hackathon Dates: 29 December 2026 &ndash; 7th January 2027 Mode: Completely online Team size: 1-4 members Registration Fee: Free Tracks: Agentic AI, Full-Stack Product Engineering A participant must complete the hackathon and make a valid final submission to receive a verifiable digital certificate. Registration alone will not qualify a participant for a certificate. PPOs and partner benefits are subject to eligibility requirements, availability, and the respective partner&rsquo;s selection process. Rules Participants must submit original work within the deadline and follow all event guidelines. Plagiarism, false information, or multiple submissions may result in disqualification. Eligibility Open to students, developers, designers, and technology enthusiasts across India. Participants may join individually or form a team according to the event&rsquo;s permitted team size. Process Register for the event, join the official communication group, and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage.",
+    "organizer": "BuildX",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-11-27T18:30:00+05:30",
+    "end_date": "2027-01-07T10:00:42+05:30",
+    "registration_deadline": "2026-12-28T18:29:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 4,
+    "solo_allowed": true,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Arts, Commerce, Sciences & Others"
+    ],
+    "score": 75,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, Agentic Ai]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-11-29T11:17:34.490118+00:00"
   },
   {
     "id": "unstop:1828645",
@@ -1141,7 +1143,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.406238+00:00"
+    "discovered_at": "2026-11-29T11:17:34.491330+00:00"
   },
   {
     "id": "unstop:1827472",
@@ -1175,7 +1177,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.292009+00:00"
+    "discovered_at": "2026-11-29T11:17:36.183936+00:00"
   },
   {
     "id": "unstop:1826401",
@@ -1213,7 +1215,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.292949+00:00"
+    "discovered_at": "2026-11-29T11:17:36.184853+00:00"
   },
   {
     "id": "unstop:1832268",
@@ -1247,7 +1249,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.404829+00:00"
+    "discovered_at": "2026-11-29T11:17:34.490197+00:00"
   },
   {
     "id": "hackerearth:contextcon-remember-everything",
@@ -1283,7 +1285,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.940642+00:00"
+    "discovered_at": "2026-11-29T11:17:41.750941+00:00"
   },
   {
     "id": "devpost:30740",
@@ -1319,7 +1321,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.156433+00:00"
+    "discovered_at": "2026-11-29T11:17:40.863453+00:00"
   },
   {
     "id": "devpost:30764",
@@ -1355,14 +1357,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.274488+00:00"
+    "discovered_at": "2026-11-29T11:17:40.986588+00:00"
   },
   {
     "id": "devpost:31787",
     "source": "Devpost",
     "title": "GenHacks",
     "url": "https://genhacks-open.devpost.com/",
-    "description": "Devpost hackathon. 28 days left",
+    "description": "Devpost hackathon. 27 days left",
     "organizer": "Shail & Sharaf",
     "venue": "Online",
     "mode": "Online",
@@ -1391,14 +1393,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.156490+00:00"
+    "discovered_at": "2026-11-29T11:17:40.863472+00:00"
   },
   {
     "id": "devpost:31642",
     "source": "Devpost",
     "title": "AWS MSP AI Hackathon",
     "url": "https://aws-agentic-msp.devpost.com/",
-    "description": "Devpost hackathon. 13 days left",
+    "description": "Devpost hackathon. 12 days left",
     "organizer": "AWS",
     "venue": "Online",
     "mode": "Online",
@@ -1427,14 +1429,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.034476+00:00"
+    "discovered_at": "2026-11-29T11:17:40.863416+00:00"
   },
   {
     "id": "devpost:31083",
     "source": "Devpost",
     "title": "QNX Global Hackathon",
     "url": "https://qnx.devpost.com/",
-    "description": "Devpost hackathon. 17 days left",
+    "description": "Devpost hackathon. 16 days left",
     "organizer": "QNX",
     "venue": "Online",
     "mode": "Online",
@@ -1463,7 +1465,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.034433+00:00"
+    "discovered_at": "2026-11-29T11:17:40.747455+00:00"
   },
   {
     "id": "devpost:32009",
@@ -1499,14 +1501,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.274501+00:00"
+    "discovered_at": "2026-11-29T11:17:40.986602+00:00"
   },
   {
     "id": "devpost:31480",
     "source": "Devpost",
     "title": "AI Agents for Founders Challenge — HETIC 2026",
     "url": "https://ai-agents-founders-hetic-26.devpost.com/",
-    "description": "Devpost hackathon. 20 days left",
+    "description": "Devpost hackathon. 19 days left",
     "organizer": "HETIC",
     "venue": "Online",
     "mode": "Online",
@@ -1535,14 +1537,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.274471+00:00"
+    "discovered_at": "2026-11-29T11:17:40.986572+00:00"
   },
   {
     "id": "devpost:31972",
     "source": "Devpost",
     "title": "SLAY HACKS",
     "url": "https://slayy-hacks.devpost.com/",
-    "description": "Devpost hackathon. 9 days left",
+    "description": "Devpost hackathon. 8 days left",
     "organizer": "cite & slayy",
     "venue": "Online",
     "mode": "Online",
@@ -1571,14 +1573,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.156446+00:00"
+    "discovered_at": "2026-11-29T11:17:40.863460+00:00"
   },
   {
     "id": "devpost:31973",
     "source": "Devpost",
     "title": "Deck the Pixels",
     "url": "https://deckthepixels.devpost.com/",
-    "description": "Devpost hackathon. 9 days left",
+    "description": "Devpost hackathon. 8 days left",
     "organizer": "Google",
     "venue": "Online",
     "mode": "Online",
@@ -1607,14 +1609,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.034440+00:00"
+    "discovered_at": "2026-11-29T11:17:40.747461+00:00"
   },
   {
     "id": "devpost:32079",
     "source": "Devpost",
     "title": "Learn AR with SPECS",
     "url": "https://learn-specs.devpost.com/",
-    "description": "Devpost hackathon. 9 days left",
+    "description": "Devpost hackathon. 8 days left",
     "organizer": "Devpost",
     "venue": "Online",
     "mode": "Online",
@@ -1643,14 +1645,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.156419+00:00"
+    "discovered_at": "2026-11-29T11:17:40.863440+00:00"
   },
   {
     "id": "devpost:31808",
     "source": "Devpost",
     "title": "#BuildHybridAI 2026",
     "url": "https://firebasehybridaihackathon.devpost.com/",
-    "description": "Devpost hackathon. 2 days left",
+    "description": "Devpost hackathon. 1 day left",
     "organizer": "Google",
     "venue": "Online",
     "mode": "Online",
@@ -1679,7 +1681,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.034412+00:00"
+    "discovered_at": "2026-11-29T11:17:40.747433+00:00"
   },
   {
     "id": "devpost:32024",
@@ -1715,7 +1717,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.156427+00:00"
+    "discovered_at": "2026-11-29T11:17:40.863446+00:00"
   },
   {
     "id": "devpost:32026",
@@ -1751,7 +1753,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.034427+00:00"
+    "discovered_at": "2026-11-29T11:17:40.747448+00:00"
   },
   {
     "id": "devpost:31571",
@@ -1787,7 +1789,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.034446+00:00"
+    "discovered_at": "2026-11-29T11:17:40.747468+00:00"
   },
   {
     "id": "devpost:31886",
@@ -1823,14 +1825,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.156411+00:00"
+    "discovered_at": "2026-11-29T11:17:40.863432+00:00"
   },
   {
     "id": "devpost:31796",
     "source": "Devpost",
     "title": "SafeSpace Hacks - Judges Needed",
     "url": "https://safespace-hacks.devpost.com/",
-    "description": "Devpost hackathon. 11 days left",
+    "description": "Devpost hackathon. 10 days left",
     "organizer": "SafeSpace",
     "venue": "Online",
     "mode": "Online",
@@ -1859,14 +1861,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.274481+00:00"
+    "discovered_at": "2026-11-29T11:17:40.986581+00:00"
   },
   {
     "id": "devpost:31789",
     "source": "Devpost",
     "title": "STEM2Connect AI Hackathon",
     "url": "https://stem2connect-online-hackathon.devpost.com/",
-    "description": "Devpost hackathon. 1 day left",
+    "description": "Devpost hackathon. about 18 hours left",
     "organizer": "STEM2Connect",
     "venue": "Online",
     "mode": "Online",
@@ -1895,7 +1897,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.156499+00:00"
+    "discovered_at": "2026-11-29T11:17:40.863478+00:00"
   },
   {
     "id": "devpost:30789",
@@ -1931,14 +1933,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.156394+00:00"
+    "discovered_at": "2026-11-29T11:17:40.747474+00:00"
   },
   {
     "id": "devpost:31907",
     "source": "Devpost",
     "title": "Build Your First AI App",
     "url": "https://build-your-first-ai-app.devpost.com/",
-    "description": "Devpost hackathon. 11 days left",
+    "description": "Devpost hackathon. 10 days left",
     "organizer": "Yasir Insights",
     "venue": "Online",
     "mode": "Online",
@@ -1967,14 +1969,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.156439+00:00"
+    "discovered_at": "2026-11-29T11:17:40.863466+00:00"
   },
   {
     "id": "devpost:31572",
     "source": "Devpost",
     "title": "Codegeist 2026: Build with context. Ship with confidence.",
     "url": "https://codegeist2026.devpost.com/",
-    "description": "Devpost hackathon. 24 days left",
+    "description": "Devpost hackathon. 23 days left",
     "organizer": "Atlassian",
     "venue": "Online",
     "mode": "Online",
@@ -2003,14 +2005,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.034401+00:00"
+    "discovered_at": "2026-11-29T11:17:40.747422+00:00"
   },
   {
     "id": "devpost:31667",
     "source": "Devpost",
     "title": "Kiroween 2026",
     "url": "https://kiroween.devpost.com/",
-    "description": "Devpost hackathon. 6 days left",
+    "description": "Devpost hackathon. 5 days left",
     "organizer": "Kiro",
     "venue": "Online",
     "mode": "Online",
@@ -2039,7 +2041,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.034380+00:00"
+    "discovered_at": "2026-11-29T11:17:40.747398+00:00"
   },
   {
     "id": "unstop:1781454",
@@ -2078,7 +2080,40 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:51.701600+00:00"
+    "discovered_at": "2026-11-29T11:17:38.454672+00:00"
+  },
+  {
+    "id": "unstop:1825414",
+    "source": "Unstop",
+    "title": "HackxCraft – A 6 hour coding challenge",
+    "url": "https://unstop.com/hackathons/hackxcraft-6-house-house-based-coding-challenge-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1825414",
+    "description": "Overview &ldquo;Innovate. Build. Break Boundaries.&rdquo; E-Cell LNCTE presents HACKxCRAFT , a 6-house house-based coding challenge designed to bring together innovators, developers, and problem-solvers to transform ideas into impactful solutions. HACKxCRAFT is a two-round coding competition where participants first showcase their existing projects and compete for a place in their respective innovation houses. Shortlisted teams then face a common problem statement in an intense 6-hour on-campus coding challenge, where they must build a functional solution from scratch. Bring your ideas, demonstrate your coding skills, and prove your ability to innovate under pressure. Important Details: Team Size: Upto 6 Members Registration: No fixed limit on the number of teams. Competition Format: 2 Rounds Round 1: Existing Project Submission (PDF) Round 2: 6-Hour On-Campus Coding Challenge House Categories: 6 Innovation Houses Shortlisting: Top 6 teams from each house Finalists: 36 Teams (6 Houses &times; 6 Teams) Venue: LNCT Group of Colleges, Bhopal House Categories: HACKxCRAFT will feature six innovation houses representing different technology and innovation domains. SaaS House FinTech House AgriTech House Generative AI House Student Innovation House [Sixth House &ndash; To Be Announced] Important: Participants do not need to select or register under a specific house beforehand. House allocation will be done by the organizing team based on the domain and theme of the project submitted in Round 1. For example: A financial management or digital payment solution will be considered under FinTech. An agriculture-based technology solution will be considered under AgriTech. An AI-powered application will be considered under Generative AI. The organizing team will evaluate and assign each project to its most relevant house. Competition Structure: ROUND 1 &ndash; Project Showcase &amp; House Allocation: Participants must submit an existing project through a single PDF document containing complete information about their project. The PDF should include: Project Title Team Name and Details of All 6 Members Problem Statement / Problem Identification Proposed Solution Project Overview and Description Key Features and Functionalities Technology Stack Used Project Architecture or Workflow (if applicable) GitHub Repository Link (if available) Live Project / Deployment Link (if available) Demo Video Link (if available) Screenshots of the Working Project Submission Guidelines: Participants can submit an existing project based on any of the six house themes. The project must be submitted in a single PDF document. GitHub, live demo, and other relevant project links must be included in the PDF wherever available. Projects will be evaluated based on innovation, technical implementation, feasibility, and relevance to the respective house theme. The organizing team will assign each project to the appropriate house based on its domain. Participants do not need to select a house during registration. The top 6 teams from each house will qualify for Round 2. Selection: 36 teams in total (6 teams from each of the 6 houses) will qualify for the final round. ROUND 2 &ndash; HACKxCRAFT: The 6-Hour Coding Challenge: The 36 shortlisted teams will compete in an intensive 6-hour on-campus coding challenge at LNCT Group of Colleges, Bhopal. Problem Statement (PS): A common problem statement will be provided to all 36 shortlisted teams. The problem statement will be revealed instantly at the beginning of the final round. Every team will work on the same problem statement. Teams must develop their solutions collaboratively within the allotted 6 hours. Development Guidelines: Projects must be developed from scratch after the official announcement of the problem statement. Previously completed projects or pre-built solutions cannot be submitted as the final-round solution. Teams must develop a functional working prototype or Minimum Viable Product (MVP). Participants can use their technical skills and creativity to build the most effective solution within the given time. Final Round Submission Requirements: Every team must submit the following before the official deadline: Project Title and Team Details Problem Understanding and Proposed Solution Project Description Source Code / GitHub Repository Link Working Prototype or MVP Short Presentation (PPT) Demo Video or Screenshots (as backup, if required) Late submissions may attract penalties or disqualification. Judging Criteria (100 Marks): Innovation &amp; Creativity: 20 Marks Functionality &amp; Working Prototype: 25 Marks Technical Implementation: 20 Marks Problem-Solving Approach: 15 Marks UI/UX &amp; User Experience: 10 Marks Presentation &amp; Demonstration: 10 Marks Total: 100 Marks Rules &amp; Regulations: Each team must consist of exactly 6 members. There is no fixed registration limit on the number of teams. Participants can submit projects from any of the six house themes. House allocation will be decided by the organizing team based on the submitted project's domain. Each team must submit its project details in a single PDF document. Only the top 6 teams from each house will qualify for the final round. A total of 36 teams will participate in the final coding challenge. Finalist teams must retain their registered members. Any changes require prior approval from the organizers. All shortlisted teams will receive the same common problem statement at the beginning of Round 2. Final-round projects must be developed from scratch after the official problem statement announcement. Previously completed projects or pre-built solutions cannot be submitted as final-round projects. All submissions must be original. Plagiarism or violation of competition guidelines may result in disqualification. Teams must complete their submissions within the specified deadlines. Organizers reserve the right to disqualify teams violating the competition rules. The judges' decision will be final and binding. Be Ready to Innovate! Showcase what you have already built, earn your place among the best, and take on a completely new coding challenge. Build your team. Represent your house. Conquer the challenge. HACKxCRAFT &ndash; Where Ideas Meet Execution! IMPORTANT NOTE: If selected for the final round, participants will be required to pay an attendance fee (amount to be announced later) to secure their physical presence at the three-day event. The fee is solely for attending the event, and payment is mandatory",
+    "organizer": "LNCT Group of Colleges, Bhopal, Madhya Pradesh",
+    "venue": "offline",
+    "mode": "In-Person",
+    "city": null,
+    "state": "offline",
+    "country": null,
+    "start_date": "2026-11-24T00:00:00+05:30",
+    "end_date": "2026-12-24T17:01:00+05:30",
+    "registration_deadline": "2026-12-08T00:00:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 6,
+    "solo_allowed": true,
+    "eligibility": "Open to college students & coders",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "All"
+    ],
+    "score": 60,
+    "matched_reasons": [
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, Generative Ai]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-11-29T11:17:34.492579+00:00"
   },
   {
     "id": "unstop:1800622",
@@ -2117,44 +2152,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.407463+00:00"
-  },
-  {
-    "id": "unstop:1822884",
-    "source": "Unstop",
-    "title": "ELUCode - 9",
-    "url": "https://unstop.com/hackathons/elucode-9-edulinkup-1822884",
-    "description": "Overview: ELUCode is a fast-paced 2-hour competitive coding contest by EduLinkUp designed to challenge your problem-solving ability, algorithmic thinking, and coding speed. The contest brings together students and developers from across the community to compete on a set of carefully curated problems ranging from logical puzzles to algorithmic challenges. Participants will face multiple problems of varying difficulty levels, testing their understanding of data structures, algorithms, logic building, and efficient coding practices. Whether you are a beginner exploring competitive programming or an experienced coder looking to sharpen your skills, ELUCode provides a platform to learn, compete, and showcase your abilities. Top performers will be recognised through special achievement badges and certificates within the EduLinkUp ecosystem. Scoring: Each challenge carries a predefined score, based on its difficulty level. A participant&rsquo;s score for a challenge depends on the number of test cases successfully passed by their submission. Submissions are automatically evaluated against hidden and visible test cases to ensure correctness and efficiency. The overall leaderboard is determined by the total score obtained across all challenges. If two or more participants achieve the same score, the tie will be broken based on the sum of time of the first correct solution for all the problems. The participant who reaches the score earlier will rank higher.",
-    "organizer": "EduLinkUp",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-11-22T04:09:31+05:30",
-    "end_date": "2026-12-06T21:00:31+05:30",
-    "registration_deadline": "2026-12-06T21:00:31+05:30",
-    "min_team_size": 1,
-    "max_team_size": 1,
-    "solo_allowed": true,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate",
-      "Management",
-      "Arts, Commerce, Sciences & Others"
-    ],
-    "score": 50,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.295280+00:00"
+    "discovered_at": "2026-11-29T11:17:34.491952+00:00"
   },
   {
     "id": "unstop:1828497",
@@ -2187,7 +2185,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.407806+00:00"
+    "discovered_at": "2026-11-29T11:17:36.183682+00:00"
   },
   {
     "id": "unstop:1831784",
@@ -2220,7 +2218,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.405019+00:00"
+    "discovered_at": "2026-11-29T11:17:34.490907+00:00"
   },
   {
     "id": "devpost:31108",
@@ -2255,7 +2253,42 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.274495+00:00"
+    "discovered_at": "2026-11-29T11:17:40.986595+00:00"
+  },
+  {
+    "id": "devpost:31794",
+    "source": "Devpost",
+    "title": "Code for Change",
+    "url": "https://code-for-change-global.devpost.com/",
+    "description": "Devpost hackathon. 3 days left",
+    "organizer": "HackathonForEveryone",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": null,
+    "country": null,
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": "Nov 05 - Dec 01, 2026",
+    "min_team_size": 1,
+    "max_team_size": null,
+    "solo_allowed": true,
+    "eligibility": "Global Devpost Participants",
+    "prize_pool": "$ 200",
+    "tracks": [
+      "Beginner Friendly",
+      "Open Ended",
+      "Social Good"
+    ],
+    "score": 50,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-11-29T11:17:40.986622+00:00"
   },
   {
     "id": "devpost:31644",
@@ -2289,14 +2322,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.034420+00:00"
+    "discovered_at": "2026-11-29T11:17:40.747441+00:00"
   },
   {
     "id": "devpost:31773",
     "source": "Devpost",
     "title": "LaunchPad Hacks (580k In Prizes!)",
     "url": "https://launchpad-hacks.devpost.com/",
-    "description": "Devpost hackathon. 6 days left",
+    "description": "Devpost hackathon. 5 days left",
     "organizer": "Hack4TodayOrg",
     "venue": "Online",
     "mode": "Online",
@@ -2323,7 +2356,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.274433+00:00"
+    "discovered_at": "2026-11-29T11:17:40.986555+00:00"
   },
   {
     "id": "devpost:31795",
@@ -2358,14 +2391,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.274515+00:00"
+    "discovered_at": "2026-11-29T11:17:40.986615+00:00"
   },
   {
     "id": "devpost:31682",
     "source": "Devpost",
     "title": "CSC Winter Sparkathon",
     "url": "https://csc-winter-sparkathon.devpost.com/",
-    "description": "Devpost hackathon. 1 day left",
+    "description": "Devpost hackathon. about 21 hours left",
     "organizer": "The Webb Schools CSC",
     "venue": "Online",
     "mode": "Online",
@@ -2393,7 +2426,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:54.274508+00:00"
+    "discovered_at": "2026-11-29T11:17:40.986608+00:00"
   },
   {
     "id": "unstop:1746232",
@@ -2432,7 +2465,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:51.701793+00:00"
+    "discovered_at": "2026-11-29T11:17:38.454898+00:00"
   },
   {
     "id": "unstop:1746142",
@@ -2471,7 +2504,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:51.701880+00:00"
+    "discovered_at": "2026-11-29T11:17:38.454996+00:00"
   },
   {
     "id": "unstop:1746233",
@@ -2510,7 +2543,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:51.701965+00:00"
+    "discovered_at": "2026-11-29T11:17:38.455091+00:00"
   },
   {
     "id": "unstop:1746234",
@@ -2549,7 +2582,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:51.702051+00:00"
+    "discovered_at": "2026-11-29T11:17:38.455186+00:00"
   },
   {
     "id": "unstop:1823841",
@@ -2582,7 +2615,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.294682+00:00"
+    "discovered_at": "2026-11-29T11:17:36.186599+00:00"
   },
   {
     "id": "unstop:1798676",
@@ -2621,7 +2654,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.407226+00:00"
+    "discovered_at": "2026-11-29T11:17:34.492947+00:00"
   },
   {
     "id": "unstop:1828382",
@@ -2660,7 +2693,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.291867+00:00"
+    "discovered_at": "2026-11-29T11:17:36.183799+00:00"
   },
   {
     "id": "unstop:1831394",
@@ -2699,7 +2732,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.405116+00:00"
+    "discovered_at": "2026-11-29T11:17:34.490300+00:00"
   },
   {
     "id": "unstop:1831393",
@@ -2738,7 +2771,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.405207+00:00"
+    "discovered_at": "2026-11-29T11:17:34.490391+00:00"
   },
   {
     "id": "unstop:1831381",
@@ -2777,7 +2810,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.405297+00:00"
+    "discovered_at": "2026-11-29T11:17:34.490480+00:00"
   },
   {
     "id": "unstop:1831390",
@@ -2816,7 +2849,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.405387+00:00"
+    "discovered_at": "2026-11-29T11:17:34.490570+00:00"
   },
   {
     "id": "unstop:1831389",
@@ -2855,7 +2888,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:48.405510+00:00"
+    "discovered_at": "2026-11-29T11:17:34.490675+00:00"
   },
   {
     "id": "unstop:1823379",
@@ -2888,6 +2921,6 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-11-29T02:51:50.294939+00:00"
+    "discovered_at": "2026-11-29T11:17:36.186855+00:00"
   }
 ]

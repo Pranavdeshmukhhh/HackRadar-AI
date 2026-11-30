@@ -4219,5 +4219,23 @@
     "last_notified": "2026-11-30T10:51:55.473757+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "devpost:31994": {
+    "title": "AI OpenBuild",
+    "url": "https://ai-openbuild.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-11-30T23:51:10.852643+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1836060": {
+    "title": "Java Coding Assessment 01-12-2026",
+    "url": "https://unstop.com/hackathons/java-coding-assessment-01-12-2026-aditya-university-1836060",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-11-30T23:51:10.852643+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

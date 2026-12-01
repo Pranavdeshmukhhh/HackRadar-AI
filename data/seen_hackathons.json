@@ -4237,5 +4237,68 @@
     "last_notified": "2026-11-30T23:51:10.852643+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1837449": {
+    "title": "Zero-G Hacks — Free 72-Hour Online 3D CAD & Slicer Hackathon",
+    "url": "https://unstop.com/hackathons/zero-g-hacks-free-72-hour-online-3d-cad-slicer-hackathon-zero-g-hacks-1837449",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-01T13:24:35.700543+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1837448": {
+    "title": "Build Setu 2026: National Prototype & Ai Hackathon",
+    "url": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-01T13:24:35.700543+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:31960": {
+    "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+    "url": "https://ml-build-challenge-4.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-01T13:24:35.700543+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1837898": {
+    "title": "Webverse",
+    "url": "https://unstop.com/hackathons/webverse-vishwakarma-institute-of-technology-pune-1837898",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-01T13:24:35.700543+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1836830": {
+    "title": "Smart Mobility Innovation Challenge 2026",
+    "url": "https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-01T13:24:35.700543+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1837310": {
+    "title": "Bot Folio",
+    "url": "https://unstop.com/hackathons/bot-folio-indian-institute-of-management-iim-kozhikode-kochi-campus-1837310",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-01T13:24:35.700543+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1836681": {
+    "title": "GENESIS 6",
+    "url": "https://unstop.com/hackathons/genesis-6-army-institute-of-technologypune-1836681",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-01T13:24:35.700543+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

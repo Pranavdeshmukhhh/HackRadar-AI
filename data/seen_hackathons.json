@@ -4300,5 +4300,77 @@
     "last_notified": "2026-12-01T13:24:35.700543+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1836876": {
+    "title": "Odisha Energy Innovation Challenge & Hackathon 2027",
+    "url": "https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-02T12:07:40.882796+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1838869": {
+    "title": "Clone Hackathon",
+    "url": "https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-02T12:07:40.882796+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1839499": {
+    "title": "Winter Data Science Hackathon ",
+    "url": "https://unstop.com/hackathons/winter-data-science-hackathon-gradient-learnings-1839499",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-02T12:07:40.882796+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1839990": {
+    "title": "HackGround INDIA 2.0",
+    "url": "https://unstop.com/hackathons/hackground-india-20-techhybr-1839990",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-02T12:07:40.882796+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:31893": {
+    "title": "Twilio Voice AI Hackathon",
+    "url": "https://twilio.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-02T12:07:40.882796+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1839104": {
+    "title": "Aurelion 2.0 International AI Innovation Camp and Hackathon",
+    "url": "https://unstop.com/hackathons/aurelion-20-international-ai-innovation-camp-and-hackathon-karunya-institute-of-technology-and-sciences-kits--1839104",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-02T12:07:40.882796+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32060": {
+    "title": "Silicon Valley Buildathon",
+    "url": "https://silicon-valley-buildathon.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-02T12:07:40.882796+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1833609": {
+    "title": "Genisys",
+    "url": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-02T12:07:40.882796+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

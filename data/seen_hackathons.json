@@ -4372,5 +4372,86 @@
     "last_notified": "2026-12-02T12:07:40.882796+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1841214": {
+    "title": "Gemini AI Hackathon 2026",
+    "url": "https://unstop.com/hackathons/gemini-ai-hackathon-2026-anna-university-au-chennai-1841214",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-03T15:27:34.597474+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1836910": {
+    "title": "Protocol-03 National Level Hackathon",
+    "url": "https://unstop.com/hackathons/protocol-03-code-variant-1836910",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-03T15:27:34.597474+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1840412": {
+    "title": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents",
+    "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-03T15:27:34.597474+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1839918": {
+    "title": "HackTheFuture Hackathon",
+    "url": "https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-03T15:27:34.597474+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1841591": {
+    "title": "EchoVerse 2026",
+    "url": "https://unstop.com/hackathons/echoverse-2026-echo-engineers-1841591",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-03T15:27:34.597474+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1841367": {
+    "title": "Operation Blackout: Doomsday Protocol CTF",
+    "url": "https://unstop.com/hackathons/operation-blackout-doomsday-protocol-ctf-operation-blackout-doomsday-protocol-ctf-exoquest-1841367",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-03T15:27:34.597474+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1832285": {
+    "title": "DATAFORGE | E-Summit 27'",
+    "url": "https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-03T15:27:34.597474+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1841253": {
+    "title": "Winter of Code Social 2026",
+    "url": "https://unstop.com/hackathons/winter-of-code-social-2026-code-social-1841253",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-03T15:27:34.597474+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32231": {
+    "title": "Zyrelyx Global AI Hackathon",
+    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-03T15:27:34.597474+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

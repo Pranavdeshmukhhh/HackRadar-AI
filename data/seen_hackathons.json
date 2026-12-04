@@ -4462,5 +4462,14 @@
     "last_notified": "2026-12-04T08:48:46.269664+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1842625": {
+    "title": "TechFiesta'27",
+    "url": "https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-04T17:36:13.749197+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

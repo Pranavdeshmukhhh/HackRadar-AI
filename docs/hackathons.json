@@ -33,43 +33,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:46.011756+00:00"
-  },
-  {
-    "id": "college:mindsparkorg",
-    "source": "CollegePortal",
-    "title": "MindSpark '26 | 20th Edition Annual National Technical Festival | COEP Tech",
-    "url": "https://mind-spark.org",
-    "description": "College hackathon detected at mind-spark.org. Check official portal for rules and registration.",
-    "organizer": "mind-spark.org",
-    "venue": "mind-spark.org",
-    "mode": "In-Person",
-    "city": null,
-    "state": null,
-    "country": null,
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "min_team_size": 1,
-    "max_team_size": 4,
-    "solo_allowed": true,
-    "eligibility": "College and Engineering Students",
-    "prize_pool": "Prizes & Cash Awards",
-    "tracks": [
-      "Software",
-      "Web Development",
-      "AI/ML"
-    ],
-    "score": 85,
-    "matched_reasons": [
-      "🏢 **Maharashtra Proximity** (+25 pts) [Coep]",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, ML, Web Development]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": true,
-    "is_active": true,
-    "discovered_at": "2026-12-04T08:48:46.186902+00:00"
+    "discovered_at": "2026-12-04T17:36:08.484579+00:00"
   },
   {
     "id": "devpost:32042",
@@ -105,77 +69,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.309357+00:00"
-  },
-  {
-    "id": "unstop:1829467",
-    "source": "Unstop",
-    "title": "Infriqa Design. Build. Operate. Challenge",
-    "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
-    "description": "Infriqa: Design. Build. Operate. Challenge Build the Next Generation of AI Applications &mdash; From Architecture to Production Most hackathons stop at a prototype. At Infriqa &mdash; The Agentic Cloud for AI Applications &mdash; we challenge you to experience the complete engineering lifecycle: designing scalable architecture, building functional software, deploying it to the cloud, and operating it in production. Quick Overview Detail Information Challenge Window November 30 &ndash; December 20, 2026 Registration Deadline December 5, 2026, 11:59 PM IST Project Submission Deadline December 20, 2026, 11:59 PM IST Mode 100% Online (Virtual via Unstop) Team Size Individual or up to 5 members Eligibility Students, developers, AI/cloud engineers, and tech enthusiasts &nbsp; ️ Event Format &amp; Platforms This hackathon runs 100% online across two dedicated platforms: Registrations, Team Formation &amp; Submissions: Hosted directly on Unstop . All final deliverables (GitHub links, architecture diagrams, and demo videos) must be submitted via the Unstop portal. Cloud Development, Deployment &amp; Operations: Hosted on Infriqa . Official Announcements &amp; Support: Managed via Unstop announcements and email updates. Note: Ongoing challenges will be published based on user/team progress. How to Get Started (After Unstop Registration) Important: Your Unstop registration and Infriqa account are separate &mdash; you need both. Visit the Infriqa Hackathon Portal and review the Student Guidelines. Click Already registered . Sign up or log in to your Infriqa account. Open Infriqa Managed / Studio and start designing and building! What You Can Build Solve any real-world problem using AI. Popular tracks include: Agentic AI &amp; Multi-Agent Systems AI-Powered SaaS &amp; Developer Tools AI Workflow &amp; Process Automation AI Infrastructure, Cloud &amp; Data Engineering Timeline Phase Dates Focus &amp; Milestones Phase 1 Nov 30 &ndash; Dec 5, 2026 Registrations open until 5 Dec (11:59 PM IST) . Define your problem, design system architecture, and begin building on Infriqa. Phase 2 Dec 6 &ndash; Dec 20, 2026 Continue building, deploy to production, and demonstrate monitoring &amp; operational resilience. Final submission due 20 Dec (11:59 PM IST) . (Detailed Deploy/Operate instructions will be shared as you progress.) &nbsp; Required Deliverables (Submit on Unstop) To qualify for judging, your final submission must include: Problem &amp; Solution Overview: A clear problem statement and how your solution addresses it. System Architecture Diagrams: Visual breakdown of agents, APIs, data pipelines, and cloud infrastructure. Working Application: A functional build &mdash; not a static pitch or slide deck. Live Deployment: A working deployed application URL (or a recorded deployment demo if the URL isn't public yet) . Operational Evidence: Proof of operational diagnostics and performance/cost improvements. Public Source Code: A public GitHub repository link. Walkthrough Video: A demo covering your Design &rarr; Build &rarr; Operate journey, highlighting how Infriqa and other tools were used. ️ Judging Criteria: The Three Pillars Pillar Weightage What We Look For Design 25% Translating an idea into a scalable application and cloud architecture (agents, APIs, data pipelines, and infrastructure dependencies). Build 30% Turning architecture into working software using modern AI engineering, backend development, and repeatable CI/CD deployments. Operate 30% Production readiness: monitoring, diagnostics, cost/security optimization, and continuous app-to-infrastructure alignment. Innovation, Value &amp; Demo 15% 10% for real-world usefulness and originality; 5% for presentation clarity and walkthrough video quality. &nbsp; Prizes &amp; Perks 1st Prize: ₹3,000 cash + Official Certificate of Excellence &amp; Founder Recommendation + 1-on-1 mentorship with the Infriqa Architecture Team + Featured project spotlight + 3 months free access to all OpenAI models + 1 year free access to the Infriqa engineering tool. 2nd Prize: ₹2,000 cash + Official Certificate of Excellence + Featured project spotlight + Priority consideration for engineering internships + 3 months free access to all OpenAI models + 1 year free access to the Infriqa engineering tool. Internship Track: Top 10 eligible candidates will be fast-tracked for interviews for a paid internship (up to 6 months) with potential full-time conversion. Builder Bonus: Top 5 participants logging 15+ hours building and operating receive exclusive Infriqa diaries . ️ All Participants: Verifiable Certificate of Participation + 6 months free access to the Infriqa engineering tool + Infriqa stickers. Ready to Go Beyond Prototypes? Register on Unstop, then head straight to the Infriqa Hackathon Portal to start building. Platform Issues: Report an Issue Feedback: Share Feedback Direct Contact: support@infriqa.ai | +91 9667106414",
-    "organizer": "Infriqa",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-11-26T00:00:00+05:30",
-    "end_date": "2026-12-20T00:00:00+05:30",
-    "registration_deadline": "2026-12-05T00:00:00+05:30",
-    "min_team_size": 1,
-    "max_team_size": 5,
-    "solo_allowed": true,
-    "eligibility": "Open to college students & coders",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "All"
-    ],
-    "score": 75,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, Agentic Ai, Backend]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.627924+00:00"
-  },
-  {
-    "id": "unstop:1830923",
-    "source": "Unstop",
-    "title": "ActTrident AI Hackathon 2026",
-    "url": "https://unstop.com/hackathons/acttrident-ai-hackathon-2026-trident-shield-2026-acttrident-1830923",
-    "description": "Innovate. Build. Secure the Future. ActTrident invites passionate developers, students, AI enthusiasts and technology innovators to participate in the ActTrident AI Hackathon 2026 &mdash; an online innovation challenge designed to encourage the development of intelligent, secure and impactful technology solutions. Under the theme Building a Safer and Smarter Digital Future with AI , participants will explore emerging technologies and solve real-world challenges through artificial intelligence, cybersecurity, intelligent automation and digital trust. Innovation Tracks: AI-Powered Cybersecurity Secure Software Development Lifecycle (SDLC) Software Supply Chain Security &amp; Policy Enforcement Governance, Risk &amp; Compliance (GRC) Open Innovation Eligibility: Undergraduate and postgraduate students. Fresh graduates and aspiring technology professionals. Developers and AI enthusiasts. Individual participants or teams of up to four members. Participants from different institutions may form teams. Competition Structure: Round 1 &mdash; Idea Innovation &amp; System Architecture (2&ndash;6 December 2026) Participants will submit a project proposal outlining their problem statement, proposed solution, system architecture, technology stack, innovation and expected impact. Round 2 &mdash; Build, Engineer &amp; Innovate (9&ndash;16 December 2026) Shortlisted teams will develop a functional prototype and submit their source code, technical documentation and demonstration video. Round 3 &mdash; Grand Finale &amp; Technical Defence (19 December 2026) Finalists will present their working solutions before an expert judging panel and participate in a live technical discussion. Important Dates: Registration deadline: 5 December 2026 Round 1 begins: 6 December 2026 Round 1 shortlist: 10 December 2026 Round 2 begins: 12 December 2026 Finalist announcement: 18 December 2026 Grand finale: 19 December 2026 Winner announcement: 20 December 2026 Participation Guidelines: Participation is free. The hackathon will be conducted entirely online. All submissions must demonstrate original work and meaningful participant contributions. Participants may use AI tools, open-source technologies and publicly available datasets, subject to applicable licences. Participants must be able to explain their technical implementation during evaluation. Projects must follow responsible AI, cybersecurity and data privacy principles. Join ActTrident in building intelligent solutions that contribute to a safer, smarter and more trustworthy digital future.",
-    "organizer": "ActTrident",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-11-27T00:00:00+05:30",
-    "end_date": "2026-12-20T23:59:00+05:30",
-    "registration_deadline": "2026-12-05T23:59:00+05:30",
-    "min_team_size": 1,
-    "max_team_size": 3,
-    "solo_allowed": true,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate"
-    ],
-    "score": 75,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, Artificial Intelligence, Software Development]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.627729+00:00"
+    "discovered_at": "2026-12-04T17:36:06.118515+00:00"
   },
   {
     "id": "unstop:1841214",
@@ -215,7 +109,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.062927+00:00"
+    "discovered_at": "2026-12-04T17:35:59.830473+00:00"
   },
   {
     "id": "unstop:1836910",
@@ -256,7 +150,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.063362+00:00"
+    "discovered_at": "2026-12-04T17:35:59.830878+00:00"
   },
   {
     "id": "unstop:1836017",
@@ -294,7 +188,43 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.627291+00:00"
+    "discovered_at": "2026-12-04T17:36:01.490487+00:00"
+  },
+  {
+    "id": "unstop:1842625",
+    "source": "Unstop",
+    "title": "TechFiesta'27",
+    "url": "https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625",
+    "description": "TechFiesta is the flagship international hackathon of Pune Institute of Computer Technology (PICT) - A platform where innovation meets impact. With a legacy of nurturing young innovators and problem-solvers, TechFiesta brings together the brightest minds from across the globe to build solutions that redefine the future. This year, TechFiesta returns bigger, bolder, and global, offering participants the opportunity to tackle real-world industry challenges, collaborate with top talent, and transform groundbreaking ideas into reality. What Makes TechFiesta Unique Global Participation: Compete with teams from premier institutes and organisations worldwide. Industry-Backed Problem Statements: Work on challenges sourced directly from leading companies and startups. Expert Mentorship: Learn from professionals, researchers, and domain experts guiding you through every phase. Career-Defining Opportunities: Win exciting prizes, secure internships, PPOs, and even incubation support for your startup-worthy ideas. Exciting Competition Format: With ₹3.5+ lakh in prizes and three high-energy stages &mdash; from idea submission to a 24-hour on-site grand finale &mdash; TechFiesta '27 is more than just a hackathon. It&rsquo;s a launchpad for creators, innovators, and changemakers shaping the next wave of technology.",
+    "organizer": "Pune Institute Of Computer Technology (PICT)  Pune",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-03T00:00:00+05:30",
+    "end_date": "2027-02-21T00:54:00+05:30",
+    "registration_deadline": "2026-12-15T00:00:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 6,
+    "solo_allowed": true,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate"
+    ],
+    "score": 75,
+    "matched_reasons": [
+      "🏢 **Maharashtra Proximity** (+25 pts) [Pune]",
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": true,
+    "is_active": true,
+    "discovered_at": "2026-12-04T17:35:59.829893+00:00"
   },
   {
     "id": "unstop:1837449",
@@ -335,7 +265,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.062762+00:00"
+    "discovered_at": "2026-12-04T17:35:59.831499+00:00"
   },
   {
     "id": "unstop:1836876",
@@ -369,7 +299,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.063649+00:00"
+    "discovered_at": "2026-12-04T17:35:59.831297+00:00"
   },
   {
     "id": "unstop:1840412",
@@ -410,7 +340,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.062697+00:00"
+    "discovered_at": "2026-12-04T17:35:59.830997+00:00"
   },
   {
     "id": "unstop:1842146",
@@ -448,7 +378,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.062349+00:00"
+    "discovered_at": "2026-12-04T17:35:59.830202+00:00"
   },
   {
     "id": "unstop:1839918",
@@ -485,7 +415,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.063405+00:00"
+    "discovered_at": "2026-12-04T17:35:59.831037+00:00"
   },
   {
     "id": "unstop:1841591",
@@ -519,7 +449,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.062398+00:00"
+    "discovered_at": "2026-12-04T17:35:59.830248+00:00"
   },
   {
     "id": "unstop:1837448",
@@ -553,7 +483,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.627060+00:00"
+    "discovered_at": "2026-12-04T17:36:01.490266+00:00"
   },
   {
     "id": "unstop:1830705",
@@ -590,7 +520,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.627595+00:00"
+    "discovered_at": "2026-12-04T17:36:01.490808+00:00"
   },
   {
     "id": "unstop:1832178",
@@ -627,7 +557,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.627508+00:00"
+    "discovered_at": "2026-12-04T17:36:01.490719+00:00"
   },
   {
     "id": "unstop:1838869",
@@ -661,7 +591,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.063763+00:00"
+    "discovered_at": "2026-12-04T17:35:59.831423+00:00"
   },
   {
     "id": "unstop:1828645",
@@ -695,41 +625,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.627437+00:00"
-  },
-  {
-    "id": "unstop:1841367",
-    "source": "Unstop",
-    "title": "Operation Blackout: Doomsday Protocol CTF",
-    "url": "https://unstop.com/hackathons/operation-blackout-doomsday-protocol-ctf-operation-blackout-doomsday-protocol-ctf-exoquest-1841367",
-    "description": "Operation Blackout: Doomsday Protocol CTF is a month-long online Capture the Flag competition conducted from 2 December 2026 to 2 January 2027, open to students, professionals, beginners, and cybersecurity enthusiasts. The event provides a platform for participants to explore various domains of cybersecurity through practical challenges that test their technical knowledge, analytical thinking, and problem-solving abilities. The competition features two new challenges every day, weekly contests, and 50+ additional practice challenges that participants can attempt at any time. Participants can track their progress through the leaderboard and compete with others throughout the event. Event Details: Event Name: Operation Blackout: Doomsday Protocol CTF Duration: 2 December 2026 &ndash; 2 January 2027 Mode: Online Eligibility: Open to All Participation: Individual",
-    "organizer": "ExoQuest",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-12-02T00:00:00+05:30",
-    "end_date": "2027-01-02T23:59:00+05:30",
-    "registration_deadline": "2027-01-02T23:59:00+05:30",
-    "min_team_size": 1,
-    "max_team_size": 1,
-    "solo_allowed": true,
-    "eligibility": "Open to college students & coders",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "All"
-    ],
-    "score": 75,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [Cybersecurity]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.062907+00:00"
+    "discovered_at": "2026-12-04T17:36:01.490644+00:00"
   },
   {
     "id": "unstop:1839499",
@@ -763,7 +659,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.063718+00:00"
+    "discovered_at": "2026-12-04T17:35:59.831373+00:00"
   },
   {
     "id": "unstop:1832285",
@@ -804,7 +700,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.062588+00:00"
+    "discovered_at": "2026-12-04T17:35:59.830006+00:00"
   },
   {
     "id": "unstop:1832268",
@@ -838,7 +734,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.627545+00:00"
+    "discovered_at": "2026-12-04T17:36:01.490756+00:00"
   },
   {
     "id": "unstop:1841253",
@@ -872,7 +768,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.063009+00:00"
+    "discovered_at": "2026-12-04T17:35:59.830552+00:00"
   },
   {
     "id": "devpost:32231",
@@ -908,7 +804,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.309374+00:00"
+    "discovered_at": "2026-12-04T17:36:06.118535+00:00"
   },
   {
     "id": "devpost:31893",
@@ -944,7 +840,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.200090+00:00"
+    "discovered_at": "2026-12-04T17:36:06.010939+00:00"
   },
   {
     "id": "hackerearth:contextcon-remember-everything",
@@ -980,7 +876,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.986593+00:00"
+    "discovered_at": "2026-12-04T17:36:07.073728+00:00"
   },
   {
     "id": "devpost:30740",
@@ -1016,7 +912,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.200104+00:00"
+    "discovered_at": "2026-12-04T17:36:06.010980+00:00"
   },
   {
     "id": "devpost:30764",
@@ -1052,7 +948,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.309366+00:00"
+    "discovered_at": "2026-12-04T17:36:06.118530+00:00"
   },
   {
     "id": "devpost:31960",
@@ -1088,14 +984,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.309370+00:00"
+    "discovered_at": "2026-12-04T17:36:06.118540+00:00"
   },
   {
     "id": "devpost:31787",
     "source": "Devpost",
     "title": "GenHacks",
     "url": "https://genhacks-open.devpost.com/",
-    "description": "Devpost hackathon. 23 days left",
+    "description": "Devpost hackathon. 22 days left",
     "organizer": "Shail & Sharaf",
     "venue": "Online",
     "mode": "Online",
@@ -1124,7 +1020,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.200112+00:00"
+    "discovered_at": "2026-12-04T17:36:06.010985+00:00"
   },
   {
     "id": "devpost:31642",
@@ -1160,7 +1056,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.200095+00:00"
+    "discovered_at": "2026-12-04T17:36:06.010964+00:00"
   },
   {
     "id": "devpost:31083",
@@ -1196,14 +1092,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.031535+00:00"
+    "discovered_at": "2026-12-04T17:36:05.906811+00:00"
   },
   {
     "id": "devpost:32009",
     "source": "Devpost",
     "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
     "url": "https://ai-for-medicine.devpost.com/",
-    "description": "Devpost hackathon. about 20 hours left",
+    "description": "Devpost hackathon. 2 days left",
     "organizer": "Open Health AI Collective",
     "venue": "Online",
     "mode": "Online",
@@ -1212,7 +1108,7 @@
     "country": null,
     "start_date": null,
     "end_date": null,
-    "registration_deadline": "Nov 04 - Dec 04, 2026",
+    "registration_deadline": "Nov 04 - Dec 06, 2026",
     "min_team_size": 1,
     "max_team_size": null,
     "solo_allowed": true,
@@ -1232,14 +1128,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.309362+00:00"
+    "discovered_at": "2026-12-04T17:36:06.118525+00:00"
   },
   {
     "id": "devpost:31480",
     "source": "Devpost",
     "title": "AI Agents for Founders Challenge — HETIC 2026",
     "url": "https://ai-agents-founders-hetic-26.devpost.com/",
-    "description": "Devpost hackathon. 15 days left",
+    "description": "Devpost hackathon. 14 days left",
     "organizer": "HETIC",
     "venue": "Online",
     "mode": "Online",
@@ -1268,14 +1164,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.309346+00:00"
+    "discovered_at": "2026-12-04T17:36:06.118506+00:00"
   },
   {
     "id": "devpost:31972",
     "source": "Devpost",
     "title": "SLAY HACKS",
     "url": "https://slayy-hacks.devpost.com/",
-    "description": "Devpost hackathon. 22 days left",
+    "description": "Devpost hackathon. 21 days left",
     "organizer": "cite & slayy",
     "venue": "Online",
     "mode": "Online",
@@ -1304,14 +1200,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.200108+00:00"
+    "discovered_at": "2026-12-04T17:36:06.010975+00:00"
   },
   {
     "id": "devpost:31973",
     "source": "Devpost",
     "title": "Deck the Pixels",
     "url": "https://deckthepixels.devpost.com/",
-    "description": "Devpost hackathon. 4 days left",
+    "description": "Devpost hackathon. 3 days left",
     "organizer": "Google",
     "venue": "Online",
     "mode": "Online",
@@ -1340,14 +1236,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.031539+00:00"
+    "discovered_at": "2026-12-04T17:36:05.906817+00:00"
   },
   {
     "id": "devpost:32079",
     "source": "Devpost",
     "title": "Learn AR with SPECS",
     "url": "https://learn-specs.devpost.com/",
-    "description": "Devpost hackathon. 4 days left",
+    "description": "Devpost hackathon. 3 days left",
     "organizer": "Devpost",
     "venue": "Online",
     "mode": "Online",
@@ -1376,14 +1272,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.200070+00:00"
+    "discovered_at": "2026-12-04T17:36:06.010958+00:00"
   },
   {
     "id": "devpost:32024",
     "source": "Devpost",
     "title": "Relate by Neo4j Hackathon",
     "url": "https://relate.devpost.com/",
-    "description": "Devpost hackathon. 8 days left",
+    "description": "Devpost hackathon. 7 days left",
     "organizer": "Neo4j",
     "venue": "Online",
     "mode": "Online",
@@ -1412,7 +1308,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.031556+00:00"
+    "discovered_at": "2026-12-04T17:36:05.906837+00:00"
   },
   {
     "id": "devpost:32026",
@@ -1448,7 +1344,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.031544+00:00"
+    "discovered_at": "2026-12-04T17:36:05.906822+00:00"
   },
   {
     "id": "devpost:31571",
@@ -1484,7 +1380,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.031548+00:00"
+    "discovered_at": "2026-12-04T17:36:05.906828+00:00"
   },
   {
     "id": "devpost:31886",
@@ -1520,14 +1416,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.200100+00:00"
+    "discovered_at": "2026-12-04T17:36:06.010970+00:00"
   },
   {
     "id": "devpost:31789",
     "source": "Devpost",
     "title": "STEM2Connect AI Hackathon",
     "url": "https://stem2connect-online-hackathon.devpost.com/",
-    "description": "Devpost hackathon. about 20 hours left",
+    "description": "Devpost hackathon. about 12 hours left",
     "organizer": "STEM2Connect",
     "venue": "Online",
     "mode": "Online",
@@ -1556,14 +1452,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.309324+00:00"
+    "discovered_at": "2026-12-04T17:36:06.118484+00:00"
   },
   {
     "id": "devpost:31796",
     "source": "Devpost",
     "title": "SafeSpace Hacks - Judges Needed",
     "url": "https://safespace-hacks.devpost.com/",
-    "description": "Devpost hackathon. 6 days left",
+    "description": "Devpost hackathon. 5 days left",
     "organizer": "SafeSpace",
     "venue": "Online",
     "mode": "Online",
@@ -1592,14 +1488,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.309352+00:00"
+    "discovered_at": "2026-12-04T17:36:06.118520+00:00"
   },
   {
     "id": "devpost:30789",
     "source": "Devpost",
     "title": "Arbiter Hacks V1",
     "url": "https://arbiter-hacks-v1.devpost.com/",
-    "description": "Devpost hackathon. 17 days left",
+    "description": "Devpost hackathon. 16 days left",
     "organizer": "Arbiter ",
     "venue": "Online",
     "mode": "Online",
@@ -1628,14 +1524,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.031552+00:00"
+    "discovered_at": "2026-12-04T17:36:05.906833+00:00"
   },
   {
     "id": "devpost:31907",
     "source": "Devpost",
     "title": "Build Your First AI App",
     "url": "https://build-your-first-ai-app.devpost.com/",
-    "description": "Devpost hackathon. 6 days left",
+    "description": "Devpost hackathon. 5 days left",
     "organizer": "Yasir Insights",
     "venue": "Online",
     "mode": "Online",
@@ -1664,7 +1560,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.200141+00:00"
+    "discovered_at": "2026-12-04T17:36:06.010989+00:00"
   },
   {
     "id": "devpost:31572",
@@ -1700,14 +1596,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.031521+00:00"
+    "discovered_at": "2026-12-04T17:36:05.906794+00:00"
   },
   {
     "id": "devpost:31667",
     "source": "Devpost",
     "title": "Kiroween 2026",
     "url": "https://kiroween.devpost.com/",
-    "description": "Devpost hackathon. about 13 hours left",
+    "description": "Devpost hackathon. about 4 hours left",
     "organizer": "Kiro",
     "venue": "Online",
     "mode": "Online",
@@ -1736,7 +1632,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.031498+00:00"
+    "discovered_at": "2026-12-04T17:36:05.906769+00:00"
   },
   {
     "id": "unstop:1800622",
@@ -1775,7 +1671,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.628030+00:00"
+    "discovered_at": "2026-12-04T17:36:01.490986+00:00"
   },
   {
     "id": "unstop:1839104",
@@ -1810,7 +1706,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.063797+00:00"
+    "discovered_at": "2026-12-04T17:35:59.832049+00:00"
   },
   {
     "id": "unstop:1837898",
@@ -1844,7 +1740,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.063939+00:00"
+    "discovered_at": "2026-12-04T17:36:01.489805+00:00"
   },
   {
     "id": "unstop:1836830",
@@ -1879,7 +1775,40 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.626881+00:00"
+    "discovered_at": "2026-12-04T17:36:01.490085+00:00"
+  },
+  {
+    "id": "unstop:1841367",
+    "source": "Unstop",
+    "title": "Operation Blackout: Doomsday Protocol CTF",
+    "url": "https://unstop.com/hackathons/operation-blackout-doomsday-protocol-ctf-operation-blackout-doomsday-protocol-ctf-exoquest-1841367",
+    "description": "Event Details: Event Name: Operation Blackout: Doomsday Protocol CTF Duration: 2 December 2026 &ndash; 2 January 2027 Mode: Online Eligibility: Open to All Participation: Individual Once you register in Unstop, Use the below link to access platform:&nbsp; Competition Portal: https://competitions.exoquest.dev Practice Portal: https://practices.exoquest.dev",
+    "organizer": "ExoQuest",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-02T00:00:00+05:30",
+    "end_date": "2027-01-02T23:59:00+05:30",
+    "registration_deadline": "2027-01-02T23:59:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 1,
+    "solo_allowed": true,
+    "eligibility": "Open to college students & coders",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "All"
+    ],
+    "score": 50,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-04T17:35:59.830453+00:00"
   },
   {
     "id": "unstop:1831784",
@@ -1912,7 +1841,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.627662+00:00"
+    "discovered_at": "2026-12-04T17:36:01.490878+00:00"
   },
   {
     "id": "devpost:31108",
@@ -1947,14 +1876,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.309378+00:00"
+    "discovered_at": "2026-12-04T17:36:06.118544+00:00"
   },
   {
     "id": "devpost:31644",
     "source": "Devpost",
     "title": "Reddit’s Game of the Day Hackathon",
     "url": "https://redditgameofday2026.devpost.com/",
-    "description": "Devpost hackathon. 5 days left",
+    "description": "Devpost hackathon. 4 days left",
     "organizer": "reddit",
     "venue": "Online",
     "mode": "Online",
@@ -1981,14 +1910,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.031529+00:00"
+    "discovered_at": "2026-12-04T17:36:05.906803+00:00"
   },
   {
     "id": "devpost:31773",
     "source": "Devpost",
     "title": "LaunchPad Hacks (580k In Prizes!)",
     "url": "https://launchpad-hacks.devpost.com/",
-    "description": "Devpost hackathon. about 13 hours left",
+    "description": "Devpost hackathon. about 4 hours left",
     "organizer": "Hack4TodayOrg",
     "venue": "Online",
     "mode": "Online",
@@ -2015,7 +1944,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:44.200148+00:00"
+    "discovered_at": "2026-12-04T17:36:06.010995+00:00"
   },
   {
     "id": "unstop:1746234",
@@ -2054,7 +1983,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.629143+00:00"
+    "discovered_at": "2026-12-04T17:36:01.492135+00:00"
   },
   {
     "id": "unstop:1746233",
@@ -2093,7 +2022,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.629061+00:00"
+    "discovered_at": "2026-12-04T17:36:01.492065+00:00"
   },
   {
     "id": "unstop:1746232",
@@ -2132,7 +2061,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.628917+00:00"
+    "discovered_at": "2026-12-04T17:36:01.491926+00:00"
   },
   {
     "id": "unstop:1746142",
@@ -2171,7 +2100,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.628990+00:00"
+    "discovered_at": "2026-12-04T17:36:01.491997+00:00"
   },
   {
     "id": "unstop:1837310",
@@ -2210,7 +2139,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.062809+00:00"
+    "discovered_at": "2026-12-04T17:35:59.831550+00:00"
   },
   {
     "id": "unstop:1831394",
@@ -2249,7 +2178,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.064223+00:00"
+    "discovered_at": "2026-12-04T17:35:59.831709+00:00"
   },
   {
     "id": "unstop:1831393",
@@ -2288,7 +2217,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.064290+00:00"
+    "discovered_at": "2026-12-04T17:35:59.831781+00:00"
   },
   {
     "id": "unstop:1831381",
@@ -2327,7 +2256,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.626637+00:00"
+    "discovered_at": "2026-12-04T17:35:59.831851+00:00"
   },
   {
     "id": "unstop:1831390",
@@ -2366,7 +2295,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.626730+00:00"
+    "discovered_at": "2026-12-04T17:35:59.831921+00:00"
   },
   {
     "id": "unstop:1831389",
@@ -2405,7 +2334,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:39.626823+00:00"
+    "discovered_at": "2026-12-04T17:35:59.832011+00:00"
   },
   {
     "id": "unstop:1836681",
@@ -2440,6 +2369,6 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-04T08:48:37.062882+00:00"
+    "discovered_at": "2026-12-04T17:35:59.831633+00:00"
   }
 ]

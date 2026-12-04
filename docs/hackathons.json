@@ -33,7 +33,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:34.416342+00:00"
+    "discovered_at": "2026-12-04T08:48:46.011756+00:00"
   },
   {
     "id": "college:mindsparkorg",
@@ -69,14 +69,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:34.478974+00:00"
+    "discovered_at": "2026-12-04T08:48:46.186902+00:00"
   },
   {
     "id": "devpost:32042",
     "source": "Devpost",
     "title": "The Dawn of Superintelligence | Kaya AI Grand Challenge ",
     "url": "https://kaya-ai-grand-challenge.devpost.com/",
-    "description": "Devpost hackathon. 3 days left",
+    "description": "Devpost hackathon. 2 days left",
     "organizer": "Kaya AI",
     "venue": "Mumbai",
     "mode": "In-Person",
@@ -105,7 +105,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.092545+00:00"
+    "discovered_at": "2026-12-04T08:48:44.309357+00:00"
   },
   {
     "id": "unstop:1829467",
@@ -139,7 +139,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.866897+00:00"
+    "discovered_at": "2026-12-04T08:48:39.627924+00:00"
   },
   {
     "id": "unstop:1830923",
@@ -175,41 +175,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.866648+00:00"
-  },
-  {
-    "id": "unstop:1829921",
-    "source": "Unstop",
-    "title": "Dry Run: DSA Challenge",
-    "url": "https://unstop.com/hackathons/dry-run-dsa-challenge-ibs-hyderabad-1829921",
-    "description": "Can you predict what a recursive function returns without running it? Spot why one loop is O(n log n)? Pick the right data structure in a second? Dry Run is a fast, focused test of the fundamentals every coding interview leans on. It's no-IDE and no-compiler: just you, the logic and 25 minutes. Rules and guidelines: Individual participation. Open to UG and PG students from any stream. One attempt only, with a continuous 25-minute timer. Start by 9:35 PM IST on 13th December to get the full 25 minutes. The assessment closes at 10:00 PM IST. All questions are objective (four options, one correct). There are no executable coding problems. Code snippets are in simple Python. Pen and paper for rough work are allowed. Running the code in an IDE, compiler or online tool, or using AI assistants, is not allowed. 5 marks per correct answer, no negative marking. Total 100. Ties are broken by more correct answers on the hardest questions, then less time taken, then earlier submission. Sharing questions or answers during the window leads to disqualification. Stay on the assessment screen. The organisers' decision is final.",
-    "organizer": "ICFAI Business School (IBS), Hyderabad",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-11-25T09:00:00+05:30",
-    "end_date": "2026-12-13T23:59:00+05:30",
-    "registration_deadline": "2026-12-05T23:59:00+05:30",
-    "min_team_size": 1,
-    "max_team_size": 1,
-    "solo_allowed": true,
-    "eligibility": "Open to college students & coders",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "All"
-    ],
-    "score": 75,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.867035+00:00"
+    "discovered_at": "2026-12-04T08:48:39.627729+00:00"
   },
   {
     "id": "unstop:1841214",
@@ -249,7 +215,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.434193+00:00"
+    "discovered_at": "2026-12-04T08:48:37.062927+00:00"
   },
   {
     "id": "unstop:1836910",
@@ -290,7 +256,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.435428+00:00"
+    "discovered_at": "2026-12-04T08:48:37.063362+00:00"
   },
   {
     "id": "unstop:1836017",
@@ -328,7 +294,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.866041+00:00"
+    "discovered_at": "2026-12-04T08:48:39.627291+00:00"
   },
   {
     "id": "unstop:1837449",
@@ -369,7 +335,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.434860+00:00"
+    "discovered_at": "2026-12-04T08:48:37.062762+00:00"
   },
   {
     "id": "unstop:1836876",
@@ -403,7 +369,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.435629+00:00"
+    "discovered_at": "2026-12-04T08:48:37.063649+00:00"
   },
   {
     "id": "unstop:1840412",
@@ -444,41 +410,45 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.434597+00:00"
+    "discovered_at": "2026-12-04T08:48:37.062697+00:00"
   },
   {
-    "id": "unstop:1829674",
+    "id": "unstop:1842146",
     "source": "Unstop",
-    "title": "AI Agent Development & Enhancement Hackathon",
-    "url": "https://unstop.com/hackathons/ai-agent-development-enhancement-hackathon-proton-solutions-1829674",
-    "description": "AI Agent Development &amp; Enhancement Hackathon 2026 Organised by Proton Solutions About the Hackathon Welcome to the AI Agent Development &amp; Enhancement Hackathon 2026 , organised by Proton Solutions! This hackathon provides an opportunity for students, developers, programmers and AI enthusiasts to explore Agentic AI through practical development and innovation. Participants will receive a starter AI Agent source code file through email. Their task is to understand how the existing agent works, identify areas for improvement and enhance it by adding new features and capabilities. The main goal is to transform the provided AI Agent into a smarter, more efficient and more powerful solution. Participants can showcase their coding skills, creativity, technical knowledge and problem-solving abilities. How the Hackathon Works Stage 1 &ndash; Initial Registration 27 November &ndash; 14 December 2026 Interested participants must register through Unstop. This is the first step to express their interest in participating in the hackathon. Stage 2 &ndash; Actual Registration 15 December &ndash; 20 December 2026 After the initial registration period ends, participants will receive an official email with the actual registration link and further instructions. Participants must complete the actual registration within the given deadline to confirm their participation in the hackathon. Stage 3 &ndash; Three-Day Hackathon 21 December &ndash; 23 December 2026 Confirmed participants will receive the starter AI Agent source code and technical guidelines through email. During the three-day challenge, participants will: Understand and analyse the provided source code. Identify existing limitations and areas for improvement. Add new features and functionalities. Improve the agent's performance and capabilities. Test and validate their developed solutions. Submit the final source code and technical documentation. Stage 4 &ndash; Project Evaluation 24 December &ndash; 29 December 2026 All submitted projects will be reviewed by the evaluation team. Projects will be judged based on technical implementation, creativity, innovation, code quality, functionality and overall performance. Based on the evaluation results, the top-performing participants or teams will be shortlisted for the final stage. Stage 5 &ndash; Final Evaluation &amp; Winner Announcement 5 January 2027 &ndash; Proposed Shortlisted participants or teams may be invited to present their projects to the judging panel. The final evaluation may take place online or offline, depending on the event arrangements. The grand finale and winner announcement are planned at IIT Gandhinagar, Gujarat , subject to venue approval and confirmation. The event will include winner announcements, cash prize distribution, certificate presentation and recognition of outstanding participants. Prize Pool &ndash; ₹24,000 Exciting cash prizes await the top three winners! 1st Prize: ₹10,000 2nd Prize: ₹8,000 3rd Prize: ₹6,000 Winners will be selected based on their technical skills, innovation, project quality and overall performance. Who Can Participate? This hackathon is open to: College and university students. Software developers and programmers. Artificial Intelligence enthusiasts. Machine Learning enthusiasts. Researchers and technology innovators. Both individual and team participation are welcome. Participation Certificates All participants who successfully complete the hackathon requirements will receive a Participation Certificate from Proton Solutions. Important Instructions Initial registration through Unstop does not confirm final participation. Actual registration is mandatory to participate in the hackathon. The starter AI Agent source code will be shared with confirmed participants through email. Participants must follow the official hackathon rules and submission guidelines. Please provide a valid email address and regularly check your inbox and spam folder for important updates. Stay Connected All important announcements, registration updates, technical instructions, submission details and results will be shared through official communication channels. Stay connected with Proton Solutions to receive the latest updates and important information. Organised By PROTON SOLUTIONS Build. Enhance. Innovate. Automate. Take the challenge, improve an AI Agent and showcase your skills in the world of Agentic AI!",
-    "organizer": "Proton Solutions",
+    "title": "The Frontier",
+    "url": "https://unstop.com/hackathons/the-frontier-frontend-arena-1842146",
+    "description": "6-Hour Frontend Development Challenge | Organized by Frontend Arena This is a 6-hour online individual frontend development challenge where creativity meets technical execution. The Frontier is designed for developers who enjoy building interfaces, experimenting with visual concepts, and turning ideas into functional web experiences. Participants will get a defined challenge and a limited time to bring their creativity to life through frontend development. This is an opportunity to challenge yourself, showcase your skills, and get recognized for your work. Event Format Event Type: Online Hackathon Domain: Frontend Development Duration: 6 Hours Participation: Individual (Solo Participation Only) Organizer: Frontend Arena Evaluation: Frontend Arena Intelligent Evaluation Engine (FAIE) Rules &amp; Guidelines This is an individual participation event. Team submissions are not allowed. Participants must develop their projects within the given 6-hour challenge window. Participants will be allowed a maximum of 3 submission attempts. Only the latest valid submission will be considered for the final evaluation and leaderboard. All submissions must be original work created for the challenge. Participants must ensure that their submitted project is accessible and functional. Any form of plagiarism, copied submissions, or misleading project claims may result in disqualification. Participants must follow the submission instructions and deadlines provided by the organizers. The evaluation will be conducted using FAIE, along with the applicable event evaluation criteria. The organizers reserve the right to make final decisions regarding eligibility, evaluation, and disqualification. Recognition &amp; Opportunities Certificate Recognition Participants will receive recognition through certificates for their participation in THE FRONTIER. Internship Opportunity at Frontend Arena We believe great talent deserves opportunities beyond a competition. Participants who demonstrate exceptional UI design skills, creativity, attention to detail, and frontend development capabilities may be considered for an internship opportunity with Frontend Arena. Internship Duration: 1&ndash;2 Months Nature: Unpaid Internship Selection: Based on the quality of submitted work, UI/UX skills, creativity, and overall performance. This opportunity will be offered only to selected participants who meet the expected standards. Please note that the internship opportunity is not guaranteed to every participant and will be offered at the sole discretion of Frontend Arena. Evaluation Criteria Projects will be evaluated based on relevant parameters, including: UI Design &amp; Visual Quality Creativity &amp; Originality Responsiveness Functionality &amp; User Experience Code Quality Overall Implementation Important Information There is no cash prize associated with this event. Certificate recognition and potential internship opportunities are the primary forms of recognition. Participation does not guarantee an internship. The internship opportunity is unpaid and is expected to last 1&ndash;2 months for selected candidates. Participants are responsible for ensuring that their submissions meet all technical requirements. Ready to Enter The Frontier? Six hours. One challenge. Endless possibilities. Step beyond the ordinary, build something remarkable, and show us what you can create. The Frontier &ndash; Build Beyond Boundaries. Organized by Frontend Arena.",
+    "organizer": "Frontend Arena",
     "venue": "Online",
     "mode": "Online",
     "city": null,
     "state": "online",
     "country": null,
-    "start_date": "2026-11-27T00:00:00+05:30",
-    "end_date": "2026-12-19T00:00:00+05:30",
-    "registration_deadline": "2026-12-19T00:00:00+05:30",
+    "start_date": "2026-12-03T00:00:00+05:30",
+    "end_date": "2026-12-19T17:00:00+05:30",
+    "registration_deadline": "2026-12-17T00:00:00+05:30",
     "min_team_size": 1,
-    "max_team_size": 2,
+    "max_team_size": 1,
     "solo_allowed": true,
-    "eligibility": "Open to college students & coders",
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
     "prize_pool": "Prizes & Certificates",
     "tracks": [
-      "All"
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Fresher",
+      "Management"
     ],
     "score": 75,
     "matched_reasons": [
       "🌐 **Accessible Online Mode** (+15 pts)",
       "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, Artificial Intelligence, Machine Learning]"
+      "🤖 **AI & Software Tracks** (+25 pts) [Frontend]"
     ],
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.867213+00:00"
+    "discovered_at": "2026-12-04T08:48:37.062349+00:00"
   },
   {
     "id": "unstop:1839918",
@@ -515,7 +485,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.435480+00:00"
+    "discovered_at": "2026-12-04T08:48:37.063405+00:00"
   },
   {
     "id": "unstop:1841591",
@@ -549,7 +519,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.433782+00:00"
+    "discovered_at": "2026-12-04T08:48:37.062398+00:00"
   },
   {
     "id": "unstop:1837448",
@@ -583,7 +553,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.436416+00:00"
+    "discovered_at": "2026-12-04T08:48:39.627060+00:00"
   },
   {
     "id": "unstop:1830705",
@@ -620,7 +590,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.866468+00:00"
+    "discovered_at": "2026-12-04T08:48:39.627595+00:00"
   },
   {
     "id": "unstop:1832178",
@@ -657,7 +627,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.866352+00:00"
+    "discovered_at": "2026-12-04T08:48:39.627508+00:00"
   },
   {
     "id": "unstop:1838869",
@@ -691,7 +661,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.435777+00:00"
+    "discovered_at": "2026-12-04T08:48:37.063763+00:00"
   },
   {
     "id": "unstop:1828645",
@@ -725,7 +695,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.866253+00:00"
+    "discovered_at": "2026-12-04T08:48:39.627437+00:00"
   },
   {
     "id": "unstop:1841367",
@@ -759,7 +729,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.434167+00:00"
+    "discovered_at": "2026-12-04T08:48:37.062907+00:00"
   },
   {
     "id": "unstop:1839499",
@@ -793,14 +763,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.435719+00:00"
+    "discovered_at": "2026-12-04T08:48:37.063718+00:00"
   },
   {
     "id": "unstop:1832285",
     "source": "Unstop",
-    "title": "DATAFORGE | E-Summit 27'",
+    "title": "DATAFORGE || E-Summit'27",
     "url": "https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285",
-    "description": "DATAFORGE 2027 is IIT Roorkee&rsquo;s flagship AI/ML innovation challenge under E-Summit 2027 , designed to turn curious minds into intelligent-solution creators . From analyzing real-world datasets to building deployable machine-learning models, participants will experience the complete lifecycle of AI product development. DATAFORGE brings together coders, data scientists, ML engineers, and problem-solvers to push the limits of artificial intelligence. Across structured rounds&mdash;quiz, concept proposal, and an intense 24-hour on-ground finale&mdash;teams will tackle industry-grade challenges ranging from predictive analytics and generative AI to computer vision and NLP. With domain experts, mentorship, and the high-energy atmosphere of E-Summit&rsquo;27 , DATAFORGE is where India's brightest innovators gather to forge AI solutions that scale to real impact. Eligibility Criteria: Open to students from all colleges across India. Team size: 1&ndash;4 members. Participants from any discipline can join. Cross-college teams allowed. No prior AI/ML experience required &mdash; beginners welcome. One team leader must be designated. Rules: Each team must have 1&ndash;4 members with one registered team leader. Cross-discipline and cross-institute teams permitted. All submissions must be original and created solely for DATAFORGE 2027. AI tools allowed only within ethical and provided guidelines. Deadlines must be followed strictly. Decisions taken by jury and E-Summit Organising team in any regard will be final and binding . Round 1 &mdash; AI Aptitude &amp; ML Fundamentals Quiz (Online) Date:4th January 2027 A fast-paced assessment evaluating foundational ML, data, coding, and analytical reasoning skills. Format: Auto-proctored MCQ quiz 30 questions total: 20 AI/ML + coding fundamentals 10 aptitude Attempted only by the team leader One attempt per team Evaluation: Accuracy Time taken Round 2 -Abstract Submission (Online) Date: 8 January - 14 January 2027 Submission Requirements: Problem understanding Proposed AI/ML solution approach Dataset understanding / assumptions Model architecture / pipeline Expected output, feasibility, impact Tech stack details Process: Upload PDF on Unstop Editable until deadline Automated formatting &amp; plagiarism checks Outcome: Shortlisted teams qualify for the on-ground finale at IIT Roorkee. Round 3 &mdash; On-Ground 12-Hour AI/ML Finale&nbsp; The final round is a 12-hour offline hackathon during E-Summit 2027. Finalists will: Work on a full-scale AI/ML problem statement Perform data cleaning &amp; EDA Build ML/DL models Create APIs/dashboards Present their live demo to expert judges A real-world simulation of fast-paced AI development.",
+    "description": "DATAFORGE 2027 is IIT Roorkee&rsquo;s flagship AI/ML innovation challenge under E-Summit 2027 , designed to turn curious minds into intelligent-solution creators . From analyzing real-world datasets to building deployable machine-learning models, participants will experience the complete lifecycle of AI product development. DATAFORGE brings together coders, data scientists, ML engineers, and problem-solvers to push the limits of artificial intelligence. Across structured rounds&mdash;quiz, concept proposal, and an intense 24-hour on-ground finale&mdash;teams will tackle industry-grade challenges ranging from predictive analytics and generative AI to computer vision and NLP. With domain experts, mentorship, and the high-energy atmosphere of E-Summit&rsquo;27 , DATAFORGE is where India's brightest innovators gather to forge AI solutions that scale to real impact. Eligibility Criteria: Open to students from all colleges across India. Team size: 1&ndash;4 members. Participants from any discipline can join. Cross-college teams allowed. No prior AI/ML experience required &mdash; beginners welcome. One team leader must be designated. Rules: Each team must have 1&ndash;4 members with one registered team leader. Cross-discipline and cross-institute teams permitted. All submissions must be original and created solely for DATAFORGE 2027. AI tools allowed only within ethical and provided guidelines. Deadlines must be followed strictly. Decisions taken by jury and E-Summit Organising team in any regard will be final and binding . Round 1 &mdash; AI Aptitude &amp; ML Fundamentals Quiz (Online) Date : 27 December - 29 December A fast-paced assessment evaluating foundational ML, data, coding, and analytical reasoning skills. Format: Auto-proctored MCQ quiz 30 questions total: 20 AI/ML + coding fundamentals 10 aptitude Attempted only by the team leader One attempt per team Evaluation: Accuracy &amp; Time taken Round 2 - Abstract Submission (Online) Date: 31 December - 5 January Submission Requirements: Problem understanding Proposed AI/ML solution approach Dataset understanding / assumptions Model architecture / pipeline Expected output, feasibility, impact Tech stack details Process: Upload PDF on Unstop Editable until deadline Automated formatting &amp; plagiarism checks Outcome: Shortlisted teams qualify for the on-ground finale at IIT Roorkee. Round 3 &mdash; On-Ground 24-Hour AI/ML Finale&nbsp; The final round is a 24-hour offline hackathon during E-Summit 2027. Finalists will: Work on a full-scale AI/ML problem statement Perform data cleaning &amp; EDA Build ML/DL models Create APIs/dashboards Present their live demo to expert judges A real-world simulation of fast-paced AI development.",
     "organizer": "Indian Institute of Technology Roorkee",
     "venue": "hybrid",
     "mode": "In-Person",
@@ -808,7 +778,7 @@
     "state": "hybrid",
     "country": null,
     "start_date": "2026-12-04T00:00:00+05:30",
-    "end_date": "2027-01-29T00:00:00+05:30",
+    "end_date": "2027-01-31T23:59:00+05:30",
     "registration_deadline": "2027-01-29T00:00:00+05:30",
     "min_team_size": 1,
     "max_team_size": 4,
@@ -816,10 +786,10 @@
     "eligibility": "Undergraduate / Postgraduate & Engineering students",
     "prize_pool": "Prizes & Certificates",
     "tracks": [
+      "Experienced Professionals",
       "Engineering Students",
       "Postgraduate",
       "Undergraduate",
-      "Fresher",
       "Management",
       "Medical",
       "Law",
@@ -834,7 +804,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.434040+00:00"
+    "discovered_at": "2026-12-04T08:48:37.062588+00:00"
   },
   {
     "id": "unstop:1832268",
@@ -868,7 +838,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.866401+00:00"
+    "discovered_at": "2026-12-04T08:48:39.627545+00:00"
   },
   {
     "id": "unstop:1841253",
@@ -902,14 +872,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.434324+00:00"
+    "discovered_at": "2026-12-04T08:48:37.063009+00:00"
   },
   {
     "id": "devpost:32231",
     "source": "Devpost",
     "title": "Zyrelyx Global AI Hackathon",
     "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-    "description": "Devpost hackathon. 4 days left",
+    "description": "Devpost hackathon. 3 days left",
     "organizer": "Zyrelyx",
     "venue": "Online",
     "mode": "Online",
@@ -938,7 +908,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.092587+00:00"
+    "discovered_at": "2026-12-04T08:48:44.309374+00:00"
   },
   {
     "id": "devpost:31893",
@@ -974,7 +944,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.010000+00:00"
+    "discovered_at": "2026-12-04T08:48:44.200090+00:00"
   },
   {
     "id": "hackerearth:contextcon-remember-everything",
@@ -1010,7 +980,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.831337+00:00"
+    "discovered_at": "2026-12-04T08:48:44.986593+00:00"
   },
   {
     "id": "devpost:30740",
@@ -1046,7 +1016,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.009965+00:00"
+    "discovered_at": "2026-12-04T08:48:44.200104+00:00"
   },
   {
     "id": "devpost:30764",
@@ -1082,14 +1052,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.092559+00:00"
+    "discovered_at": "2026-12-04T08:48:44.309366+00:00"
   },
   {
     "id": "devpost:31960",
     "source": "Devpost",
     "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
     "url": "https://ml-build-challenge-4.devpost.com/",
-    "description": "Devpost hackathon. 6 days left",
+    "description": "Devpost hackathon. 5 days left",
     "organizer": "ML Empowerment Foundation",
     "venue": "Online",
     "mode": "Online",
@@ -1118,7 +1088,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.092566+00:00"
+    "discovered_at": "2026-12-04T08:48:44.309370+00:00"
   },
   {
     "id": "devpost:31787",
@@ -1154,14 +1124,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.009992+00:00"
+    "discovered_at": "2026-12-04T08:48:44.200112+00:00"
   },
   {
     "id": "devpost:31642",
     "source": "Devpost",
     "title": "AWS MSP AI Hackathon",
     "url": "https://aws-agentic-msp.devpost.com/",
-    "description": "Devpost hackathon. 8 days left",
+    "description": "Devpost hackathon. 7 days left",
     "organizer": "AWS",
     "venue": "Online",
     "mode": "Online",
@@ -1190,14 +1160,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.009955+00:00"
+    "discovered_at": "2026-12-04T08:48:44.200095+00:00"
   },
   {
     "id": "devpost:31083",
     "source": "Devpost",
     "title": "QNX Global Hackathon",
     "url": "https://qnx.devpost.com/",
-    "description": "Devpost hackathon. 12 days left",
+    "description": "Devpost hackathon. 11 days left",
     "organizer": "QNX",
     "venue": "Online",
     "mode": "Online",
@@ -1226,14 +1196,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:31.908072+00:00"
+    "discovered_at": "2026-12-04T08:48:44.031535+00:00"
   },
   {
     "id": "devpost:32009",
     "source": "Devpost",
     "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
     "url": "https://ai-for-medicine.devpost.com/",
-    "description": "Devpost hackathon. 1 day left",
+    "description": "Devpost hackathon. about 20 hours left",
     "organizer": "Open Health AI Collective",
     "venue": "Online",
     "mode": "Online",
@@ -1262,7 +1232,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.092552+00:00"
+    "discovered_at": "2026-12-04T08:48:44.309362+00:00"
   },
   {
     "id": "devpost:31480",
@@ -1298,43 +1268,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.092514+00:00"
-  },
-  {
-    "id": "devpost:31994",
-    "source": "Devpost",
-    "title": "AI OpenBuild",
-    "url": "https://ai-openbuild.devpost.com/",
-    "description": "Devpost hackathon. 8 days left",
-    "organizer": "AI OpenBuild",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": null,
-    "country": null,
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": "Nov 05 - Dec 10, 2026",
-    "min_team_size": 1,
-    "max_team_size": null,
-    "solo_allowed": true,
-    "eligibility": "Global Devpost Participants",
-    "prize_pool": "$ 150",
-    "tracks": [
-      "Beginner Friendly",
-      "Machine Learning/AI",
-      "Open Ended"
-    ],
-    "score": 75,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, Machine Learning]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.092579+00:00"
+    "discovered_at": "2026-12-04T08:48:44.309346+00:00"
   },
   {
     "id": "devpost:31972",
@@ -1370,7 +1304,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.009983+00:00"
+    "discovered_at": "2026-12-04T08:48:44.200108+00:00"
   },
   {
     "id": "devpost:31973",
@@ -1406,7 +1340,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:31.908080+00:00"
+    "discovered_at": "2026-12-04T08:48:44.031539+00:00"
   },
   {
     "id": "devpost:32079",
@@ -1442,7 +1376,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.009931+00:00"
+    "discovered_at": "2026-12-04T08:48:44.200070+00:00"
   },
   {
     "id": "devpost:32024",
@@ -1478,7 +1412,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:31.908108+00:00"
+    "discovered_at": "2026-12-04T08:48:44.031556+00:00"
   },
   {
     "id": "devpost:32026",
@@ -1514,7 +1448,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:31.908088+00:00"
+    "discovered_at": "2026-12-04T08:48:44.031544+00:00"
   },
   {
     "id": "devpost:31571",
@@ -1550,14 +1484,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:31.908095+00:00"
+    "discovered_at": "2026-12-04T08:48:44.031548+00:00"
   },
   {
     "id": "devpost:31886",
     "source": "Devpost",
     "title": "Build with AI - PICO Space Program",
     "url": "https://pico-space-program.devpost.com/",
-    "description": "Devpost hackathon. 2 months left",
+    "description": "Devpost hackathon. about 2 months left",
     "organizer": "XR Bootcamp",
     "venue": "Online",
     "mode": "Online",
@@ -1571,7 +1505,7 @@
     "max_team_size": null,
     "solo_allowed": true,
     "eligibility": "Global Devpost Participants",
-    "prize_pool": "$ 50,000",
+    "prize_pool": "$ 51,000",
     "tracks": [
       "AR/VR",
       "Machine Learning/AI",
@@ -1586,7 +1520,43 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.009974+00:00"
+    "discovered_at": "2026-12-04T08:48:44.200100+00:00"
+  },
+  {
+    "id": "devpost:31789",
+    "source": "Devpost",
+    "title": "STEM2Connect AI Hackathon",
+    "url": "https://stem2connect-online-hackathon.devpost.com/",
+    "description": "Devpost hackathon. about 20 hours left",
+    "organizer": "STEM2Connect",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": null,
+    "country": null,
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": "Oct 17 - Dec 04, 2026",
+    "min_team_size": 1,
+    "max_team_size": null,
+    "solo_allowed": true,
+    "eligibility": "Global Devpost Participants",
+    "prize_pool": "$ 0",
+    "tracks": [
+      "Beginner Friendly",
+      "Education",
+      "Web"
+    ],
+    "score": 75,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-04T08:48:44.309324+00:00"
   },
   {
     "id": "devpost:31796",
@@ -1622,14 +1592,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.092536+00:00"
+    "discovered_at": "2026-12-04T08:48:44.309352+00:00"
   },
   {
     "id": "devpost:30789",
     "source": "Devpost",
     "title": "Arbiter Hacks V1",
     "url": "https://arbiter-hacks-v1.devpost.com/",
-    "description": "Devpost hackathon. 18 days left",
+    "description": "Devpost hackathon. 17 days left",
     "organizer": "Arbiter ",
     "venue": "Online",
     "mode": "Online",
@@ -1658,7 +1628,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:31.908101+00:00"
+    "discovered_at": "2026-12-04T08:48:44.031552+00:00"
   },
   {
     "id": "devpost:31907",
@@ -1694,14 +1664,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.010008+00:00"
+    "discovered_at": "2026-12-04T08:48:44.200141+00:00"
   },
   {
     "id": "devpost:31572",
     "source": "Devpost",
     "title": "Codegeist 2026: Build with context. Ship with confidence.",
     "url": "https://codegeist2026.devpost.com/",
-    "description": "Devpost hackathon. 19 days left",
+    "description": "Devpost hackathon. 18 days left",
     "organizer": "Atlassian",
     "venue": "Online",
     "mode": "Online",
@@ -1730,14 +1700,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:31.908053+00:00"
+    "discovered_at": "2026-12-04T08:48:44.031521+00:00"
   },
   {
     "id": "devpost:31667",
     "source": "Devpost",
     "title": "Kiroween 2026",
     "url": "https://kiroween.devpost.com/",
-    "description": "Devpost hackathon. 1 day left",
+    "description": "Devpost hackathon. about 13 hours left",
     "organizer": "Kiro",
     "venue": "Online",
     "mode": "Online",
@@ -1766,7 +1736,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:31.908027+00:00"
+    "discovered_at": "2026-12-04T08:48:44.031498+00:00"
   },
   {
     "id": "unstop:1800622",
@@ -1805,7 +1775,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.867381+00:00"
+    "discovered_at": "2026-12-04T08:48:39.628030+00:00"
   },
   {
     "id": "unstop:1839104",
@@ -1840,7 +1810,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.435822+00:00"
+    "discovered_at": "2026-12-04T08:48:37.063797+00:00"
   },
   {
     "id": "unstop:1837898",
@@ -1874,7 +1844,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.434974+00:00"
+    "discovered_at": "2026-12-04T08:48:37.063939+00:00"
   },
   {
     "id": "unstop:1836830",
@@ -1909,7 +1879,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.435138+00:00"
+    "discovered_at": "2026-12-04T08:48:39.626881+00:00"
   },
   {
     "id": "unstop:1831784",
@@ -1942,14 +1912,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.866558+00:00"
+    "discovered_at": "2026-12-04T08:48:39.627662+00:00"
   },
   {
     "id": "devpost:31108",
     "source": "Devpost",
     "title": "InnovArt 2027: Art and Technology Hack Day",
     "url": "https://innovart2027.devpost.com/",
-    "description": "Devpost hackathon. about 1 month left",
+    "description": "Devpost hackathon. 29 days left",
     "organizer": "Binnovative",
     "venue": "Online",
     "mode": "Online",
@@ -1977,7 +1947,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.092572+00:00"
+    "discovered_at": "2026-12-04T08:48:44.309378+00:00"
   },
   {
     "id": "devpost:31644",
@@ -2011,14 +1981,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:31.908064+00:00"
+    "discovered_at": "2026-12-04T08:48:44.031529+00:00"
   },
   {
     "id": "devpost:31773",
     "source": "Devpost",
     "title": "LaunchPad Hacks (580k In Prizes!)",
     "url": "https://launchpad-hacks.devpost.com/",
-    "description": "Devpost hackathon. 1 day left",
+    "description": "Devpost hackathon. about 13 hours left",
     "organizer": "Hack4TodayOrg",
     "venue": "Online",
     "mode": "Online",
@@ -2045,7 +2015,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:32.010016+00:00"
+    "discovered_at": "2026-12-04T08:48:44.200148+00:00"
   },
   {
     "id": "unstop:1746234",
@@ -2084,7 +2054,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:30.331473+00:00"
+    "discovered_at": "2026-12-04T08:48:39.629143+00:00"
   },
   {
     "id": "unstop:1746233",
@@ -2123,7 +2093,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:30.331363+00:00"
+    "discovered_at": "2026-12-04T08:48:39.629061+00:00"
   },
   {
     "id": "unstop:1746232",
@@ -2162,7 +2132,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.868692+00:00"
+    "discovered_at": "2026-12-04T08:48:39.628917+00:00"
   },
   {
     "id": "unstop:1746142",
@@ -2201,7 +2171,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.868790+00:00"
+    "discovered_at": "2026-12-04T08:48:39.628990+00:00"
   },
   {
     "id": "unstop:1837310",
@@ -2240,7 +2210,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.434921+00:00"
+    "discovered_at": "2026-12-04T08:48:37.062809+00:00"
   },
   {
     "id": "unstop:1831394",
@@ -2279,7 +2249,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.436509+00:00"
+    "discovered_at": "2026-12-04T08:48:37.064223+00:00"
   },
   {
     "id": "unstop:1831393",
@@ -2318,7 +2288,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.865340+00:00"
+    "discovered_at": "2026-12-04T08:48:37.064290+00:00"
   },
   {
     "id": "unstop:1831381",
@@ -2357,7 +2327,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.865459+00:00"
+    "discovered_at": "2026-12-04T08:48:39.626637+00:00"
   },
   {
     "id": "unstop:1831390",
@@ -2396,7 +2366,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.865562+00:00"
+    "discovered_at": "2026-12-04T08:48:39.626730+00:00"
   },
   {
     "id": "unstop:1831389",
@@ -2435,7 +2405,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:27.865685+00:00"
+    "discovered_at": "2026-12-04T08:48:39.626823+00:00"
   },
   {
     "id": "unstop:1836681",
@@ -2470,6 +2440,6 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-03T15:27:26.435071+00:00"
+    "discovered_at": "2026-12-04T08:48:37.062882+00:00"
   }
 ]

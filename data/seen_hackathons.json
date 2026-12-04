@@ -4453,5 +4453,14 @@
     "last_notified": "2026-12-03T15:27:34.597474+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1842146": {
+    "title": "The Frontier",
+    "url": "https://unstop.com/hackathons/the-frontier-frontend-arena-1842146",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-04T08:48:46.269664+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

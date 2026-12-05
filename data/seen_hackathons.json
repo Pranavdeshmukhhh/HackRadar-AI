@@ -4480,5 +4480,41 @@
     "last_notified": "2026-12-05T00:26:01.879608+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1843777": {
+    "title": "Cosmothon",
+    "url": "https://unstop.com/hackathons/cosmothon-cosmino-1843777",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-05T08:40:19.061990+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1829531": {
+    "title": "Kalpa 2026: Deep Tech Hackathon",
+    "url": "https://unstop.com/hackathons/kalpa-2026-deep-tech-hackathon-kairos-creative-1829531",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-05T08:40:19.061990+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1844651": {
+    "title": "Build & Hired Sprint",
+    "url": "https://unstop.com/hackathons/build-hired-sprint-workelate-1844651",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-05T08:40:19.061990+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32091": {
+    "title": "Econet E-Novate Hackathon 2026",
+    "url": "https://econet-e-novate-hackathon-2026.devpost.com/",
+    "score": 60,
+    "source": "Devpost",
+    "last_notified": "2026-12-05T08:40:19.061990+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

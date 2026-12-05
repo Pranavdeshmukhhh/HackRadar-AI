@@ -4543,5 +4543,14 @@
     "last_notified": "2026-12-05T17:38:44.520858+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1844080": {
+    "title": "Beyond Limits 2027",
+    "url": "https://unstop.com/hackathons/beyond-limits-2027-beunwrapd-1844080",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-05T23:40:16.226460+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

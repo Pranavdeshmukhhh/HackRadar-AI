@@ -4471,5 +4471,14 @@
     "last_notified": "2026-12-04T17:36:13.749197+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1843390": {
+    "title": "Dunesday",
+    "url": "https://unstop.com/hackathons/dunesday-igdtuw-delhi-1843390",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-05T00:26:01.879608+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

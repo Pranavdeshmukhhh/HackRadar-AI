@@ -4516,5 +4516,32 @@
     "last_notified": "2026-12-05T08:40:19.061990+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1844897": {
+    "title": "Codesummit 3.0 – National Level Coding Competition",
+    "url": "https://unstop.com/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-05T17:38:44.520858+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1845013": {
+    "title": "CodeOfDuty Hackathon",
+    "url": "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-05T17:38:44.520858+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1844916": {
+    "title": "Realms 2.0 – National XR Hackathon",
+    "url": "https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-05T17:38:44.520858+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

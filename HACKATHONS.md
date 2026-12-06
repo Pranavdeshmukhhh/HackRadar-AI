@@ -9,7 +9,7 @@
 |:---:|:---:|:---:|:---:|:---:|
 | **71** | **1** | **56** | **55** | **52** |
 
-*Last Updated:* **2026-12-06 05:10 AM IST** (`2026-12-05 23:40 UTC`)
+*Last Updated:* **2026-12-06 10:36 AM IST** (`2026-12-06 05:06 UTC`)
 
 ---
 
@@ -34,7 +34,7 @@
 | **`75`** | [HackTheFuture Hackathon](https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918) | 🌐 Online | ✅ Solo | `2026-12-23T13:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918) |
 | **`75`** | [EchoVerse 2026](https://unstop.com/hackathons/echoverse-2026-echo-engineers-1841591) | 🏢 hybrid | ✅ Solo | `2026-12-24T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/echoverse-2026-echo-engineers-1841591) |
 | **`75`** | [Build Setu 2026: National Prototype & AI Hackathon](https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448) | 🌐 Online | ✅ Solo | `2026-12-25T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448) |
-| **`75`** | [BuildWithBold India 2026 - National Hackathon](https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178) | 🌐 Online | ✅ Solo | `2026-12-28T18:29:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178) |
+| **`75`** | [DataForge -- E-Summit'27](https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285) | 🏢 hybrid | ✅ Solo | `2026-12-26T23:59:00+05:30` | Experienced Professionals... | Unstop | [Register](https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285) |
 | **`75`** | [Clone Hackathon](https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869) | 🌐 Online | ✅ Solo | `2026-12-30T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869) |
 | **`75`** | [InteractUp Nexus National Hackathon](https://unstop.com/hackathons/interactup-nexus-national-hackathon-interactup-1828645) | 🌐 Online | ✅ Solo | `2026-12-31T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/interactup-nexus-national-hackathon-interactup-1828645) |
 | **`75`** | [Winter Data Science Hackathon ](https://unstop.com/hackathons/winter-data-science-hackathon-gradient-learnings-1839499) | 🌐 Online | ✅ Solo | `2027-01-03T12:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/winter-data-science-hackathon-gradient-learnings-1839499) |
@@ -76,8 +76,8 @@
 | **`50`** | [Silicon Valley Buildathon](https://silicon-valley-buildathon.devpost.com/) | 🌐 Online | ✅ Solo | `Nov 08 - Dec 15, 2026` | Open Ended, Beginner Frie... | Devpost | [Register](https://silicon-valley-buildathon.devpost.com/) |
 | **`50`** | [Reddit’s Game of the Day Hackathon](https://redditgameofday2026.devpost.com/) | 🌐 Online | ✅ Solo | `Nov 11 - Dec 08, 2026` | Beginner Friendly, Gaming | Devpost | [Register](https://redditgameofday2026.devpost.com/) |
 | **`40`** | [Craft N Code (Tamil Nadu)](https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234) | 🌐 Online | 👥 Team | `2026-12-07T07:16:21+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234) |
+| **`40`** | [VYTRON'26 Hackathon](https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652) | 🌐 Online | 👥 Team | `2026-12-14T23:59:05+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652) |
 | **`40`** | [Realms 2.0 – National XR Hackathon](https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916) | 🏢 hybrid | 👥 Team | `2026-12-21T00:00:00+05:30` | Experienced Professionals... | Unstop | [Register](https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916) |
-| **`40`** | [DataForge -- E-Summit'27](https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285) | 🏢 hybrid | 👥 Team | `2026-12-26T23:59:00+05:30` | Experienced Professionals... | Unstop | [Register](https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285) |
 | **`40`** | [BOTFOLIO: The Finance X Game Theory Competition](https://unstop.com/hackathons/bot-folio-indian-institute-of-management-iim-kozhikode-kochi-campus-1837310) | 🏢 hybrid | 👥 Team | `2026-12-26T23:59:34+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/bot-folio-indian-institute-of-management-iim-kozhikode-kochi-campus-1837310) |
 | **`40`** | [Craft N Code (Delhi)](https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233) | 🌐 Online | 👥 Team | `2026-12-31T00:00:24+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233) |
 | **`40`** | [Craft N Code (Telangana)](https://unstop.com/hackathons/craft-n-code-telangana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1746232) | 🌐 Online | 👥 Team | `2026-12-31T07:16:26+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/craft-n-code-telangana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1746232) |
@@ -314,17 +314,17 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448)**
 
 ---
-### 18. [BuildWithBold India 2026 - National Hackathon](https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178)
-- **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
-- **Venue / Location:** 🌐 Online / Virtual
+### 18. [DataForge || E-Summit'27](https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285)
+- **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `In-Person`
+- **Venue / Location:** 🏢 In-Person (hybrid)
 - **Participation:** 🟢 Solo Eligible (1 Member)
-- **Registration Deadline:** `2026-12-28T18:29:00+05:30`
+- **Registration Deadline:** `2026-12-26T23:59:00+05:30`
 - **Prize Pool:** `Prizes & Certificates`
-- **Tracks:** Engineering Students, Postgraduate, Undergraduate, Arts, Commerce, Sciences & Others
-- **Organizer:** BuildX
-- **Match Factors:** 🌐 **Accessible Online Mode** (+15 pts) • 👤 **Solo Eligible (1 Member)** (+35 pts) • 🤖 **AI & Software Tracks** (+25 pts) [AI, Agentic Ai]
+- **Tracks:** Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others
+- **Organizer:** Indian Institute of Technology Roorkee
+- **Match Factors:** 🌐 **Accessible In-Person Mode** (+15 pts) • 👤 **Solo Eligible (1 Member)** (+35 pts) • 🤖 **AI & Software Tracks** (+25 pts) [AI, Artificial Intelligence, ML]
 
-👉 **[Direct Link to Apply](https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178)**
+👉 **[Direct Link to Apply](https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285)**
 
 ---
 ### 19. [Clone Hackathon](https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869)
@@ -860,7 +860,20 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234)**
 
 ---
-### 60. [Realms 2.0 – National XR Hackathon](https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916)
+### 60. [VYTRON'26 Hackathon](https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652)
+- **Platform:** `Unstop` | **Priority Score:** `40/100` | **Mode:** `Online`
+- **Venue / Location:** 🌐 Online / Virtual
+- **Participation:** 👥 Teams Only (2-4 members)
+- **Registration Deadline:** `2026-12-14T23:59:05+05:30`
+- **Prize Pool:** `Prizes & Certificates`
+- **Tracks:** Engineering Students, Postgraduate, Undergraduate, Management
+- **Organizer:** Droidecks
+- **Match Factors:** 🌐 **Accessible Online Mode** (+15 pts) • 🤖 **AI & Software Tracks** (+25 pts) [Artificial Intelligence, Machine Learning, Web Development]
+
+👉 **[Direct Link to Apply](https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652)**
+
+---
+### 61. [Realms 2.0 – National XR Hackathon](https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916)
 - **Platform:** `Unstop` | **Priority Score:** `40/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 Maharashtra (hybrid)
 - **Participation:** 👥 Teams Only (2-4 members)
@@ -871,19 +884,6 @@
 - **Match Factors:** 🏢 **Maharashtra Proximity** (+25 pts) [Maharashtra, Mumbai] • 🌐 **Accessible In-Person Mode** (+15 pts)
 
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916)**
-
----
-### 61. [DataForge || E-Summit'27](https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285)
-- **Platform:** `Unstop` | **Priority Score:** `40/100` | **Mode:** `In-Person`
-- **Venue / Location:** 🏢 In-Person (hybrid)
-- **Participation:** 👥 Teams Only (3-5 members)
-- **Registration Deadline:** `2026-12-26T23:59:00+05:30`
-- **Prize Pool:** `Prizes & Certificates`
-- **Tracks:** Experienced Professionals, Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others
-- **Organizer:** Indian Institute of Technology Roorkee
-- **Match Factors:** 🌐 **Accessible In-Person Mode** (+15 pts) • 🤖 **AI & Software Tracks** (+25 pts) [AI, Artificial Intelligence, ML]
-
-👉 **[Direct Link to Apply](https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285)**
 
 ---
 ### 62. [BOTFOLIO: The Finance X Game Theory Competition](https://unstop.com/hackathons/bot-folio-indian-institute-of-management-iim-kozhikode-kochi-campus-1837310)

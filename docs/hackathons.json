@@ -33,7 +33,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:16.036108+00:00"
+    "discovered_at": "2026-12-06T05:06:13.517764+00:00"
   },
   {
     "id": "college:mindsparkorg",
@@ -69,14 +69,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:16.096397+00:00"
+    "discovered_at": "2026-12-06T05:06:13.125882+00:00"
   },
   {
     "id": "devpost:32042",
     "source": "Devpost",
     "title": "The Dawn of Superintelligence | Kaya AI Grand Challenge ",
     "url": "https://kaya-ai-grand-challenge.devpost.com/",
-    "description": "Devpost hackathon. about 20 hours left",
+    "description": "Devpost hackathon. about 13 hours left",
     "organizer": "Kaya AI",
     "venue": "Mumbai",
     "mode": "In-Person",
@@ -105,7 +105,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.879162+00:00"
+    "discovered_at": "2026-12-06T05:06:10.504494+00:00"
   },
   {
     "id": "unstop:1843390",
@@ -145,7 +145,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.295571+00:00"
+    "discovered_at": "2026-12-06T05:06:03.076001+00:00"
   },
   {
     "id": "unstop:1841214",
@@ -185,7 +185,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.296257+00:00"
+    "discovered_at": "2026-12-06T05:06:03.077590+00:00"
   },
   {
     "id": "unstop:1843777",
@@ -219,7 +219,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.295371+00:00"
+    "discovered_at": "2026-12-06T05:06:03.076393+00:00"
   },
   {
     "id": "unstop:1836910",
@@ -260,7 +260,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.297045+00:00"
+    "discovered_at": "2026-12-06T05:06:03.078329+00:00"
   },
   {
     "id": "unstop:1836017",
@@ -298,7 +298,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.154067+00:00"
+    "discovered_at": "2026-12-06T05:06:05.064758+00:00"
   },
   {
     "id": "unstop:1842625",
@@ -333,7 +333,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.295629+00:00"
+    "discovered_at": "2026-12-06T05:06:03.076470+00:00"
   },
   {
     "id": "unstop:1837449",
@@ -374,7 +374,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.296350+00:00"
+    "discovered_at": "2026-12-06T05:06:03.077336+00:00"
   },
   {
     "id": "unstop:1836876",
@@ -408,7 +408,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.152774+00:00"
+    "discovered_at": "2026-12-06T05:06:05.063415+00:00"
   },
   {
     "id": "unstop:1840412",
@@ -449,7 +449,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.297194+00:00"
+    "discovered_at": "2026-12-06T05:06:03.078525+00:00"
   },
   {
     "id": "unstop:1844897",
@@ -489,7 +489,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.294618+00:00"
+    "discovered_at": "2026-12-06T05:06:03.075047+00:00"
   },
   {
     "id": "unstop:1842146",
@@ -527,7 +527,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.295905+00:00"
+    "discovered_at": "2026-12-06T05:06:03.076780+00:00"
   },
   {
     "id": "unstop:1839918",
@@ -564,7 +564,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.297249+00:00"
+    "discovered_at": "2026-12-06T05:06:03.078600+00:00"
   },
   {
     "id": "unstop:1841591",
@@ -598,7 +598,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.295971+00:00"
+    "discovered_at": "2026-12-06T05:06:03.076861+00:00"
   },
   {
     "id": "unstop:1837448",
@@ -632,44 +632,48 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.153800+00:00"
+    "discovered_at": "2026-12-06T05:06:05.064472+00:00"
   },
   {
-    "id": "unstop:1832178",
+    "id": "unstop:1832285",
     "source": "Unstop",
-    "title": "BuildWithBold India 2026 - National Hackathon",
-    "url": "https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
-    "description": "Join the official group for information and updates :&nbsp; https://chat.whatsapp.com/EhfDsGraPmz76lQtOaP0se About: Top three teams: Paid internship opportunities Top three teams&nbsp; prize pool: Rs 30,000 Every participant: One complimentary .xyz domain and .cv domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Every eligible participant: Verifiable digital certificate Rewards: 100+ recipients across the hackathon No. of Rounds: 3 Hackathon Dates: 29 December 2026 &ndash; 7th January 2027 Mode: Completely online Team size: 1-4 members Registration Fee: Free Tracks: Agentic AI, Full-Stack Product Engineering A participant must complete the hackathon and make a valid final submission to receive a verifiable digital certificate. Registration alone will not qualify a participant for a certificate. PPOs and partner benefits are subject to eligibility requirements, availability, and the respective partner&rsquo;s selection process. Rules Participants must submit original work within the deadline and follow all event guidelines. Plagiarism, false information, or multiple submissions may result in disqualification. Eligibility Open to students, developers, designers, and technology enthusiasts across India. Participants may join individually or form a team according to the event&rsquo;s permitted team size. Process Register for the event, join the official communication group, and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage. &nbsp; Note: Teams selected for Round 3 pay a participation fee of ₹399 per team &mdash; one payment for the whole team, not one each. The fee covers the cost of running the event: infrastructure, the time and effort of organising it, and paying the people who do that work. Registering and Rounds 1 and 2 are free, and this is the only payment anywhere in this event. It falls due only once your team is selected for Round 3, so a team that is not selected pays nothing at all.",
-    "organizer": "BuildX",
-    "venue": "Online",
-    "mode": "Online",
+    "title": "DataForge || E-Summit'27",
+    "url": "https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285",
+    "description": "DATAFORGE 2027 is IIT Roorkee&rsquo;s flagship AI/ML innovation challenge under E-Summit 2027 , designed to turn curious minds into intelligent-solution creators . From analyzing real-world datasets to building deployable machine-learning models, participants will experience the complete lifecycle of AI product development. DATAFORGE brings together coders, data scientists, ML engineers, and problem-solvers to push the limits of artificial intelligence. Across structured rounds&mdash;quiz, concept proposal, and an intense 24-hour on-ground finale&mdash;teams will tackle industry-grade challenges ranging from predictive analytics and generative AI to computer vision and NLP. With domain experts, mentorship, and the high-energy atmosphere of E-Summit&rsquo;27 , DATAFORGE is where India's brightest innovators gather to forge AI solutions that scale to real impact. Eligibility Criteria: Open to students from all colleges across India. Team size: 3-5 members. Participants from any discipline can join. Cross-college teams allowed. No prior AI/ML experience required &mdash; beginners welcome. One team leader must be designated. Rules: Each team must have 3-5 members with one registered team leader. Cross-discipline and cross-institute teams permitted. All submissions must be original and created solely for DATAFORGE 2027. AI tools allowed only within ethical and provided guidelines. Deadlines must be followed strictly. Decisions taken by jury and E-Summit Organising team in any regard will be final and binding . Round 1 &mdash; AI Aptitude &amp; ML Fundamentals Quiz (Online) Date : 25th - 27th December 2026 A fast-paced assessment evaluating foundational ML, data, coding, and analytical reasoning skills. Format: Auto-proctored MCQ quiz 30 questions total: 20 AI/ML + coding fundamentals 10 aptitude Attempted only by the team leader One attempt per team Evaluation: Accuracy &amp; Time taken Round 2 - Abstract Submission (Online) Date: 29th December 2026 - 3rd January 2027 Submission Requirements: Problem understanding Proposed AI/ML solution approach Dataset understanding / assumptions Model architecture / pipeline Expected output, feasibility, impact Tech stack details Process: Upload PDF on Unstop Editable until deadline Automated formatting &amp; plagiarism checks Outcome: Shortlisted teams qualify for the on-ground finale at IIT Roorkee. Round 3 &mdash; On-Ground 24-Hour AI/ML Finale&nbsp; The final round is a 24-hour offline hackathon during E-Summit 2027. Finalists will: Work on a full-scale AI/ML problem statement Perform data cleaning &amp; EDA Build ML/DL models Create APIs/dashboards Present their live demo to expert judges A real-world simulation of fast-paced AI development.",
+    "organizer": "Indian Institute of Technology Roorkee",
+    "venue": "hybrid",
+    "mode": "In-Person",
     "city": null,
-    "state": "online",
+    "state": "hybrid",
     "country": null,
-    "start_date": "2026-11-27T18:30:00+05:30",
-    "end_date": "2027-01-07T10:00:42+05:30",
-    "registration_deadline": "2026-12-28T18:29:00+05:30",
+    "start_date": "2026-12-04T00:00:00+05:30",
+    "end_date": "2027-01-31T23:59:00+05:30",
+    "registration_deadline": "2026-12-26T23:59:00+05:30",
     "min_team_size": 1,
     "max_team_size": 4,
     "solo_allowed": true,
     "eligibility": "Undergraduate / Postgraduate & Engineering students",
     "prize_pool": "Prizes & Certificates",
     "tracks": [
+      "Experienced Professionals",
       "Engineering Students",
       "Postgraduate",
       "Undergraduate",
+      "Management",
+      "Medical",
+      "Law",
       "Arts, Commerce, Sciences & Others"
     ],
     "score": 75,
     "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
+      "🌐 **Accessible In-Person Mode** (+15 pts)",
       "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, Agentic Ai]"
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, Artificial Intelligence, ML]"
     ],
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.154356+00:00"
+    "discovered_at": "2026-12-06T05:06:03.077790+00:00"
   },
   {
     "id": "unstop:1838869",
@@ -703,7 +707,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.152958+00:00"
+    "discovered_at": "2026-12-06T05:06:05.063590+00:00"
   },
   {
     "id": "unstop:1828645",
@@ -737,7 +741,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.154262+00:00"
+    "discovered_at": "2026-12-06T05:06:05.064948+00:00"
   },
   {
     "id": "unstop:1839499",
@@ -771,7 +775,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.152890+00:00"
+    "discovered_at": "2026-12-06T05:06:05.063522+00:00"
   },
   {
     "id": "unstop:1829531",
@@ -805,7 +809,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.295234+00:00"
+    "discovered_at": "2026-12-06T05:06:03.076224+00:00"
   },
   {
     "id": "unstop:1845013",
@@ -843,7 +847,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.295067+00:00"
+    "discovered_at": "2026-12-06T05:06:03.075635+00:00"
   },
   {
     "id": "unstop:1844080",
@@ -877,7 +881,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.294239+00:00"
+    "discovered_at": "2026-12-06T05:06:03.074575+00:00"
   },
   {
     "id": "unstop:1841253",
@@ -911,14 +915,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.295027+00:00"
+    "discovered_at": "2026-12-06T05:06:03.075584+00:00"
   },
   {
     "id": "devpost:32231",
     "source": "Devpost",
     "title": "Zyrelyx Global AI Hackathon",
     "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-    "description": "Devpost hackathon. 1 day left",
+    "description": "Devpost hackathon. about 24 hours left",
     "organizer": "Zyrelyx",
     "venue": "Online",
     "mode": "Online",
@@ -947,7 +951,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.989034+00:00"
+    "discovered_at": "2026-12-06T05:06:10.690195+00:00"
   },
   {
     "id": "devpost:31893",
@@ -983,7 +987,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.790219+00:00"
+    "discovered_at": "2026-12-06T05:06:10.374265+00:00"
   },
   {
     "id": "hackerearth:contextcon-remember-everything",
@@ -1019,7 +1023,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:14.789494+00:00"
+    "discovered_at": "2026-12-06T05:06:11.491104+00:00"
   },
   {
     "id": "devpost:30740",
@@ -1055,7 +1059,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.879141+00:00"
+    "discovered_at": "2026-12-06T05:06:10.504474+00:00"
   },
   {
     "id": "devpost:30764",
@@ -1091,7 +1095,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.989040+00:00"
+    "discovered_at": "2026-12-06T05:06:10.690208+00:00"
   },
   {
     "id": "devpost:31960",
@@ -1127,7 +1131,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.989047+00:00"
+    "discovered_at": "2026-12-06T05:06:10.690219+00:00"
   },
   {
     "id": "devpost:31787",
@@ -1163,7 +1167,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.879135+00:00"
+    "discovered_at": "2026-12-06T05:06:10.504467+00:00"
   },
   {
     "id": "devpost:31642",
@@ -1199,7 +1203,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.879112+00:00"
+    "discovered_at": "2026-12-06T05:06:10.504455+00:00"
   },
   {
     "id": "devpost:31083",
@@ -1235,14 +1239,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.790183+00:00"
+    "discovered_at": "2026-12-06T05:06:10.374231+00:00"
   },
   {
     "id": "devpost:32009",
     "source": "Devpost",
     "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
     "url": "https://ai-for-medicine.devpost.com/",
-    "description": "Devpost hackathon. 1 day left",
+    "description": "Devpost hackathon. about 24 hours left",
     "organizer": "Open Health AI Collective",
     "venue": "Online",
     "mode": "Online",
@@ -1271,7 +1275,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.989018+00:00"
+    "discovered_at": "2026-12-06T05:06:10.690138+00:00"
   },
   {
     "id": "devpost:31480",
@@ -1307,7 +1311,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.879155+00:00"
+    "discovered_at": "2026-12-06T05:06:10.504488+00:00"
   },
   {
     "id": "devpost:31994",
@@ -1343,7 +1347,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.989053+00:00"
+    "discovered_at": "2026-12-06T05:06:10.690230+00:00"
   },
   {
     "id": "devpost:31972",
@@ -1379,14 +1383,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.879128+00:00"
+    "discovered_at": "2026-12-06T05:06:10.504461+00:00"
   },
   {
     "id": "devpost:31973",
     "source": "Devpost",
     "title": "Deck the Pixels",
     "url": "https://deckthepixels.devpost.com/",
-    "description": "Devpost hackathon. 2 days left",
+    "description": "Devpost hackathon. 1 day left",
     "organizer": "Google",
     "venue": "Online",
     "mode": "Online",
@@ -1415,14 +1419,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.790191+00:00"
+    "discovered_at": "2026-12-06T05:06:10.374241+00:00"
   },
   {
     "id": "devpost:32079",
     "source": "Devpost",
     "title": "Learn AR with SPECS",
     "url": "https://learn-specs.devpost.com/",
-    "description": "Devpost hackathon. 2 days left",
+    "description": "Devpost hackathon. 1 day left",
     "organizer": "Devpost",
     "venue": "Online",
     "mode": "Online",
@@ -1451,7 +1455,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.879093+00:00"
+    "discovered_at": "2026-12-06T05:06:10.504427+00:00"
   },
   {
     "id": "devpost:32024",
@@ -1487,7 +1491,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.790226+00:00"
+    "discovered_at": "2026-12-06T05:06:10.374280+00:00"
   },
   {
     "id": "devpost:32026",
@@ -1523,7 +1527,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.790199+00:00"
+    "discovered_at": "2026-12-06T05:06:10.374249+00:00"
   },
   {
     "id": "devpost:31571",
@@ -1559,7 +1563,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.790206+00:00"
+    "discovered_at": "2026-12-06T05:06:10.374257+00:00"
   },
   {
     "id": "devpost:31886",
@@ -1595,7 +1599,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.879120+00:00"
+    "discovered_at": "2026-12-06T05:06:10.504448+00:00"
   },
   {
     "id": "devpost:31796",
@@ -1631,7 +1635,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.989001+00:00"
+    "discovered_at": "2026-12-06T05:06:10.690115+00:00"
   },
   {
     "id": "devpost:30789",
@@ -1667,7 +1671,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.790212+00:00"
+    "discovered_at": "2026-12-06T05:06:10.374273+00:00"
   },
   {
     "id": "devpost:31907",
@@ -1703,7 +1707,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.879147+00:00"
+    "discovered_at": "2026-12-06T05:06:10.504480+00:00"
   },
   {
     "id": "devpost:31572",
@@ -1739,7 +1743,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.790146+00:00"
+    "discovered_at": "2026-12-06T05:06:10.374190+00:00"
   },
   {
     "id": "unstop:1800622",
@@ -1778,7 +1782,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.155016+00:00"
+    "discovered_at": "2026-12-06T05:06:05.065638+00:00"
   },
   {
     "id": "unstop:1844651",
@@ -1811,7 +1815,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.294845+00:00"
+    "discovered_at": "2026-12-06T05:06:03.075316+00:00"
   },
   {
     "id": "unstop:1839104",
@@ -1846,14 +1850,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.153012+00:00"
+    "discovered_at": "2026-12-06T05:06:05.063638+00:00"
   },
   {
     "id": "devpost:32091",
     "source": "Devpost",
     "title": "Econet E-Novate Hackathon 2026",
     "url": "https://econet-e-novate-hackathon-2026.devpost.com/",
-    "description": "Devpost hackathon. about 9 hours left",
+    "description": "Devpost hackathon. about 4 hours left",
     "organizer": "Econet Wireless Zimbabwe",
     "venue": "Rainbow Towers, Harare",
     "mode": "In-Person",
@@ -1881,7 +1885,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.989026+00:00"
+    "discovered_at": "2026-12-06T05:06:10.690147+00:00"
   },
   {
     "id": "unstop:1837898",
@@ -1915,7 +1919,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.153206+00:00"
+    "discovered_at": "2026-12-06T05:06:05.063832+00:00"
   },
   {
     "id": "unstop:1836830",
@@ -1950,7 +1954,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.153561+00:00"
+    "discovered_at": "2026-12-06T05:06:05.064234+00:00"
   },
   {
     "id": "unstop:1841367",
@@ -1983,7 +1987,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.296232+00:00"
+    "discovered_at": "2026-12-06T05:06:03.077214+00:00"
   },
   {
     "id": "devpost:31108",
@@ -2018,7 +2022,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.989059+00:00"
+    "discovered_at": "2026-12-06T05:06:10.690258+00:00"
   },
   {
     "id": "devpost:32060",
@@ -2053,7 +2057,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.989066+00:00"
+    "discovered_at": "2026-12-06T05:06:10.690245+00:00"
   },
   {
     "id": "devpost:31644",
@@ -2087,7 +2091,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:13.790168+00:00"
+    "discovered_at": "2026-12-06T05:06:10.374215+00:00"
   },
   {
     "id": "unstop:1746234",
@@ -2126,7 +2130,43 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:11.443054+00:00"
+    "discovered_at": "2026-12-06T05:06:07.626647+00:00"
+  },
+  {
+    "id": "unstop:1786652",
+    "source": "Unstop",
+    "title": "VYTRON'26 Hackathon",
+    "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+    "description": "Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students, developers, and innovators from colleges across India to transform creative ideas into impactful real-world solutions. Participants can explore all technology domains, including Artificial Intelligence, Machine Learning, Web Development, Cybersecurity, Blockchain, Internet of Things, Cloud Computing, Robotics, and more. Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. About the Organizer Droidecks is an Indian cybersecurity and technology services company based in Chennai, founded in 2019. Core Focus: Helps businesses protect their digital systems through security testing (VAPT), cloud audits, and compliance consulting (ISO 27001, SOC 2). Tech and Automation: Builds custom, secure software and sets up automated security workflows. Community Events: Organizes national-level student coding competitions and hackathons across India. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project files, or GitHub repository. Projects will be evaluated based on functionality, technical execution, and innovation. Round 3: Final Jury Evaluation Shortlisted teams will present and demonstrate their projects before the jury through an online presentation, followed by a Q&amp;A session. Participation Guidelines Team Size: 2&ndash;4 members. Participation: Intra-college and inter-college teams are welcome. Mode: Fully online. Eligibility: College students across India. Domains: Open to all technology domains. Important Dates Hackathon Dates: Tentatively after 15 December 2026. Further round-wise deadlines and instructions will be communicated to registered participants. Why Participate? Showcase your ideas and technical expertise on a national platform. Collaborate with talented innovators from different colleges. Gain experience in real-world problem-solving and project development. Present your work before an expert jury. Turn your ideas into meaningful technological solutions. Ready to Engineer the Extraordinary? Bring your ideas, build innovative solutions, and make your mark at VYTRON 2026 . Register now and be part of the innovation!",
+    "organizer": "Droidecks",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-11-30T00:00:00+05:30",
+    "end_date": "2026-12-14T23:59:05+05:30",
+    "registration_deadline": "2026-12-14T23:59:05+05:30",
+    "min_team_size": 2,
+    "max_team_size": 4,
+    "solo_allowed": false,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management"
+    ],
+    "score": 40,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [Artificial Intelligence, Machine Learning, Web Development]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-06T05:06:03.075437+00:00"
   },
   {
     "id": "unstop:1844916",
@@ -2166,47 +2206,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.294428+00:00"
-  },
-  {
-    "id": "unstop:1832285",
-    "source": "Unstop",
-    "title": "DataForge || E-Summit'27",
-    "url": "https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285",
-    "description": "DATAFORGE 2027 is IIT Roorkee&rsquo;s flagship AI/ML innovation challenge under E-Summit 2027 , designed to turn curious minds into intelligent-solution creators . From analyzing real-world datasets to building deployable machine-learning models, participants will experience the complete lifecycle of AI product development. DATAFORGE brings together coders, data scientists, ML engineers, and problem-solvers to push the limits of artificial intelligence. Across structured rounds&mdash;quiz, concept proposal, and an intense 24-hour on-ground finale&mdash;teams will tackle industry-grade challenges ranging from predictive analytics and generative AI to computer vision and NLP. With domain experts, mentorship, and the high-energy atmosphere of E-Summit&rsquo;27 , DATAFORGE is where India's brightest innovators gather to forge AI solutions that scale to real impact. Eligibility Criteria: Open to students from all colleges across India. Team size: 3-5 members. Participants from any discipline can join. Cross-college teams allowed. No prior AI/ML experience required &mdash; beginners welcome. One team leader must be designated. Rules: Each team must have 3-5 members with one registered team leader. Cross-discipline and cross-institute teams permitted. All submissions must be original and created solely for DATAFORGE 2027. AI tools allowed only within ethical and provided guidelines. Deadlines must be followed strictly. Decisions taken by jury and E-Summit Organising team in any regard will be final and binding . Round 1 &mdash; AI Aptitude &amp; ML Fundamentals Quiz (Online) Date : 25th - 27th December 2026 A fast-paced assessment evaluating foundational ML, data, coding, and analytical reasoning skills. Format: Auto-proctored MCQ quiz 30 questions total: 20 AI/ML + coding fundamentals 10 aptitude Attempted only by the team leader One attempt per team Evaluation: Accuracy &amp; Time taken Round 2 - Abstract Submission (Online) Date: 29th December 2026 - 3rd January 2027 Submission Requirements: Problem understanding Proposed AI/ML solution approach Dataset understanding / assumptions Model architecture / pipeline Expected output, feasibility, impact Tech stack details Process: Upload PDF on Unstop Editable until deadline Automated formatting &amp; plagiarism checks Outcome: Shortlisted teams qualify for the on-ground finale at IIT Roorkee. Round 3 &mdash; On-Ground 24-Hour AI/ML Finale&nbsp; The final round is a 24-hour offline hackathon during E-Summit 2027. Finalists will: Work on a full-scale AI/ML problem statement Perform data cleaning &amp; EDA Build ML/DL models Create APIs/dashboards Present their live demo to expert judges A real-world simulation of fast-paced AI development.",
-    "organizer": "Indian Institute of Technology Roorkee",
-    "venue": "hybrid",
-    "mode": "In-Person",
-    "city": null,
-    "state": "hybrid",
-    "country": null,
-    "start_date": "2026-12-04T00:00:00+05:30",
-    "end_date": "2027-01-31T23:59:00+05:30",
-    "registration_deadline": "2026-12-26T23:59:00+05:30",
-    "min_team_size": 3,
-    "max_team_size": 5,
-    "solo_allowed": false,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Experienced Professionals",
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate",
-      "Management",
-      "Medical",
-      "Law",
-      "Arts, Commerce, Sciences & Others"
-    ],
-    "score": 40,
-    "matched_reasons": [
-      "🌐 **Accessible In-Person Mode** (+15 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, Artificial Intelligence, ML]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.296664+00:00"
+    "discovered_at": "2026-12-06T05:06:03.074808+00:00"
   },
   {
     "id": "unstop:1837310",
@@ -2239,7 +2239,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.296419+00:00"
+    "discovered_at": "2026-12-06T05:06:03.077426+00:00"
   },
   {
     "id": "unstop:1746233",
@@ -2278,7 +2278,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.155769+00:00"
+    "discovered_at": "2026-12-06T05:06:05.066337+00:00"
   },
   {
     "id": "unstop:1746232",
@@ -2317,7 +2317,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.155574+00:00"
+    "discovered_at": "2026-12-06T05:06:05.066127+00:00"
   },
   {
     "id": "unstop:1746142",
@@ -2356,7 +2356,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.155670+00:00"
+    "discovered_at": "2026-12-06T05:06:05.066237+00:00"
   },
   {
     "id": "unstop:1831394",
@@ -2395,7 +2395,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.154456+00:00"
+    "discovered_at": "2026-12-06T05:06:05.065051+00:00"
   },
   {
     "id": "unstop:1831393",
@@ -2434,7 +2434,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.154553+00:00"
+    "discovered_at": "2026-12-06T05:06:05.065169+00:00"
   },
   {
     "id": "unstop:1831381",
@@ -2473,7 +2473,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.154649+00:00"
+    "discovered_at": "2026-12-06T05:06:05.065275+00:00"
   },
   {
     "id": "unstop:1831390",
@@ -2512,7 +2512,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.154746+00:00"
+    "discovered_at": "2026-12-06T05:06:05.065377+00:00"
   },
   {
     "id": "unstop:1831389",
@@ -2551,7 +2551,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:09.154872+00:00"
+    "discovered_at": "2026-12-06T05:06:05.065498+00:00"
   },
   {
     "id": "unstop:1836681",
@@ -2586,6 +2586,6 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-05T23:40:07.296523+00:00"
+    "discovered_at": "2026-12-06T05:06:03.077557+00:00"
   }
 ]

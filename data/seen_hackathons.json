@@ -4552,5 +4552,14 @@
     "last_notified": "2026-12-05T23:40:16.226460+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1845342": {
+    "title": "VERSEHACK 1.0 -Open Innovation Hackathon",
+    "url": "https://unstop.com/hackathons/versehack-10-open-innovation-hackathon-buildverse-community-1845342",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-06T14:57:42.792785+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

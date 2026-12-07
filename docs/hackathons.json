@@ -33,7 +33,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:29.899532+00:00"
+    "discovered_at": "2026-12-07T03:55:35.460598+00:00"
   },
   {
     "id": "college:mindsparkorg",
@@ -69,7 +69,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:29.995106+00:00"
+    "discovered_at": "2026-12-07T03:55:35.814462+00:00"
   },
   {
     "id": "unstop:1841214",
@@ -109,7 +109,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.014349+00:00"
+    "discovered_at": "2026-12-07T03:55:28.002777+00:00"
   },
   {
     "id": "unstop:1843777",
@@ -143,7 +143,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.013523+00:00"
+    "discovered_at": "2026-12-07T03:55:28.002023+00:00"
   },
   {
     "id": "unstop:1836910",
@@ -184,7 +184,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.014804+00:00"
+    "discovered_at": "2026-12-07T03:55:28.003189+00:00"
   },
   {
     "id": "unstop:1836017",
@@ -222,7 +222,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.617456+00:00"
+    "discovered_at": "2026-12-07T03:55:29.905385+00:00"
   },
   {
     "id": "unstop:1842625",
@@ -257,7 +257,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.013760+00:00"
+    "discovered_at": "2026-12-07T03:55:28.002226+00:00"
   },
   {
     "id": "unstop:1837449",
@@ -298,7 +298,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.013835+00:00"
+    "discovered_at": "2026-12-07T03:55:28.002293+00:00"
   },
   {
     "id": "unstop:1843390",
@@ -338,7 +338,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.013713+00:00"
+    "discovered_at": "2026-12-07T03:55:28.002186+00:00"
   },
   {
     "id": "unstop:1836876",
@@ -372,7 +372,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.616419+00:00"
+    "discovered_at": "2026-12-07T03:55:29.904340+00:00"
   },
   {
     "id": "unstop:1840412",
@@ -413,7 +413,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.014933+00:00"
+    "discovered_at": "2026-12-07T03:55:28.003310+00:00"
   },
   {
     "id": "unstop:1844897",
@@ -453,7 +453,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.013264+00:00"
+    "discovered_at": "2026-12-07T03:55:28.001756+00:00"
   },
   {
     "id": "unstop:1842146",
@@ -491,7 +491,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.014079+00:00"
+    "discovered_at": "2026-12-07T03:55:28.002525+00:00"
   },
   {
     "id": "unstop:1839918",
@@ -528,7 +528,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.616110+00:00"
+    "discovered_at": "2026-12-07T03:55:29.904043+00:00"
   },
   {
     "id": "unstop:1841591",
@@ -562,7 +562,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.014128+00:00"
+    "discovered_at": "2026-12-07T03:55:28.002570+00:00"
   },
   {
     "id": "unstop:1837448",
@@ -596,7 +596,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.617255+00:00"
+    "discovered_at": "2026-12-07T03:55:29.905179+00:00"
   },
   {
     "id": "unstop:1845013",
@@ -634,7 +634,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.013292+00:00"
+    "discovered_at": "2026-12-07T03:55:28.001788+00:00"
   },
   {
     "id": "unstop:1832285",
@@ -675,7 +675,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.014468+00:00"
+    "discovered_at": "2026-12-07T03:55:28.002898+00:00"
   },
   {
     "id": "unstop:1838869",
@@ -709,7 +709,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.616539+00:00"
+    "discovered_at": "2026-12-07T03:55:29.904461+00:00"
   },
   {
     "id": "unstop:1845342",
@@ -749,7 +749,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.012542+00:00"
+    "discovered_at": "2026-12-07T03:55:28.001131+00:00"
   },
   {
     "id": "unstop:1839499",
@@ -783,7 +783,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.616492+00:00"
+    "discovered_at": "2026-12-07T03:55:29.904414+00:00"
   },
   {
     "id": "unstop:1829531",
@@ -817,7 +817,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.013416+00:00"
+    "discovered_at": "2026-12-07T03:55:28.001926+00:00"
   },
   {
     "id": "unstop:1846518",
@@ -857,7 +857,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.012253+00:00"
+    "discovered_at": "2026-12-07T03:55:28.000842+00:00"
   },
   {
     "id": "unstop:1841253",
@@ -891,7 +891,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.013046+00:00"
+    "discovered_at": "2026-12-07T03:55:28.001554+00:00"
   },
   {
     "id": "unstop:1844080",
@@ -925,14 +925,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.013127+00:00"
+    "discovered_at": "2026-12-07T03:55:28.001630+00:00"
   },
   {
     "id": "devpost:32231",
     "source": "Devpost",
     "title": "Zyrelyx Global AI Hackathon",
     "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-    "description": "Devpost hackathon. 25 days left",
+    "description": "Devpost hackathon. 24 days left",
     "organizer": "Zyrelyx",
     "venue": "Online",
     "mode": "Online",
@@ -961,7 +961,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.665648+00:00"
+    "discovered_at": "2026-12-07T03:55:33.940144+00:00"
   },
   {
     "id": "devpost:31893",
@@ -997,7 +997,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.471201+00:00"
+    "discovered_at": "2026-12-07T03:55:33.710102+00:00"
   },
   {
     "id": "hackerearth:contextcon-remember-everything",
@@ -1033,7 +1033,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:28.404137+00:00"
+    "discovered_at": "2026-12-07T03:55:34.537185+00:00"
   },
   {
     "id": "devpost:30740",
@@ -1069,7 +1069,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.587202+00:00"
+    "discovered_at": "2026-12-07T03:55:33.814474+00:00"
   },
   {
     "id": "devpost:30764",
@@ -1105,7 +1105,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.665680+00:00"
+    "discovered_at": "2026-12-07T03:55:33.940150+00:00"
   },
   {
     "id": "devpost:31960",
@@ -1141,7 +1141,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.665687+00:00"
+    "discovered_at": "2026-12-07T03:55:33.940154+00:00"
   },
   {
     "id": "devpost:31787",
@@ -1177,7 +1177,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.587197+00:00"
+    "discovered_at": "2026-12-07T03:55:33.814469+00:00"
   },
   {
     "id": "devpost:31642",
@@ -1213,7 +1213,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.587192+00:00"
+    "discovered_at": "2026-12-07T03:55:33.814465+00:00"
   },
   {
     "id": "devpost:31083",
@@ -1249,14 +1249,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.471175+00:00"
+    "discovered_at": "2026-12-07T03:55:33.710083+00:00"
   },
   {
     "id": "devpost:32009",
     "source": "Devpost",
     "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
     "url": "https://ai-for-medicine.devpost.com/",
-    "description": "Devpost hackathon. about 7 hours left",
+    "description": "Devpost hackathon. about 1 hour left",
     "organizer": "Open Health AI Collective",
     "venue": "Online",
     "mode": "Online",
@@ -1285,7 +1285,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.665629+00:00"
+    "discovered_at": "2026-12-07T03:55:33.940130+00:00"
   },
   {
     "id": "devpost:31480",
@@ -1321,7 +1321,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.587214+00:00"
+    "discovered_at": "2026-12-07T03:55:33.814484+00:00"
   },
   {
     "id": "devpost:31994",
@@ -1357,7 +1357,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.665693+00:00"
+    "discovered_at": "2026-12-07T03:55:33.940158+00:00"
   },
   {
     "id": "devpost:31972",
@@ -1393,14 +1393,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.587187+00:00"
+    "discovered_at": "2026-12-07T03:55:33.814460+00:00"
   },
   {
     "id": "devpost:31973",
     "source": "Devpost",
     "title": "Deck the Pixels",
     "url": "https://deckthepixels.devpost.com/",
-    "description": "Devpost hackathon. about 23 hours left",
+    "description": "Devpost hackathon. about 17 hours left",
     "organizer": "Google",
     "venue": "Online",
     "mode": "Online",
@@ -1429,14 +1429,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.471182+00:00"
+    "discovered_at": "2026-12-07T03:55:33.710089+00:00"
   },
   {
     "id": "devpost:32079",
     "source": "Devpost",
     "title": "Learn AR with SPECS",
     "url": "https://learn-specs.devpost.com/",
-    "description": "Devpost hackathon. about 24 hours left",
+    "description": "Devpost hackathon. about 18 hours left",
     "organizer": "Devpost",
     "venue": "Online",
     "mode": "Online",
@@ -1465,7 +1465,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.587160+00:00"
+    "discovered_at": "2026-12-07T03:55:33.814442+00:00"
   },
   {
     "id": "devpost:32024",
@@ -1501,7 +1501,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.471212+00:00"
+    "discovered_at": "2026-12-07T03:55:33.710110+00:00"
   },
   {
     "id": "devpost:32026",
@@ -1537,7 +1537,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.471188+00:00"
+    "discovered_at": "2026-12-07T03:55:33.710093+00:00"
   },
   {
     "id": "devpost:31571",
@@ -1573,7 +1573,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.471195+00:00"
+    "discovered_at": "2026-12-07T03:55:33.710097+00:00"
   },
   {
     "id": "devpost:31886",
@@ -1609,7 +1609,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.587181+00:00"
+    "discovered_at": "2026-12-07T03:55:33.814456+00:00"
   },
   {
     "id": "devpost:31796",
@@ -1645,7 +1645,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.587219+00:00"
+    "discovered_at": "2026-12-07T03:55:33.814490+00:00"
   },
   {
     "id": "devpost:30789",
@@ -1681,7 +1681,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.471206+00:00"
+    "discovered_at": "2026-12-07T03:55:33.710106+00:00"
   },
   {
     "id": "devpost:31907",
@@ -1717,7 +1717,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.587206+00:00"
+    "discovered_at": "2026-12-07T03:55:33.814478+00:00"
   },
   {
     "id": "devpost:31572",
@@ -1753,7 +1753,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.471142+00:00"
+    "discovered_at": "2026-12-07T03:55:33.710058+00:00"
   },
   {
     "id": "unstop:1800622",
@@ -1792,7 +1792,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.617944+00:00"
+    "discovered_at": "2026-12-07T03:55:29.905917+00:00"
   },
   {
     "id": "unstop:1844651",
@@ -1825,7 +1825,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.012929+00:00"
+    "discovered_at": "2026-12-07T03:55:28.001443+00:00"
   },
   {
     "id": "unstop:1839104",
@@ -1860,7 +1860,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.616578+00:00"
+    "discovered_at": "2026-12-07T03:55:29.904495+00:00"
   },
   {
     "id": "unstop:1837898",
@@ -1894,7 +1894,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.616756+00:00"
+    "discovered_at": "2026-12-07T03:55:29.904652+00:00"
   },
   {
     "id": "unstop:1836830",
@@ -1929,7 +1929,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.617088+00:00"
+    "discovered_at": "2026-12-07T03:55:29.905011+00:00"
   },
   {
     "id": "unstop:1841367",
@@ -1962,7 +1962,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.014329+00:00"
+    "discovered_at": "2026-12-07T03:55:28.002758+00:00"
   },
   {
     "id": "devpost:31108",
@@ -1997,7 +1997,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.665703+00:00"
+    "discovered_at": "2026-12-07T03:55:33.940167+00:00"
   },
   {
     "id": "devpost:32060",
@@ -2032,7 +2032,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.665698+00:00"
+    "discovered_at": "2026-12-07T03:55:33.940163+00:00"
   },
   {
     "id": "devpost:31644",
@@ -2066,7 +2066,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.471162+00:00"
+    "discovered_at": "2026-12-07T03:55:33.710073+00:00"
   },
   {
     "id": "devpost:31795",
@@ -2101,7 +2101,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.665708+00:00"
+    "discovered_at": "2026-12-07T03:55:33.940172+00:00"
   },
   {
     "id": "devpost:31797",
@@ -2135,46 +2135,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:27.665713+00:00"
-  },
-  {
-    "id": "unstop:1746234",
-    "source": "Unstop",
-    "title": "Craft N Code (Tamil Nadu)",
-    "url": "https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234",
-    "description": "Craft N Code &ndash; Tamil Nadu State Qualifier This State Round is exclusively for students studying in colleges across Tamil Nadu. Please register only if your institution is located in Tamil Nadu. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Tamil Nadu State Qualifier . This qualifier provides an opportunity for Tamil Nadu's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon , hosted by IIIT Bhubaneswar. The Tamil Nadu State Qualifier will follow a structured evaluation process where teams will get the opportunity to understand the challenge, brainstorm innovative ideas, develop technology-driven solutions, and present their projects. Participants will be evaluated on their problem-solving approach, innovation, technical implementation, creativity, presentation, and overall impact of their solutions. The National Finals of Craft N Code will be held at IIIT Bhubaneswar from 5th to 7th February 2027 , bringing together the top qualifying teams from across India. Craft N Code is more than just a coding competition; it is a platform for solving real-world problems through technology, collaboration, creativity, and innovation. Participants will get the opportunity to transform their ideas into practical solutions while working alongside talented students and developers from across Tamil Nadu. The following are the tracks for the prelims: HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health tools, patient record management, wearable-driven health monitoring, etc. EdTech: Create tools that make learning more personalized, accessible, or effective. This spans adaptive learning platforms, skill-gap assessment tools, accessibility aids for differently-abled learners, solutions for low-resource/rural education, etc. Cybersecurity &amp; Privacy: Tackle problems around securing systems, data, and identities. Ideas can include threat/anomaly detection, secure authentication mechanisms, privacy-preserving data sharing, tools that help everyday users protect themselves online, etc. Mobility &amp; Transportation: Solve for movement of people or goods; traffic optimization, EV charging infrastructure, public transit efficiency, logistics/fleet management, road safety, etc. AgriTech &amp; Food Security: Address challenges across the farm-to-table chain: crop health monitoring, yield prediction, supply chain traceability, market access for farmers, food waste reduction, etc. Open Innovation: No fixed domain &ndash; bring any technically sound idea that solves a genuine problem, even outside the five tracks above. This is the track for interdisciplinary or unconventional ideas. If you're ready to challenge yourself, build innovative solutions, and showcase your technical skills, this is your opportunity to step forward. Let's innovate. Let's build. Let's Craft N Code.",
-    "organizer": "International Institute of Information Technology (IIIT), Bhubaneswar",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-08-30T00:01:00+05:30",
-    "end_date": "2027-02-06T16:00:00+05:30",
-    "registration_deadline": "2026-12-07T07:16:21+05:30",
-    "min_team_size": 2,
-    "max_team_size": 4,
-    "solo_allowed": false,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate",
-      "Management",
-      "Medical",
-      "Law",
-      "Arts, Commerce, Sciences & Others"
-    ],
-    "score": 40,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [Open Innovation, Cybersecurity]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-06T22:15:25.897513+00:00"
+    "discovered_at": "2026-12-07T03:55:33.940176+00:00"
   },
   {
     "id": "unstop:1786652",
@@ -2210,7 +2171,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.012615+00:00"
+    "discovered_at": "2026-12-07T03:55:28.001201+00:00"
   },
   {
     "id": "unstop:1844916",
@@ -2250,7 +2211,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.012783+00:00"
+    "discovered_at": "2026-12-07T03:55:28.001309+00:00"
   },
   {
     "id": "unstop:1837310",
@@ -2283,7 +2244,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:22.013888+00:00"
+    "discovered_at": "2026-12-07T03:55:28.002343+00:00"
   },
   {
     "id": "unstop:1746233",
@@ -2322,7 +2283,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:25.897059+00:00"
+    "discovered_at": "2026-12-07T03:55:31.377259+00:00"
   },
   {
     "id": "unstop:1746232",
@@ -2361,7 +2322,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.618305+00:00"
+    "discovered_at": "2026-12-07T03:55:29.906280+00:00"
   },
   {
     "id": "unstop:1746142",
@@ -2400,7 +2361,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.618371+00:00"
+    "discovered_at": "2026-12-07T03:55:29.906353+00:00"
   },
   {
     "id": "unstop:1831394",
@@ -2439,7 +2400,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.617529+00:00"
+    "discovered_at": "2026-12-07T03:55:29.905458+00:00"
   },
   {
     "id": "unstop:1831393",
@@ -2478,7 +2439,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.617602+00:00"
+    "discovered_at": "2026-12-07T03:55:29.905531+00:00"
   },
   {
     "id": "unstop:1831381",
@@ -2517,7 +2478,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.617684+00:00"
+    "discovered_at": "2026-12-07T03:55:29.905603+00:00"
   },
   {
     "id": "unstop:1831390",
@@ -2556,7 +2517,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.617754+00:00"
+    "discovered_at": "2026-12-07T03:55:29.905675+00:00"
   },
   {
     "id": "unstop:1831389",
@@ -2595,7 +2556,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.617838+00:00"
+    "discovered_at": "2026-12-07T03:55:29.905770+00:00"
   },
   {
     "id": "unstop:1836681",
@@ -2630,6 +2591,6 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-06T22:15:23.616835+00:00"
+    "discovered_at": "2026-12-07T03:55:29.904733+00:00"
   }
 ]

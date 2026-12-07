@@ -4570,5 +4570,50 @@
     "last_notified": "2026-12-06T22:15:30.090411+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1847086": {
+    "title": "Gronex Engineering Cup #2: Production Incident Debugging Contest",
+    "url": "https://unstop.com/hackathons/gronex-engineering-cup-2-production-incident-debugging-contest-gronex-1847086",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-07T14:31:04.567349+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1839978": {
+    "title": "CODEX  Buildathon 2026",
+    "url": "https://unstop.com/hackathons/codex-buildathon-2026-xerox-1839978",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-07T14:31:04.567349+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1847292": {
+    "title": "CGCU AgentForge 2027 – Building the Future of Enterprise AI & Autonomous Systems",
+    "url": "https://unstop.com/hackathons/cgcu-agentforge-2027-building-the-future-of-enterprise-ai-autonomous-systems-cgc-university-mohali-1847292",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-07T14:31:04.567349+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1848111": {
+    "title": "CODEHIVE OPEN TOURNAMENT",
+    "url": "https://unstop.com/hackathons/codehive-open-tournament-code-hive-1848111",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-07T14:31:04.567349+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32072": {
+    "title": "InnovateHER Hackathon: Girls Who Code",
+    "url": "https://hackathon-girls-who-code.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-07T14:31:04.567349+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

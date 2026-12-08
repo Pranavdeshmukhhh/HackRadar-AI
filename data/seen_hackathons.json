@@ -4615,5 +4615,95 @@
     "last_notified": "2026-12-07T14:31:04.567349+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1848639": {
+    "title": "Promptwar hack2skill",
+    "url": "https://unstop.com/hackathons/promptwar-hack2skill-lovely-professional-university-lpu-punjab-1848639",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-08T03:55:00.493274+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1847820": {
+    "title": "MeetAndHack Hackathon",
+    "url": "https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-08T03:55:00.493274+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:31297": {
+    "title": "BUILD 4 ALL",
+    "url": "https://build4all.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-08T03:55:00.493274+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:31905": {
+    "title": "Teens in AI Global Challenge 2027",
+    "url": "https://teens-in-ai.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-08T03:55:00.493274+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1830666": {
+    "title": "VishwaNova 2.0",
+    "url": "https://unstop.com/hackathons/vishwanova-20-mit-world-peace-university-pune-maharashtra-1830666",
+    "score": 65,
+    "source": "Unstop",
+    "last_notified": "2026-12-08T03:55:00.493274+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1842626": {
+    "title": "Bitathon 2027",
+    "url": "https://unstop.com/hackathons/bitathon-2027-goa-institute-of-management-gim-goa-1842626",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-08T03:55:00.493274+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1848499": {
+    "title": "IPL 25.0",
+    "url": "https://unstop.com/hackathons/ipl-250-the-nie-ieee-student-branch-1848499",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-08T03:55:00.493274+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1730325": {
+    "title": "Craft N Code (UP)",
+    "url": "https://unstop.com/hackathons/craft-n-code-up-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhu-1730325",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-08T03:55:00.493274+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1848744": {
+    "title": "Code Kombat",
+    "url": "https://unstop.com/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubane-1848744",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-08T03:55:00.493274+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1846985": {
+    "title": "BUILD2HIRE",
+    "url": "https://unstop.com/hackathons/build2hire-build-scalefox-media-private-limited-1846985",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-08T03:55:00.493274+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

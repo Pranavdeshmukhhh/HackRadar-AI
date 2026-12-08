@@ -4705,5 +4705,59 @@
     "last_notified": "2026-12-08T03:55:00.493274+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1849847": {
+    "title": "ChaiAndCode Hackathon",
+    "url": "https://unstop.com/hackathons/chaiandcode-hackathon-hackwithpune-1849847",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-08T15:03:58.826922+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1849209": {
+    "title": "Skillinf App Design Challenge 2026 – Design the Future of Skillinf",
+    "url": "https://unstop.com/hackathons/skillinf-app-design-challenge-2026-design-the-future-of-skillinf-skillinf-1849209",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-08T15:03:58.826922+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1849795": {
+    "title": "Java training Re-Exam",
+    "url": "https://unstop.com/hackathons/java-training-re-exam-aditya-university-1849795",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-08T15:03:58.826922+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1801235": {
+    "title": "OrbitX - Premier Hackathon by Cosmos: The Science Club",
+    "url": "https://unstop.com/hackathons/orbitx-premier-hackathon-by-cosmos-the-science-club-manipal-university-mu-jaipur-1801235",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-08T15:03:58.826922+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1844747": {
+    "title": "Comminent presents Hacker Town",
+    "url": "https://unstop.com/hackathons/comminent-presents-hacker-town-bmsce-ieee-student-branch-1844747",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-08T15:03:58.826922+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1848793": {
+    "title": "TECHNIKA ’27",
+    "url": "https://unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-08T15:03:58.826922+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

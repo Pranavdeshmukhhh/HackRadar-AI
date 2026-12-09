@@ -4759,5 +4759,50 @@
     "last_notified": "2026-12-08T15:03:58.826922+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1850647": {
+    "title": "Bypass CTF",
+    "url": "https://unstop.com/hackathons/bypass-ctf-army-institute-of-technology-ait-pune-1850647",
+    "score": 100,
+    "source": "Unstop",
+    "last_notified": "2026-12-09T01:33:40.187116+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1850229": {
+    "title": "BUG2GOLD",
+    "url": "https://unstop.com/hackathons/bug2gold-pragati-engineering-college-pec-surampalem-1850229",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-09T01:33:40.187116+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1850452": {
+    "title": "30-Day AI Agent Challenge – Build a Working AI Agent, Get It Verified | OfEd Professionals",
+    "url": "https://unstop.com/hackathons/30-day-ai-agent-challenge-build-a-working-ai-agent-get-it-verified-ofed-professionals-ofpeople-foundation-1850452",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-09T01:33:40.187116+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1850693": {
+    "title": "Hackathon/Codechallenges",
+    "url": "https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-09T01:33:40.187116+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1844967": {
+    "title": "Hackwise: The Hackathon Event | IRIS'27",
+    "url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-09T01:33:40.187116+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

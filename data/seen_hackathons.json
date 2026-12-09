@@ -4804,5 +4804,32 @@
     "last_notified": "2026-12-09T01:33:40.187116+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1851982": {
+    "title": "Bug2Gold",
+    "url": "https://unstop.com/hackathons/bug2gold-pragati-university-1851982",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-09T13:59:57.686666+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1850966": {
+    "title": "JustCodeIt Hackathon",
+    "url": "https://unstop.com/hackathons/justcodeit-hackathon-justcode-1850966",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-09T13:59:57.686666+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1833928": {
+    "title": "RAGNATHON – Hackathon ",
+    "url": "https://unstop.com/hackathons/ragnathon-hackathon-vision-beyond-tommorow-avantika-university-1833928",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-09T13:59:57.686666+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

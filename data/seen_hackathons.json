@@ -4831,5 +4831,77 @@
     "last_notified": "2026-12-09T13:59:57.686666+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1852459": {
+    "title": "Code Club Online Assessment- For First Year Students",
+    "url": "https://unstop.com/hackathons/code-club-online-assessment-for-first-year-students-mkssss-cummins-college-of-engineering-for-women-ccoew-pun-1852459",
+    "score": 100,
+    "source": "Unstop",
+    "last_notified": "2026-12-10T04:57:45.100528+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1851398": {
+    "title": "Klymb AI Hackathon 2026: One Hackathon, Two Ways to Build",
+    "url": "https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-klymb-ai-1851398",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-10T04:57:45.100528+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1852831": {
+    "title": "AI AGENT HACKATHON 2026",
+    "url": "https://unstop.com/hackathons/ai-agent-hackathon-2026-cosmicraft-labs-1852831",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-10T04:57:45.100528+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1853268": {
+    "title": "AARAMBH -The HR Hackathon",
+    "url": "https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-10T04:57:45.100528+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32093": {
+    "title": "FRONTIER//26",
+    "url": "https://frontier26.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-10T04:57:45.100528+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1852167": {
+    "title": "Code Wars",
+    "url": "https://unstop.com/hackathons/code-wars-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852167",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-10T04:57:45.100528+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1852166": {
+    "title": "MLCodefest Hackathon",
+    "url": "https://unstop.com/hackathons/mlcodefest-hackathon-prometeo-70-indian-institute-of-technology-iit-jodhpur-1852166",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-10T04:57:45.100528+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1852523": {
+    "title": "CODEATHON '27 – Innovate. Build. Transform.",
+    "url": "https://unstop.com/hackathons/codeathon-27-innovate-build-transform-sri-eshwar-college-of-engineering-sece-1852523",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-10T04:57:45.100528+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

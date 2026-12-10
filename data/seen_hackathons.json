@@ -4903,5 +4903,77 @@
     "last_notified": "2026-12-10T04:57:45.100528+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1852026": {
+    "title": "IDC-THINK-WAVE 2026",
+    "url": "https://unstop.com/hackathons/idc-think-wave-2026-zeal-college-of-engineering-and-research-pune-1852026",
+    "score": 85,
+    "source": "Unstop",
+    "last_notified": "2026-12-10T20:36:15.076116+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1854634": {
+    "title": "DevSprint 2027 - National Online Hackathon",
+    "url": "https://unstop.com/hackathons/devsprint-2027-national-online-hackathon-ibm-user-group-jalandhar-1854634",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-10T20:36:15.076116+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1854919": {
+    "title": "Build With Nova 2.0",
+    "url": "https://unstop.com/hackathons/build-with-nova-20-bridgeye-1854919",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-10T20:36:15.076116+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1854313": {
+    "title": "Big'O'Battle",
+    "url": "https://unstop.com/hackathons/bigobattle-prometeo-70-indian-institute-of-technology-iit-jodhpur-1854313",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-10T20:36:15.076116+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1849632": {
+    "title": "We4Tech 6.5",
+    "url": "https://unstop.com/hackathons/we4tech-65-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-research-mumbai-wesc-1849632",
+    "score": 65,
+    "source": "Unstop",
+    "last_notified": "2026-12-10T20:36:15.076116+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1849206": {
+    "title": "Road Safety Hackathon 2027",
+    "url": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-10T20:36:15.076116+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1853976": {
+    "title": "Cryptic Hunt",
+    "url": "https://unstop.com/hackathons/cryptic-hunt-prometeo-70-indian-institute-of-technology-iit-jodhpur-1853976",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-10T20:36:15.076116+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32057": {
+    "title": "Ryze Hacks 2026",
+    "url": "https://ryzehacks.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-10T20:36:15.076116+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

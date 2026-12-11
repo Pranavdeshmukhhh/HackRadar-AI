@@ -4975,5 +4975,23 @@
     "last_notified": "2026-12-10T20:36:15.076116+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "devpost:32230": {
+    "title": "HackTheFashion Global'26",
+    "url": "https://hackthefashion-global-26.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-11T10:45:13.505943+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32133": {
+    "title": "Creators AI Winter Challenge ",
+    "url": "https://creators-ai-winter-challenge.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-11T10:45:13.505943+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

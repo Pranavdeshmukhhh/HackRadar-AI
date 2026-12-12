@@ -5056,5 +5056,23 @@
     "last_notified": "2026-12-12T03:54:45.622952+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1856637": {
+    "title": "First Orbit — Build using Kepler",
+    "url": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-12T19:10:15.387729+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1858368": {
+    "title": "EnCode 2027: Code To Innovate",
+    "url": "https://unstop.com/hackathons/encode-2027-code-to-innovate-udgam27-iit-guwahati-1858368",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-12T19:10:15.387729+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

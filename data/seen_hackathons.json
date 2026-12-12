@@ -4993,5 +4993,68 @@
     "last_notified": "2026-12-11T10:45:13.505943+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1847407": {
+    "title": "Sherlock'D : A Detective-Themed Capture the Flag Challenge ",
+    "url": "https://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-12T03:54:45.622952+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1856934": {
+    "title": "SPICE 01",
+    "url": "https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-12T03:54:45.622952+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1856898": {
+    "title": "Moss Inference Hackathon (Bengaluru Edition): Build Sub-200ms AI Agents.",
+    "url": "https://unstop.com/hackathons/moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-12T03:54:45.622952+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1854332": {
+    "title": "CodeSpark India 2027 – National-Level Hackathon ",
+    "url": "https://unstop.com/hackathons/codespark-india-2027-national-level-hackathon-kakaraparti-bhavanarayana-kbn-college-kothapet-vijayawada-1854332",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-12T03:54:45.622952+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1856112": {
+    "title": "EBHIGNA 2K27 Bug2Gold",
+    "url": "https://unstop.com/hackathons/ebhigna-2k27-bug2gold-pragati-university-1856112",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-12T03:54:45.622952+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:31873": {
+    "title": "HackOut! 2027",
+    "url": "https://hackout-branchout.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-12T03:54:45.622952+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32261": {
+    "title": "STEM For Tomorrow",
+    "url": "https://stem-for-tomorrow.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-12T03:54:45.622952+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

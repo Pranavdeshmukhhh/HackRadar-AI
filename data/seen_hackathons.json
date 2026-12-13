@@ -5074,5 +5074,59 @@
     "last_notified": "2026-12-12T19:10:15.387729+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1859127": {
+    "title": "Baloon National Hackathon 2.0",
+    "url": "https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-13T08:20:21.212774+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1859609": {
+    "title": "ASIA Hackathon ",
+    "url": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-13T08:20:21.212774+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1859718": {
+    "title": "Hack On-Line",
+    "url": "https://unstop.com/hackathons/hack-on-line-hack-on-line-1859718",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-13T08:20:21.212774+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32161": {
+    "title": "Hackstead: Winterfest",
+    "url": "https://hackstead.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-13T08:20:21.212774+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32071": {
+    "title": "AWS Partnerships re:Imagined - Agents and Automations Hackathon",
+    "url": "https://awspartnerautomation.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-13T08:20:21.212774+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32265": {
+    "title": "Innovate for Impact",
+    "url": "https://innovate-for-impact-32265.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-13T08:20:21.212774+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

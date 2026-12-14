@@ -5155,5 +5155,41 @@
     "last_notified": "2026-12-14T00:23:07.655792+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1862855": {
+    "title": "Script Wars 2026",
+    "url": "https://unstop.com/hackathons/script-wars-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1862855",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-14T15:06:38.733162+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1860594": {
+    "title": "Open Source Code Camp 2.0 – Open-Source Coding Competition",
+    "url": "https://unstop.com/hackathons/open-source-code-camp-20-open-source-coding-competition-atal-bihari-vajpayee-indian-institute-of-information--1860594",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-14T15:06:38.733162+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1861419": {
+    "title": "Robotrix - IEEE Hackathon ",
+    "url": "https://unstop.com/hackathons/robotrix-ieee-hackathon-nitk-surathkal-1861419",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-14T15:06:38.733162+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32103": {
+    "title": "Syntax Hacks 2026",
+    "url": "https://syntax-hacks-2026.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-14T15:06:38.733162+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

@@ -5128,5 +5128,32 @@
     "last_notified": "2026-12-13T08:20:21.212774+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1860794": {
+    "title": "Hacktron 2026  ",
+    "url": "https://unstop.com/hackathons/hacktron-2026-shree-venkateshwara-hi-tech-engineering-college-1860794",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-14T00:23:07.655792+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32228": {
+    "title": "ConstructEd 2026",
+    "url": "https://constructed-2026.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-14T00:23:07.655792+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1859645": {
+    "title": "ACM CodeNite 2027",
+    "url": "https://unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-14T00:23:07.655792+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

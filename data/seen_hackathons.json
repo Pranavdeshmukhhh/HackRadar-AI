@@ -5191,5 +5191,131 @@
     "last_notified": "2026-12-14T15:06:38.733162+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1862838": {
+    "title": "Maharashtra Student Innovation Hackathon 2027 ",
+    "url": "https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838",
+    "score": 105,
+    "source": "Unstop",
+    "last_notified": "2026-12-15T12:22:02.913366+00:00",
+    "is_nagpur_local": true,
+    "solo_allowed": true
+  },
+  "unstop:1864183": {
+    "title": "HackTheData",
+    "url": "https://unstop.com/hackathons/hackthedata-neta-ji-shuabsh-university-of-technology-1864183",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-15T12:22:02.913366+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1865177": {
+    "title": " ZŌKEI JAM - 造形",
+    "url": "https://unstop.com/hackathons/zokei-jam-opencode-indian-institute-of-information-technology-iiit-allahabad-1865177",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-15T12:22:02.913366+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1860307": {
+    "title": "AI Agent Innovation Challenge 2026",
+    "url": "https://unstop.com/hackathons/ai-agent-innovation-challenge-2026-hp-tech-board-1860307",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-15T12:22:02.913366+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1863062": {
+    "title": "Hacknova - National Level Innovation and Technology Hackathon",
+    "url": "https://unstop.com/hackathons/hacknova-national-level-innovation-and-technology-hackathon-bharat-academix-1863062",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-15T12:22:02.913366+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1864011": {
+    "title": "Quackathon - 24-Hour Coding Agent Hackathon by Produck",
+    "url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-15T12:22:02.913366+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1863695": {
+    "title": "Code Guerra 2026",
+    "url": "https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1863695",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-15T12:22:02.913366+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1865172": {
+    "title": "Data Blitz 2026",
+    "url": "https://unstop.com/hackathons/data-blitz-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1865172",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-15T12:22:02.913366+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1857389": {
+    "title": "Hack Devengers 3.0",
+    "url": "https://unstop.com/hackathons/hack-devengers-30-devengers-1857389",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-15T12:22:02.913366+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1860418": {
+    "title": "CYBER CYPHER 6.0",
+    "url": "https://unstop.com/hackathons/cyber-cypher-60-taqneeq-190-mukesh-patel-school-of-technology-management-engineering-1860418",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-15T12:22:02.913366+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1829233": {
+    "title": "TEKZITHON 2027 – National Level 36-Hour Hardware Hackathon",
+    "url": "https://unstop.com/hackathons/tekzithon-2027-national-level-36-hour-hardware-hackathon-st-peters-engineering-college-1829233",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-15T12:22:02.913366+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1847824": {
+    "title": "SWARM Hackathon",
+    "url": "https://unstop.com/hackathons/swarm-hackathon-sri-shakthi-institute-of-engineeing-and-technology-1847824",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-15T12:22:02.913366+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1864049": {
+    "title": "HackNovax'27",
+    "url": "https://unstop.com/hackathons/hacknovax27-hacknovax27-saveetha-school-of-engineering-1864049",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-15T12:22:02.913366+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1851287": {
+    "title": "INCURSION 1.0 - One Reality. Infinite Possibilities.",
+    "url": "https://unstop.com/hackathons/incursion-10-one-reality-infinite-possibilities-innovation-diy-club-mits-du-gwalior-1851287",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-15T12:22:02.913366+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

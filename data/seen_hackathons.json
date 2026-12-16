@@ -5479,5 +5479,95 @@
     "last_notified": "2026-12-16T06:14:49.323529+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1867646": {
+    "title": "Cosmothon Junior",
+    "url": "https://unstop.com/hackathons/cosmothon-junior-cosmino-1867646",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T17:42:55.420739+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1867330": {
+    "title": "Agentic AI Hackathon ",
+    "url": "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1867330",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T17:42:55.420739+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1867352": {
+    "title": "AI Product Buildathon",
+    "url": "https://unstop.com/hackathons/ai-product-buildathon-product-space-1867352",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T17:42:55.420739+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1867476": {
+    "title": "Ai Agent Sprint Hackathon",
+    "url": "https://unstop.com/hackathons/ai-agent-sprint-hackathon-product-space-1867476",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T17:42:55.420739+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1867451": {
+    "title": "Agentic Product Hackathon",
+    "url": "https://unstop.com/hackathons/agentic-product-hackathon-product-space-1867451",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T17:42:55.420739+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1867659": {
+    "title": "HACK KRMU 6.0",
+    "url": "https://unstop.com/hackathons/hack-krmu-60-kr-mangalam-university-1867659",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T17:42:55.420739+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32285": {
+    "title": "AI for Humanity",
+    "url": "https://ai-for-humanity.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-16T17:42:55.420739+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "hackerearth:forge-2027-2": {
+    "title": "FORGE 2027 - dec",
+    "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027-2/",
+    "score": 75,
+    "source": "HackerEarth",
+    "last_notified": "2026-12-16T17:42:55.420739+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1858769": {
+    "title": "National Level Project Hackathon ",
+    "url": "https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T17:42:55.420739+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1868053": {
+    "title": "Coding in Christmas",
+    "url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T17:42:55.420739+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

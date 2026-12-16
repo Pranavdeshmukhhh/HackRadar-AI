@@ -5569,5 +5569,41 @@
     "last_notified": "2026-12-16T17:42:55.420739+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1867890": {
+    "title": "SuperKreatives Buildathon",
+    "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T23:40:38.863850+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1868505": {
+    "title": "Craft N Code IIT-M BS",
+    "url": "https://unstop.com/hackathons/craft-n-code-iit-m-bs-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-ii-1868505",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T23:40:38.863850+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1868952": {
+    "title": "QuantFest",
+    "url": "https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T23:40:38.863850+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1868499": {
+    "title": "Competitive Programming",
+    "url": "https://unstop.com/hackathons/competitive-programming-technika-birla-institute-of-technology-bit-mesra-patna-campus-1868499",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T23:40:38.863850+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

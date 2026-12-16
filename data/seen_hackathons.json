@@ -5317,5 +5317,167 @@
     "last_notified": "2026-12-15T12:22:02.913366+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1865683": {
+    "title": "XGEN AI",
+    "url": "https://unstop.com/hackathons/xgen-ai-xiarch-solutions-1865683",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1845929": {
+    "title": "Pulse Quest",
+    "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1861730": {
+    "title": "Innov-AI-thon",
+    "url": "https://unstop.com/hackathons/innov-ai-thon-elan-nvision-2027-iit-hyderabad-1861730",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1867112": {
+    "title": "Mackathons Primus 2026 | ₹70,000 Prize Pool Hackathon",
+    "url": "https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1866812": {
+    "title": "CADDATHON",
+    "url": "https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-1866812",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1845850": {
+    "title": "Code Clash",
+    "url": "https://unstop.com/hackathons/code-clash-elan-nvision-2027-iit-hyderabad-1845850",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1845922": {
+    "title": "Blockchain Hackathon",
+    "url": "https://unstop.com/hackathons/blockchain-hackathon-elan-nvision-2027-iit-hyderabad-1845922",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1845849": {
+    "title": "Enigma CTF",
+    "url": "https://unstop.com/hackathons/enigma-ctf-elan-nvision-2027-iit-hyderabad-1845849",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1865347": {
+    "title": "Showdownn",
+    "url": "https://unstop.com/hackathons/showdownn-mukti-nit-durgapur-1865347",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1849884": {
+    "title": "Java Re-Assessment",
+    "url": "https://unstop.com/hackathons/java-re-assessment-aditya-university-1849884",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1866404": {
+    "title": "Code Craft",
+    "url": "https://unstop.com/hackathons/code-craft-anurag-university-1866404",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1845918": {
+    "title": "Game Jam",
+    "url": "https://unstop.com/hackathons/game-jam-elan-nvision-2027-iit-hyderabad-1845918",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1866367": {
+    "title": "INVENTRA 2026 – National Innovation Hackathon",
+    "url": "https://unstop.com/hackathons/inventra-2026-national-innovation-hackathon-altairx-tech-1866367",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1845920": {
+    "title": "Dev Duel",
+    "url": "https://unstop.com/hackathons/dev-duel-elan-nvision-2027-iit-hyderabad-1845920",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1856859": {
+    "title": "LOOP 2.0 - National Level Hackathon",
+    "url": "https://unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1854921": {
+    "title": "CodeStorm",
+    "url": "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1854921",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1866058": {
+    "title": "Shaastra FedEx Hackathon 2027",
+    "url": "https://unstop.com/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1866438": {
+    "title": "The CodeSolstice ",
+    "url": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-16T06:14:49.323529+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

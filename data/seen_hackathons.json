@@ -5659,5 +5659,68 @@
     "last_notified": "2026-12-17T11:23:05.838975+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1844726": {
+    "title": "Nirmaan '27",
+    "url": "https://unstop.com/hackathons/nirmaan-27-mukesh-patel-school-of-technology-management-and-engineering-nmims-mumbai-1844726",
+    "score": 100,
+    "source": "Unstop",
+    "last_notified": "2026-12-17T17:29:17.173275+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1870094": {
+    "title": "Ekam AI Build Sprint: Chatbot Accuracy Challenge",
+    "url": "https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-17T17:29:17.173275+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1870723": {
+    "title": "WEFARO AI Creator Challenge 2027 — Win a Custom Website & Brand Identity",
+    "url": "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-17T17:29:17.173275+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1868247": {
+    "title": "HackBeyondBorders Hackathon",
+    "url": "https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-17T17:29:17.173275+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1870719": {
+    "title": "Project Zero 2027 | International 36-Hour Online Hackathon",
+    "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-17T17:29:17.173275+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1866770": {
+    "title": "BUILD&BREAK || E-Summit '27",
+    "url": "https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-17T17:29:17.173275+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1870235": {
+    "title": "HACKASTRA1.0",
+    "url": "https://unstop.com/hackathons/hackastra10-ellusion-the-technical-society-1870235",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-17T17:29:17.173275+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

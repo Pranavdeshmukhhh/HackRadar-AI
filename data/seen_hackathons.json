@@ -5605,5 +5605,59 @@
     "last_notified": "2026-12-16T23:40:38.863850+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1861107": {
+    "title": "ShipFast",
+    "url": "https://unstop.com/hackathons/shipfast-acm-student-chapter-xim-university-1861107",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-17T11:23:05.838975+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1868991": {
+    "title": "Innovators Hub Hackathon 2K27",
+    "url": "https://unstop.com/hackathons/innovators-hub-hackathon-2k27-code-crate-1868991",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-17T11:23:05.838975+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1870113": {
+    "title": "BuildWithPrompts Hackathon",
+    "url": "https://unstop.com/hackathons/buildwithprompts-hackathon-buildx-1870113",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-17T11:23:05.838975+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1869532": {
+    "title": "HACK DEVENGERS 3.0 ",
+    "url": "https://unstop.com/hackathons/hack-devengers-30-drvirendra-swarup-institute-of-computer-studies-1869532",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-17T11:23:05.838975+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1869009": {
+    "title": "HackForTomorrow Hackathon",
+    "url": "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-17T11:23:05.838975+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32318": {
+    "title": "Hack4Service: AcessHack",
+    "url": "https://hack4service-neurohack.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-17T11:23:05.838975+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

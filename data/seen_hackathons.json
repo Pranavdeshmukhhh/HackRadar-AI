@@ -5722,5 +5722,41 @@
     "last_notified": "2026-12-17T17:29:17.173275+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1862660": {
+    "title": "Vibe-A-Thon 2026 | The 18-Hour AI Build-a-Thon",
+    "url": "https://unstop.com/hackathons/vibe-a-thon-2026-the-18-hour-ai-build-a-thon-sipna-college-of-engineering-and-technology-scet-amravati-1862660",
+    "score": 120,
+    "source": "Unstop",
+    "last_notified": "2026-12-18T14:33:55.969610+00:00",
+    "is_nagpur_local": true,
+    "solo_allowed": true
+  },
+  "unstop:1760483": {
+    "title": "SharkHack 2027",
+    "url": "https://unstop.com/hackathons/sharkhack-2027-impulse-1760483",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-18T14:33:55.969610+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1872132": {
+    "title": "MCA - Coding Assessment",
+    "url": "https://unstop.com/hackathons/mca-coding-assessment-aditya-university-1872132",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-18T14:33:55.969610+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1872189": {
+    "title": "CodeDreamer Hackathon",
+    "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-18T14:33:55.969610+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

@@ -5758,5 +5758,50 @@
     "last_notified": "2026-12-18T14:33:55.969610+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "devpost:32197": {
+    "title": "Nebius AI Builder Hackathon",
+    "url": "https://nebiusaibuilderhackathon.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-18T19:24:05.527998+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2": {
+    "title": "Full Stack Developer Specialist – Applied AI and Engineering",
+    "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
+    "score": 75,
+    "source": "HackerEarth",
+    "last_notified": "2026-12-18T19:24:05.527998+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "hackerearth:google-operations-center-codequest-front-end-developer-specialist": {
+    "title": "Developer Specialist (Front-End)",
+    "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/",
+    "score": 75,
+    "source": "HackerEarth",
+    "last_notified": "2026-12-18T19:24:05.527998+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1870928": {
+    "title": "JoyStix Winter Game Jam",
+    "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-18T19:24:05.527998+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1871073": {
+    "title": "Inner Circle Hack '26 ",
+    "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-18T19:24:05.527998+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

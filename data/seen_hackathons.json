@@ -5803,5 +5803,32 @@
     "last_notified": "2026-12-18T19:24:05.527998+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "hackerearth:bharatgen-hackathon-2026": {
+    "title": "Patram Innovision Hackathon by BharatGen",
+    "url": "https://www.hackerearth.com/challenges/hackathon/bharatgen-hackathon-2026/",
+    "score": 75,
+    "source": "HackerEarth",
+    "last_notified": "2026-12-18T23:15:43.676052+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32282": {
+    "title": "UrbanForge: Engineering Tomorrow's Cities",
+    "url": "https://urbanforge.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-18T23:15:43.676052+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32017": {
+    "title": "Inceptrix 3.0",
+    "url": "https://inceptrix-hackathon.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-18T23:15:43.676052+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

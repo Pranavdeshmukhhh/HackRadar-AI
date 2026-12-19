@@ -5839,5 +5839,32 @@
     "last_notified": "2026-12-19T03:22:05.889567+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1851375": {
+    "title": "HACKMoR 2027",
+    "url": "https://unstop.com/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-19T15:17:02.523402+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1874279": {
+    "title": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027",
+    "url": "https://unstop.com/hackathons/hirext-dsa-dangal-24-hour-dsa-hackathon-2027-hirext-intelligence-private-limited-1874279",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-19T15:17:02.523402+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1874325": {
+    "title": "DSA CHALLENGE 2026 ",
+    "url": "https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-19T15:17:02.523402+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

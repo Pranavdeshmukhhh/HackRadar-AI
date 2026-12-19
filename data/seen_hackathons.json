@@ -5866,5 +5866,41 @@
     "last_notified": "2026-12-19T15:17:02.523402+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1874821": {
+    "title": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
+    "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-19T19:27:19.222061+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1874819": {
+    "title": "HackTheThrone Hackathon",
+    "url": "https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-19T19:27:19.222061+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:30455": {
+    "title": "Cosmo Hacks 2026",
+    "url": "https://cosmohacks.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-19T19:27:19.222061+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1874966": {
+    "title": "Hack&Chill 4.0",
+    "url": "https://unstop.com/hackathons/hackchill-40-gdgc-adgips-1874966",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-19T19:27:19.222061+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

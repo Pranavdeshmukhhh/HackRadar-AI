@@ -36,7 +36,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.514185+00:00"
+    "discovered_at": "2026-12-19T09:46:58.820308+00:00"
   },
   {
     "id": "unstop:1862838",
@@ -76,7 +76,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.090012+00:00"
+    "discovered_at": "2026-12-19T09:47:00.343203+00:00"
   },
   {
     "id": "college:axisvnitin",
@@ -112,7 +112,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:05.694622+00:00"
+    "discovered_at": "2026-12-19T09:47:06.686854+00:00"
   },
   {
     "id": "unstop:1844726",
@@ -153,43 +153,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.514671+00:00"
-  },
-  {
-    "id": "college:mindsparkorg",
-    "source": "CollegePortal",
-    "title": "MindSpark '26 | 20th Edition Annual National Technical Festival | COEP Tech",
-    "url": "https://mind-spark.org",
-    "description": "College hackathon detected at mind-spark.org. Check official portal for rules and registration.",
-    "organizer": "mind-spark.org",
-    "venue": "mind-spark.org",
-    "mode": "In-Person",
-    "city": null,
-    "state": null,
-    "country": null,
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "min_team_size": 1,
-    "max_team_size": 4,
-    "solo_allowed": true,
-    "eligibility": "College and Engineering Students",
-    "prize_pool": "Prizes & Cash Awards",
-    "tracks": [
-      "Software",
-      "Web Development",
-      "AI/ML"
-    ],
-    "score": 85,
-    "matched_reasons": [
-      "🏢 **Maharashtra Proximity** (+25 pts) [Coep]",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, ML, Web Development]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": true,
-    "is_active": true,
-    "discovered_at": "2026-12-19T03:22:05.013091+00:00"
+    "discovered_at": "2026-12-19T09:46:58.819847+00:00"
   },
   {
     "id": "unstop:1861107",
@@ -229,7 +193,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.516517+00:00"
+    "discovered_at": "2026-12-19T09:46:58.820840+00:00"
   },
   {
     "id": "unstop:1867890",
@@ -263,7 +227,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.088667+00:00"
+    "discovered_at": "2026-12-19T09:46:58.821046+00:00"
   },
   {
     "id": "unstop:1867646",
@@ -297,14 +261,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.515148+00:00"
+    "discovered_at": "2026-12-19T09:46:58.820187+00:00"
   },
   {
     "id": "unstop:1862855",
     "source": "Unstop",
     "title": "Script Wars 2026",
     "url": "https://unstop.com/hackathons/script-wars-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1862855",
-    "description": "Get ready for SCRIPT WARS 2026, an intense 24-hour frontend development competition where speed, creativity, and coding skills collide! As part of OpenCode 2026, Script Wars challenges developers to build high-quality web experiences using pure Vanilla HTML, CSS, and JavaScript. Website : geekhaven-scriptwars-2026.vercel.app Participants will compete individually across five progressively challenging missions, testing their frontend development skills, problem-solving abilities, and attention to detail. NOTE : Submissions will be accepted only on geekhaven-scriptwars-2026.vercel.app , so do Register on this website also. Event Highlights Duration: 24 Hours Date: 20 December 2026 Mode: Online Participation: Individual (Solo) Prize Pool: ₹5,000 Total Challenges: 5 Participants must use: HTML CSS Vanilla JavaScript Strictly No Frameworks: React, Bootstrap, Tailwind CSS, external UI libraries, physics engines, or third-party libraries are permitted. Challenge Structure There will be five missions: 2 Easy Challenges &ndash; 100 points each 2 Moderate Challenges &ndash; 200 points each 1 Difficult Challenge &ndash; 400 points All five missions will unlock automatically at the beginning of the competition. Rules &amp; Guidelines This is an individual participation event. Participants must use only Vanilla HTML, CSS, and JavaScript. Each completed challenge must be submitted separately. Participants must provide their public GitHub repository URL and deployed live demo URL. Each submission must be made before the 24-hour competition window ends. Partial points may be awarded based on completed checkpoints. Solutions will be evaluated based on acceptance criteria, code quality, user experience, originality, and error-free execution. All submissions must follow the official event guidelines. Deployment Requirements Participants must: Push their solutions to a public GitHub repository. Include a clear README.md. Deploy their projects using Vercel, Netlify, or GitHub Pages. Organized by: GeekHaven &times; OpenCode, IIIT Allahabad",
+    "description": "Get ready for SCRIPT WARS 2026, an intense 24-hour frontend development competition where speed, creativity, and coding skills collide! As part of OpenCode 2026, Script Wars challenges developers to build high-quality web experiences using pure Vanilla HTML, CSS, and JavaScript. Website : geekhaven-scriptwars-2026.vercel.app Participants will compete individually across five progressively challenging missions, testing their frontend development skills, problem-solving abilities, and attention to detail. NOTE : Submissions will be accepted only on geekhaven-scriptwars-2026.vercel.app , so do Register on this website also. Event Highlights Duration: 24 Hours Date: 20 December 2026 Mode: Online Participation: Individual (Solo) Prize Pool: ₹5,000 Total Challenges: 5 Participants must use: HTML CSS Vanilla JavaScript Strictly No Frameworks: React, Bootstrap, Tailwind CSS, external UI libraries, physics engines, or third-party libraries are permitted. Challenge Structure There will be five missions: 2 Easy Challenges &ndash; 100 points each 2 Moderate Challenges &ndash; 200 points each 1 Difficult Challenge &ndash; 400 points All five missions will unlock automatically at the beginning of the competition. Rules &amp; Guidelines This is an individual participation event. Participants must use only Vanilla HTML, CSS, and JavaScript. Each completed challenge must be submitted separately. Participants must provide their public GitHub repository URL and deployed live demo URL. Each submission must be made before the 24-hour competition window ends. Partial points may be awarded based on completed checkpoints. Solutions will be evaluated based on acceptance criteria, code quality, user experience, originality, and error-free execution. All submissions must follow the official event guidelines. Deployment Requirements Participants must: Push their solutions to a public GitHub repository. Include a clear README.md. Deploy their projects using Vercel, Netlify, or GitHub Pages. Title Sponsor &ndash; Abekus We are proud to have Abekus as the Title Sponsor of Script Wars 2026! Abekus is an AI-powered career platform helping job seekers discover opportunities, find career matches, and upskill for their professional journeys. Explore Abekus: https://abekus.ai/ Organized by: WebDev Wing, GeekHaven &times; OpenCode, IIIT Allahabad",
     "organizer": "Indian Institute of Information Technology (IIIT), Allahabad",
     "venue": "Online",
     "mode": "Online",
@@ -326,12 +290,12 @@
     "matched_reasons": [
       "🌐 **Accessible Online Mode** (+15 pts)",
       "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [Frontend]"
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, Frontend]"
     ],
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.102840+00:00"
+    "discovered_at": "2026-12-19T09:47:01.907519+00:00"
   },
   {
     "id": "unstop:1865683",
@@ -366,7 +330,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.091003+00:00"
+    "discovered_at": "2026-12-19T09:47:00.344211+00:00"
   },
   {
     "id": "unstop:1845929",
@@ -406,7 +370,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.089562+00:00"
+    "discovered_at": "2026-12-19T09:47:00.343016+00:00"
   },
   {
     "id": "unstop:1861730",
@@ -447,7 +411,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.090377+00:00"
+    "discovered_at": "2026-12-19T09:47:00.343787+00:00"
   },
   {
     "id": "unstop:1850229",
@@ -487,14 +451,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.104935+00:00"
+    "discovered_at": "2026-12-19T09:47:01.908821+00:00"
   },
   {
     "id": "unstop:1865177",
     "source": "Unstop",
     "title": " ZŌKEI JAM - 造形",
     "url": "https://unstop.com/hackathons/zokei-jam-opencode-indian-institute-of-information-technology-iiit-allahabad-1865177",
-    "description": "Welcome to Zōkei Jam , a 3D Room Modelling Jam organised in association with OpenCode '26, GeekHaven, IIITA! Your challenge is simple: create a 3D room inspired by a common theme that will be revealed when the jam begins. Your room can be anything you imagine. A cosy bedroom, a Pok&eacute;mon-inspired laboratory, a Resident Evil-style safe room, an abandoned library, a futuristic spaceship or something entirely your own. Choose your setting, experiment with your style and bring your little world to life. One theme. Countless interpretations. Join the JAM : https://itch.io/jam/zkei-jam Rules &amp; Guidelines Your submission must be an original 3D room created during the jam. You are free to choose your software, art style, setting and camera angle. Recreating rooms inspired by existing games, films or other media is allowed, but using ripped or stolen assets is strictly prohibited. Third-party models are not allowed. Create your models yourself. Generative AI must not be used to create your actual 3D environment or final renders. NSFW, sexually explicit, hateful or discriminatory content is not allowed. Horror and fictional violence are welcome, but please include content warnings for graphic or disturbing material. Each participant may submit only one entry. Multiple submissions from the same participant are not allowed. Be respectful of other participants. Plagiarism, impersonation and vote manipulation are strictly prohibited. Submission Requirements Your itch.io project page will serve as the showcase for your room, while a single ZIP file will contain your actual project files at https://itch.io/jam/zkei-jam Itch.io Project Page Give your creation its own little space! Your itch.io page must include: Cover Image: Create a custom cover image that represents your room and gives it its own identity. Screenshots: Include at least 2 clear renders or screenshots of your finished room. You may showcase different angles and close-up details. GIFs (Optional): Add GIFs to showcase animations, moving elements or interesting details. Description: Give your room a name and briefly explain your concept and its connection to the theme. Credits: Mention and properly credit any third-party assets you have used. Feel free to customise your itch.io page however you like! Experiment with its layout, add your own artwork and make it a reflection of your creation. Your itch.io page is your showcase, but only the contents of your submitted ZIP file will be evaluated. Customising your page is encouraged, but it will not affect your judging score. ZIP File Submission Upload one ZIP file containing the following: Project File: Your original 3D project file, created using your preferred modelling software. Textures &amp; Assets: Include all necessary textures, materials and external resources required to open your project. Showcase Video: A short video presenting your completed room. No voiceover or editing is required; music is optional! Important: Your project must be importable and viewable in Blender, regardless of the software used to create it. Please ensure that all required files are included and your project opens correctly before submitting. A Few Things to Remember Submissions must be completed within the official jam period. You retain ownership of your original work. By submitting, you grant the organisers permission to showcase your work with appropriate creator credit for jam-related and OpenCode promotions. The organisers reserve the right to remove entries that violate the rules and guidelines. Get Creative! A room doesn't have to be perfect to be worth creating. Pay attention to the little details, experiment with your ideas and give your imagination a form. There are no limits to how you interpret the theme. Make something cosy, mysterious, futuristic, nostalgic or completely unexpected. Happy modelling! In association with OpenCode '26 | GeekHaven, IIITA.",
+    "description": "Welcome to Zōkei Jam , a 3D Room Modelling Jam organised in association with OpenCode '26, GeekHaven, IIITA! Your challenge is simple: create a 3D room inspired by a common theme that will be revealed when the jam begins. Your room can be anything you imagine. A cosy bedroom, a Pok&eacute;mon-inspired laboratory, a Resident Evil-style safe room, an abandoned library, a futuristic spaceship or something entirely your own. Choose your setting, experiment with your style and bring your little world to life. One theme. Countless interpretations. Join the JAM : https://itch.io/jam/zkei-jam Rules &amp; Guidelines Your submission must be an original 3D room created during the jam. You are free to choose your software, art style, setting and camera angle. Recreating rooms inspired by existing games, films or other media is allowed, but using ripped or stolen assets is strictly prohibited. Third-party models are not allowed. Create your models yourself. Generative AI must not be used to create your actual 3D environment or final renders. NSFW, sexually explicit, hateful or discriminatory content is not allowed. Horror and fictional violence are welcome, but please include content warnings for graphic or disturbing material. Each participant may submit only one entry. Multiple submissions from the same participant are not allowed. Be respectful of other participants. Plagiarism, impersonation and vote manipulation are strictly prohibited. Submission Requirements Your itch.io project page will serve as the showcase for your room, while a single ZIP file will contain your actual project files at https://itch.io/jam/zkei-jam Itch.io Project Page Give your creation its own little space! Your itch.io page must include: Cover Image: Create a custom cover image that represents your room and gives it its own identity. Screenshots: Include at least 2 clear renders or screenshots of your finished room. You may showcase different angles and close-up details. GIFs (Optional): Add GIFs to showcase animations, moving elements or interesting details. Description: Give your room a name and briefly explain your concept and its connection to the theme. Credits: Mention and properly credit any third-party assets you have used. Feel free to customise your itch.io page however you like! Experiment with its layout, add your own artwork and make it a reflection of your creation. Your itch.io page is your showcase, but only the contents of your submitted ZIP file will be evaluated. Customising your page is encouraged, but it will not affect your judging score. ZIP File Submission Upload one ZIP file containing the following: Project File: Your original 3D project file, created using your preferred modelling software. Textures &amp; Assets: Include all necessary textures, materials and external resources required to open your project. Showcase Video: A short video presenting your completed room. No voiceover or editing is required; music is optional! Important: Your project must be importable and viewable in Blender, regardless of the software used to create it. Please ensure that all required files are included and your project opens correctly before submitting. A Few Things to Remember Submissions must be completed within the official jam period. You retain ownership of your original work. By submitting, you grant the organisers permission to showcase your work with appropriate creator credit for jam-related and OpenCode promotions. The organisers reserve the right to remove entries that violate the rules and guidelines. Get Creative! A room doesn't have to be perfect to be worth creating. Pay attention to the little details, experiment with your ideas and give your imagination a form. There are no limits to how you interpret the theme. Make something cosy, mysterious, futuristic, nostalgic or completely unexpected. Happy modelling! Organized by: GameDev Wing, GeekHaven &times; OpenCode, IIIT Allahabad",
     "organizer": "Indian Institute of Information Technology (IIIT), Allahabad",
     "venue": "Online",
     "mode": "Online",
@@ -527,7 +491,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.089745+00:00"
+    "discovered_at": "2026-12-19T09:47:01.906242+00:00"
   },
   {
     "id": "unstop:1860307",
@@ -564,7 +528,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.102625+00:00"
+    "discovered_at": "2026-12-19T09:47:01.907369+00:00"
   },
   {
     "id": "unstop:1860594",
@@ -605,7 +569,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.103199+00:00"
+    "discovered_at": "2026-12-19T09:47:01.907786+00:00"
   },
   {
     "id": "unstop:1859127",
@@ -639,7 +603,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.104005+00:00"
+    "discovered_at": "2026-12-19T09:47:01.908326+00:00"
   },
   {
     "id": "unstop:1867330",
@@ -679,7 +643,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.089208+00:00"
+    "discovered_at": "2026-12-19T09:47:00.343525+00:00"
   },
   {
     "id": "unstop:1867352",
@@ -719,7 +683,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.515508+00:00"
+    "discovered_at": "2026-12-19T09:47:00.343489+00:00"
   },
   {
     "id": "unstop:1867476",
@@ -759,7 +723,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.089159+00:00"
+    "discovered_at": "2026-12-19T09:47:00.342479+00:00"
   },
   {
     "id": "unstop:1867451",
@@ -799,7 +763,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.515588+00:00"
+    "discovered_at": "2026-12-19T09:47:00.342799+00:00"
   },
   {
     "id": "unstop:1863062",
@@ -833,7 +797,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.102547+00:00"
+    "discovered_at": "2026-12-19T09:47:01.907312+00:00"
   },
   {
     "id": "unstop:1870094",
@@ -871,7 +835,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.516050+00:00"
+    "discovered_at": "2026-12-19T09:46:58.820488+00:00"
   },
   {
     "id": "unstop:1864011",
@@ -905,41 +869,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.101948+00:00"
-  },
-  {
-    "id": "unstop:1856637",
-    "source": "Unstop",
-    "title": "First Orbit — Build using Kepler",
-    "url": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637",
-    "description": "First Orbit &mdash; Build Using Kepler First Orbit is a national online hackathon by AiChargeLabs, the team behind Kepler. Build any app with Kepler, bring your own AI model, share what you made, and compete for the prizes. What Makes It Different: This is a bring-your-own-model hackathon. Kepler runs on your machine and drives the AI coding tool you already use: Claude Code, Codex, Gemini CLI, OpenCode, Antigravity, Muse Code, OpenRouter, Ollama, MiniMax, Kimi or GLM. We do not supply model credits. Your own account or key with that maker is needed. No subscription yet? Our site lists five free ways to get a model and connect it to Kepler. What You Get: Free entry. A Kepler hackathon key with 4 runs included, plus 1 extra run for every builder who joins through your referral, up to the event limit. The key arrives by email right after you verify your address. What You Build: Anything useful, thoughtful or unexpected: a study planner, a local-language tutor, an expense tracker, a community event finder, a small-business helper, a research desk. There is no fixed problem statement. The ideas on our site are prompts, not requirements. How to Enter: Register on our site: https://kepler.aichargelabs.com/hackathon/ Verify your email using the secure link we send. Your Kepler key arrives by email; install it and connect your model. Build, then submit your project. Dates: Registration closes 29 December 2026 at 11:59 pm IST. Event dates are to be announced. Prizes: First Prize: ₹80,000 total value (cash + 1 year Kepler subscription). Second Prize: ₹40,000 total value (cash + 6 months Kepler subscription). Third Prize: ₹15,000 total value (3 months Kepler subscription). Prize value is cash and Kepler subscription together. The subscription is the bring-your-own-model plan. Eligibility: Open to students, solo builders and teams. Teams of 1 to 4; every member registers individually on our site. One project submission per registered participant. Rules: Build your project during the event window. Clones of tutorials or existing repositories are not eligible. Share a public GitHub repository and a post on Instagram or LinkedIn with your project summary. Entries are reviewed for usefulness, execution and clarity. The panel's decisions are final. Employees of AiChargeLabs and their immediate family are not eligible for prizes. Harassment, plagiarism or misrepresentation results in disqualification. Prizes are subject to applicable tax. Winners may be asked for PAN and bank details before payment. The organisers may amend the schedule or rules. Material changes are announced to registered participants by email.",
-    "organizer": "AI Charge labs",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-12-11T00:00:00+05:30",
-    "end_date": "2026-12-29T23:59:00+05:30",
-    "registration_deadline": "2026-12-29T23:59:00+05:30",
-    "min_team_size": 1,
-    "max_team_size": 4,
-    "solo_allowed": true,
-    "eligibility": "Open to college students & coders",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "All"
-    ],
-    "score": 75,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.104333+00:00"
+    "discovered_at": "2026-12-19T09:47:01.906914+00:00"
   },
   {
     "id": "unstop:1867112",
@@ -981,7 +911,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.089482+00:00"
+    "discovered_at": "2026-12-19T09:47:00.343727+00:00"
   },
   {
     "id": "unstop:1868991",
@@ -1015,7 +945,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.088501+00:00"
+    "discovered_at": "2026-12-19T09:46:58.820939+00:00"
   },
   {
     "id": "unstop:1858368",
@@ -1049,7 +979,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.104116+00:00"
+    "discovered_at": "2026-12-19T09:47:01.908401+00:00"
   },
   {
     "id": "unstop:1868505",
@@ -1085,7 +1015,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.088840+00:00"
+    "discovered_at": "2026-12-19T09:46:58.821166+00:00"
   },
   {
     "id": "unstop:1866812",
@@ -1125,7 +1055,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.515784+00:00"
+    "discovered_at": "2026-12-19T09:47:00.342954+00:00"
   },
   {
     "id": "unstop:1845850",
@@ -1163,7 +1093,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.091739+00:00"
+    "discovered_at": "2026-12-19T09:47:00.344695+00:00"
   },
   {
     "id": "unstop:1859609",
@@ -1197,7 +1127,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.103884+00:00"
+    "discovered_at": "2026-12-19T09:47:01.908244+00:00"
   },
   {
     "id": "unstop:1845922",
@@ -1236,7 +1166,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.091623+00:00"
+    "discovered_at": "2026-12-19T09:47:00.344618+00:00"
   },
   {
     "id": "unstop:1845849",
@@ -1276,7 +1206,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.100742+00:00"
+    "discovered_at": "2026-12-19T09:47:01.905869+00:00"
   },
   {
     "id": "unstop:1870723",
@@ -1316,7 +1246,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.514441+00:00"
+    "discovered_at": "2026-12-19T09:46:58.819680+00:00"
   },
   {
     "id": "unstop:1867659",
@@ -1356,14 +1286,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.089064+00:00"
+    "discovered_at": "2026-12-19T09:46:58.821321+00:00"
   },
   {
     "id": "unstop:1863695",
     "source": "Unstop",
     "title": "Code Guerra 2026",
     "url": "https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1863695",
-    "description": "Think. Code. Conquer. Code Guerra is an online competitive programming contest organised by the CC Wing under OpenCode 2026. Get ready to test your problem-solving skills, challenge your algorithmic knowledge, and compete against fellow programmers in an intense 3-hour coding competition! The contest is designed to challenge participants with problems involving logical reasoning, algorithms, data structures, and efficient coding. Participants will compete individually by solving approximately 8&ndash;10 problems within 3 hours. The competition will test their ability to think critically, optimise solutions, and perform under time constraints. Event Details Date: 8 January Time: 8:00 PM &ndash; 11:00 PM IST Mode: Online Platform: Codeforces Participation: Individual (Solo) Duration: 3 Hours Number of Problems: Approximately 8&ndash;10 Prize Pool: ₹5,000 worth of prizes Contest Format The contest will be conducted entirely online. All problems will be hosted on Codeforces. Participants will have 3 hours to solve approximately 8&ndash;10 problems. Participation is strictly individual. Rankings will be determined based on the contest scoring and penalty system. The final leaderboard will determine the winners. Rules and Regulations No AI Assistance: The use of AI tools or LLMs, including ChatGPT, Gemini, Claude, GitHub Copilot, or similar tools, is strictly prohibited. Screen Recording Mandatory: Participants must record their entire screen throughout the contest. Failure to provide a valid recording may lead to disqualification. Individual Participation: Collaboration, discussion, or sharing solutions with other participants during the contest is strictly prohibited. No External Assistance: Seeking help from friends, online communities, or other individuals during the contest is not allowed. Original Submissions: Participants must independently write and submit their own solutions. No Plagiarism: Copying code or solutions from other participants or external sources is strictly prohibited. Single Account: Participants must use only one Codeforces account. Fair Play: Any attempt to manipulate the leaderboard, exploit the judging system, or engage in unfair practices may result in disqualification. Stable Internet Connection: Participants are responsible for ensuring a stable internet connection and a working setup. Organiser's Decision: The organisers reserve the right to investigate suspicious submissions and disqualify participants found violating the rules. Important Instructions Ensure that you have a working Codeforces account before the contest. Join the contest on time. Keep screen recording enabled from the beginning until the end of the contest. Recording submission instructions will be communicated by the organisers. Participants must follow all instructions shared by the organising team. Prizes and Rewards Total Prize Pool: ₹5,000 Compete against talented programmers, showcase your coding skills, and grab exciting prizes! Think. Code. Conquer.",
+    "description": "Think. Code. Conquer. Code Guerra is an online competitive programming contest organised by the CC Wing under OpenCode 2026. Get ready to test your problem-solving skills, challenge your algorithmic knowledge, and compete against fellow programmers in an intense 3-hour coding competition! The contest is designed to challenge participants with problems involving logical reasoning, algorithms, data structures, and efficient coding. Participants will compete individually by solving approximately 8&ndash;10 problems within 3 hours. The competition will test their ability to think critically, optimise solutions, and perform under time constraints. Event Details Date: 8 January Time: 8:00 PM &ndash; 11:00 PM IST Mode: Online Platform: Codeforces Participation: Individual (Solo) Duration: 3 Hours Number of Problems: Approximately 8&ndash;10 Prize Pool: ₹5,000 worth of prizes Contest Format The contest will be conducted entirely online. All problems will be hosted on Codeforces. Participants will have 3 hours to solve approximately 8&ndash;10 problems. Participation is strictly individual. Rankings will be determined based on the contest scoring and penalty system. The final leaderboard will determine the winners. Rules and Regulations No AI Assistance: The use of AI tools or LLMs, including ChatGPT, Gemini, Claude, GitHub Copilot, or similar tools, is strictly prohibited. Screen Recording Mandatory: Participants must record their entire screen throughout the contest. Failure to provide a valid recording may lead to disqualification. Individual Participation: Collaboration, discussion, or sharing solutions with other participants during the contest is strictly prohibited. No External Assistance: Seeking help from friends, online communities, or other individuals during the contest is not allowed. Original Submissions: Participants must independently write and submit their own solutions. No Plagiarism: Copying code or solutions from other participants or external sources is strictly prohibited. Single Account: Participants must use only one Codeforces account. Fair Play: Any attempt to manipulate the leaderboard, exploit the judging system, or engage in unfair practices may result in disqualification. Stable Internet Connection: Participants are responsible for ensuring a stable internet connection and a working setup. Organiser's Decision: The organisers reserve the right to investigate suspicious submissions and disqualify participants found violating the rules. Important Instructions Ensure that you have a working Codeforces account before the contest. Join the contest on time. Keep screen recording enabled from the beginning until the end of the contest. Recording submission instructions will be communicated by the organisers. Participants must follow all instructions shared by the organising team. Prizes and Rewards Total Prize Pool: ₹5,000 Compete against talented programmers, showcase your coding skills, and grab exciting prizes! Think. Code. Conquer. Title Sponsor &ndash; Abekus We are proud to have Abekus as the Title Sponsor of Code Guerra 2026! Abekus is an AI-powered career platform helping job seekers discover opportunities, find career matches, and upskill for their professional journeys. Explore Abekus: https://abekus.ai/ Organized by: CC Wing, GeekHaven &times; OpenCode, IIIT Allahabad",
     "organizer": "Indian Institute of Information Technology (IIIT), Allahabad",
     "venue": "Online",
     "mode": "Online",
@@ -1390,7 +1320,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.102080+00:00"
+    "discovered_at": "2026-12-19T09:47:01.907012+00:00"
   },
   {
     "id": "unstop:1870719",
@@ -1424,7 +1354,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.515942+00:00"
+    "discovered_at": "2026-12-19T09:46:58.820403+00:00"
   },
   {
     "id": "unstop:1856934",
@@ -1461,7 +1391,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.104462+00:00"
+    "discovered_at": "2026-12-19T09:47:01.908494+00:00"
   },
   {
     "id": "unstop:1760483",
@@ -1501,14 +1431,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.514031+00:00"
+    "discovered_at": "2026-12-19T09:46:58.819458+00:00"
   },
   {
     "id": "unstop:1865172",
     "source": "Unstop",
     "title": "Data Blitz 2026",
     "url": "https://unstop.com/hackathons/data-blitz-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1865172",
-    "description": "DATA BLITZ GeekHaven AI/ML Wing | IIIT Allahabad Propose it. Build it. Defend it. About the Event DATA BLITZ is a 7-day Machine Learning challenge organized by the GeekHaven AI/ML Wing, IIIT Allahabad, as part of OpenCode 2026. Participants will work with a semi-synthetic dataset created specifically for this competition. It consists of real data collected by the organizers and transformed using mathematical techniques, making it unique and unavailable for online lookup or prior model training. The challenge goes beyond achieving a high leaderboard score. Participants must propose their approach, build and evaluate their models against a hidden test set, and finally present and defend their solutions before a panel of judges. Can you understand the data, build an effective solution, and defend your approach? Event Details Dates: 10&ndash;16 January 2027 Duration: 7 Days Prize Pool: ₹10,000&nbsp; Team Size: 1&ndash;3 Members Event Format The competition consists of three rounds, testing participants on their understanding of the problem, technical implementation, and ability to present and defend their solutions. Pre-Event: Dataset Exploration Before the competition begins, a portion of the dataset will be released for early exploration. Participants can: Explore the available data and understand its structure. Identify possible patterns and challenges. Clarify their doubts through the official WhatsApp group. Prepare for the proposal submission round. Round 1: Proposal Submission (10&ndash;11 January) The first round focuses on understanding the problem and proposing a suitable Machine Learning approach. Each team must submit a proposal on Unstop covering: Understanding of the problem and dataset. Proposed Machine Learning approach. Choice of evaluation metric and its justification. Potential challenges, assumptions, and risks. Promising teams will be shortlisted based on the quality and feasibility of their proposals. Round 2: Leaderboard Challenge (12&ndash;15 January) Shortlisted teams will receive access to the complete dataset and compete on a live leaderboard. Key details: Teams will develop and evaluate their Machine Learning solutions. Final rankings will be determined using a hidden test set. A maximum of 5 submissions per day will be allowed. Top-ranked teams will advance to the final round. Participants are encouraged to focus on building robust and reliable solutions rather than simply optimizing for leaderboard performance. Round 3: Panel Presentation (16 January) The shortlisted finalist teams will present their solutions before a panel of judges. The presentation will focus on: The approach and methodology used. Important implementation decisions. Understanding and reasoning behind the solution. Questions and answers with the judges. The presentation will be conducted through Google Meet for participants who are not from IIIT Allahabad. Building a working prototype is optional, but teams that demonstrate one can earn additional bonus marks. Judging Criteria The competition will be evaluated across all three rounds: Round 1 &ndash; Proposal: 20% Round 2 &ndash; Leaderboard Performance: 45% Round 3 &ndash; Panel Presentation: 35% Prototype Bonus: Up to 10 additional bonus marks. Rules and Guidelines Participants must use only the dataset and resources provided by the organizers. All submitted solutions must include reproducible code. Sharing code or solutions between competing teams is strictly prohibited. Creating or using multiple accounts to gain an unfair advantage is not allowed. Attempting to probe, exploit, or manipulate the leaderboard or hidden test set is strictly prohibited. Any violation of the competition rules may result in disqualification. The decision of the organizers and judges will be final. Certificates and Recognition E-certificates will be awarded to all finalist teams. Top-performing teams will compete for the prize pool of ₹10,000 . Participants will get an opportunity to showcase their Machine Learning skills and defend their solutions before a panel of judges. Why Participate? Work with a unique, organizer-generated semi-synthetic dataset. Experience a complete Machine Learning competition. Compete on a live leaderboard against teams from different colleges. Improve your skills in data analysis, feature engineering, model development, and evaluation. Present and defend your technical decisions before a panel of judges. Get Ready for DATA BLITZ! Don't just train a model. Understand the problem, build a solution, and prove why it works. Propose it. Build it. Defend it. Organized by: GeekHaven AI/ML Wing, IIIT Allahabad Part of: OpenCode 2026",
+    "description": "DATA BLITZ GeekHaven AI/ML Wing | IIIT Allahabad Propose it. Build it. Defend it. About the Event DATA BLITZ is a 7-day Machine Learning challenge organized by the GeekHaven AI/ML Wing, IIIT Allahabad, as part of OpenCode 2026. Participants will work with a semi-synthetic dataset created specifically for this competition. It consists of real data collected by the organizers and transformed using mathematical techniques, making it unique and unavailable for online lookup or prior model training. The challenge goes beyond achieving a high leaderboard score. Participants must propose their approach, build and evaluate their models against a hidden test set, and finally present and defend their solutions before a panel of judges. Can you understand the data, build an effective solution, and defend your approach? Event Details Dates: 10&ndash;16 January 2027 Duration: 7 Days Prize Pool: ₹10,000&nbsp; Team Size: 1&ndash;3 Members Event Format The competition consists of three rounds, testing participants on their understanding of the problem, technical implementation, and ability to present and defend their solutions. Pre-Event: Dataset Exploration Before the competition begins, a portion of the dataset will be released for early exploration. Participants can: Explore the available data and understand its structure. Identify possible patterns and challenges. Clarify their doubts through the official WhatsApp group. Prepare for the proposal submission round. Round 1: Proposal Submission (10&ndash;11 January) The first round focuses on understanding the problem and proposing a suitable Machine Learning approach. Each team must submit a proposal on Unstop covering: Understanding of the problem and dataset. Proposed Machine Learning approach. Choice of evaluation metric and its justification. Potential challenges, assumptions, and risks. Promising teams will be shortlisted based on the quality and feasibility of their proposals. Round 2: Leaderboard Challenge (12&ndash;15 January) Shortlisted teams will receive access to the complete dataset and compete on a live leaderboard. Key details: Teams will develop and evaluate their Machine Learning solutions. Final rankings will be determined using a hidden test set. A maximum of 5 submissions per day will be allowed. Top-ranked teams will advance to the final round. Participants are encouraged to focus on building robust and reliable solutions rather than simply optimizing for leaderboard performance. Round 3: Panel Presentation (16 January) The shortlisted finalist teams will present their solutions before a panel of judges. The presentation will focus on: The approach and methodology used. Important implementation decisions. Understanding and reasoning behind the solution. Questions and answers with the judges. The presentation will be conducted through Google Meet for participants who are not from IIIT Allahabad. Building a working prototype is optional, but teams that demonstrate one can earn additional bonus marks. Judging Criteria The competition will be evaluated across all three rounds: Round 1 &ndash; Proposal: 20% Round 2 &ndash; Leaderboard Performance: 45% Round 3 &ndash; Panel Presentation: 35% Prototype Bonus: Up to 10 additional bonus marks. Rules and Guidelines Participants must use only the dataset and resources provided by the organizers. All submitted solutions must include reproducible code. Sharing code or solutions between competing teams is strictly prohibited. Creating or using multiple accounts to gain an unfair advantage is not allowed. Attempting to probe, exploit, or manipulate the leaderboard or hidden test set is strictly prohibited. Any violation of the competition rules may result in disqualification. The decision of the organizers and judges will be final. Certificates and Recognition E-certificates will be awarded to all finalist teams. Top-performing teams will compete for the prize pool of ₹10,000 . Participants will get an opportunity to showcase their Machine Learning skills and defend their solutions before a panel of judges. Why Participate? Work with a unique, organizer-generated semi-synthetic dataset. Experience a complete Machine Learning competition. Compete on a live leaderboard against teams from different colleges. Improve your skills in data analysis, feature engineering, model development, and evaluation. Present and defend your technical decisions before a panel of judges. Get Ready for DATA BLITZ! Don't just train a model. Understand the problem, build a solution, and prove why it works. Propose it. Build it. Defend it. Title Sponsor &ndash; Abekus We are proud to have Abekus as the Title Sponsor of Code Guerra 2026! Abekus is an AI-powered career platform helping job seekers discover opportunities, find career matches, and upskill for their professional journeys. Explore Abekus: https://abekus.ai/ Organized by: AI/ML Wing, GeekHaven &times; OpenCode, IIIT Allahabad",
     "organizer": "Indian Institute of Information Technology (IIIT), Allahabad",
     "venue": "Online",
     "mode": "Online",
@@ -1541,7 +1471,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.101249+00:00"
+    "discovered_at": "2026-12-19T09:47:01.906405+00:00"
   },
   {
     "id": "unstop:1868247",
@@ -1578,7 +1508,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.516084+00:00"
+    "discovered_at": "2026-12-19T09:46:58.820513+00:00"
   },
   {
     "id": "unstop:1870113",
@@ -1616,7 +1546,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.516359+00:00"
+    "discovered_at": "2026-12-19T09:46:58.820727+00:00"
   },
   {
     "id": "unstop:1857389",
@@ -1650,7 +1580,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.102745+00:00"
+    "discovered_at": "2026-12-19T09:47:01.907448+00:00"
   },
   {
     "id": "unstop:1860418",
@@ -1688,7 +1618,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.101039+00:00"
+    "discovered_at": "2026-12-19T09:47:01.906114+00:00"
   },
   {
     "id": "unstop:1859718",
@@ -1728,14 +1658,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.103652+00:00"
+    "discovered_at": "2026-12-19T09:47:01.908090+00:00"
   },
   {
     "id": "devpost:32231",
     "source": "Devpost",
     "title": "Zyrelyx Global AI Hackathon",
     "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-    "description": "Devpost hackathon. 13 days left",
+    "description": "Devpost hackathon. 12 days left",
     "organizer": "Zyrelyx",
     "venue": "Online",
     "mode": "Online",
@@ -1764,7 +1694,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.232772+00:00"
+    "discovered_at": "2026-12-19T09:47:04.953141+00:00"
   },
   {
     "id": "devpost:31893",
@@ -1800,7 +1730,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.125879+00:00"
+    "discovered_at": "2026-12-19T09:47:04.763509+00:00"
   },
   {
     "id": "devpost:32093",
@@ -1836,7 +1766,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.361015+00:00"
+    "discovered_at": "2026-12-19T09:47:05.136124+00:00"
   },
   {
     "id": "devpost:32285",
@@ -1872,14 +1802,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.361073+00:00"
+    "discovered_at": "2026-12-19T09:47:05.136170+00:00"
   },
   {
     "id": "devpost:32161",
     "source": "Devpost",
     "title": "Hackstead: Winterfest",
     "url": "https://hackstead.devpost.com/",
-    "description": "Devpost hackathon. 2 days left",
+    "description": "Devpost hackathon. 1 day left",
     "organizer": "Hackstead",
     "venue": "Online",
     "mode": "Online",
@@ -1907,7 +1837,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.361061+00:00"
+    "discovered_at": "2026-12-19T09:47:05.136162+00:00"
   },
   {
     "id": "devpost:32228",
@@ -1943,7 +1873,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.361048+00:00"
+    "discovered_at": "2026-12-19T09:47:05.136149+00:00"
   },
   {
     "id": "devpost:32230",
@@ -1979,7 +1909,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.232811+00:00"
+    "discovered_at": "2026-12-19T09:47:04.953170+00:00"
   },
   {
     "id": "devpost:32132",
@@ -2015,7 +1945,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.361067+00:00"
+    "discovered_at": "2026-12-19T09:47:05.136166+00:00"
   },
   {
     "id": "devpost:32197",
@@ -2051,7 +1981,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.361032+00:00"
+    "discovered_at": "2026-12-19T09:47:04.953165+00:00"
   },
   {
     "id": "hackerearth:bharatgen-hackathon-2026",
@@ -2087,7 +2017,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:03.193791+00:00"
+    "discovered_at": "2026-12-19T09:47:05.894845+00:00"
   },
   {
     "id": "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2",
@@ -2123,7 +2053,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:03.193800+00:00"
+    "discovered_at": "2026-12-19T09:47:05.894850+00:00"
   },
   {
     "id": "hackerearth:google-operations-center-codequest-front-end-developer-specialist",
@@ -2159,7 +2089,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:03.193807+00:00"
+    "discovered_at": "2026-12-19T09:47:05.894855+00:00"
   },
   {
     "id": "hackerearth:forge-2027-2",
@@ -2195,7 +2125,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:03.193775+00:00"
+    "discovered_at": "2026-12-19T09:47:05.894832+00:00"
   },
   {
     "id": "hackerearth:contextcon-remember-everything",
@@ -2231,7 +2161,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:03.193751+00:00"
+    "discovered_at": "2026-12-19T09:47:05.894809+00:00"
   },
   {
     "id": "devpost:30740",
@@ -2267,14 +2197,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.125921+00:00"
+    "discovered_at": "2026-12-19T09:47:04.763538+00:00"
   },
   {
     "id": "devpost:30764",
     "source": "Devpost",
     "title": "Syntax Summit",
     "url": "https://syntax-summit.devpost.com/",
-    "description": "Devpost hackathon. 27 days left",
+    "description": "Devpost hackathon. 26 days left",
     "organizer": "Student Organization",
     "venue": "Online",
     "mode": "Online",
@@ -2303,7 +2233,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.232805+00:00"
+    "discovered_at": "2026-12-19T09:47:04.953174+00:00"
   },
   {
     "id": "devpost:31787",
@@ -2339,7 +2269,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.125908+00:00"
+    "discovered_at": "2026-12-19T09:47:04.763529+00:00"
   },
   {
     "id": "devpost:31972",
@@ -2375,14 +2305,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.125914+00:00"
+    "discovered_at": "2026-12-19T09:47:04.763533+00:00"
   },
   {
     "id": "devpost:32026",
     "source": "Devpost",
     "title": "Open Agentic Web Challenge",
     "url": "https://cognizant-agenticweb.devpost.com/",
-    "description": "Devpost hackathon. 24 days left",
+    "description": "Devpost hackathon. 23 days left",
     "organizer": "Cognizant",
     "venue": "Online",
     "mode": "Online",
@@ -2411,7 +2341,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.125868+00:00"
+    "discovered_at": "2026-12-19T09:47:04.763502+00:00"
   },
   {
     "id": "devpost:31905",
@@ -2447,14 +2377,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.232830+00:00"
+    "discovered_at": "2026-12-19T09:47:04.953186+00:00"
   },
   {
     "id": "devpost:31571",
     "source": "Devpost",
     "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
     "url": "https://cloud9.devpost.com/",
-    "description": "Devpost hackathon. 25 days left",
+    "description": "Devpost hackathon. 24 days left",
     "organizer": "Cloud9",
     "venue": "Online",
     "mode": "Online",
@@ -2483,7 +2413,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.125887+00:00"
+    "discovered_at": "2026-12-19T09:47:04.763514+00:00"
   },
   {
     "id": "devpost:31886",
@@ -2519,7 +2449,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.125894+00:00"
+    "discovered_at": "2026-12-19T09:47:04.763519+00:00"
   },
   {
     "id": "devpost:32071",
@@ -2555,7 +2485,43 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.232836+00:00"
+    "discovered_at": "2026-12-19T09:47:04.953191+00:00"
+  },
+  {
+    "id": "devpost:32133",
+    "source": "Devpost",
+    "title": "Creators AI Winter Challenge ",
+    "url": "https://creators-ai-winter-challenge.devpost.com/",
+    "description": "Devpost hackathon. 1 day left",
+    "organizer": "Creators AI ",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": null,
+    "country": null,
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": "Nov 19 - Dec 20, 2026",
+    "min_team_size": 1,
+    "max_team_size": null,
+    "solo_allowed": true,
+    "eligibility": "Global Devpost Participants",
+    "prize_pool": "$ 0",
+    "tracks": [
+      "Enterprise",
+      "Fintech",
+      "Productivity"
+    ],
+    "score": 75,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-19T09:47:05.136158+00:00"
   },
   {
     "id": "devpost:30789",
@@ -2591,14 +2557,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.125900+00:00"
+    "discovered_at": "2026-12-19T09:47:04.763525+00:00"
   },
   {
     "id": "devpost:31572",
     "source": "Devpost",
     "title": "Codegeist 2026: Build with context. Ship with confidence.",
     "url": "https://codegeist2026.devpost.com/",
-    "description": "Devpost hackathon. 4 days left",
+    "description": "Devpost hackathon. 3 days left",
     "organizer": "Atlassian",
     "venue": "Online",
     "mode": "Online",
@@ -2627,7 +2593,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.125844+00:00"
+    "discovered_at": "2026-12-19T09:47:04.763477+00:00"
   },
   {
     "id": "unstop:1829233",
@@ -2662,7 +2628,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.101399+00:00"
+    "discovered_at": "2026-12-19T09:47:01.906507+00:00"
   },
   {
     "id": "unstop:1854332",
@@ -2701,7 +2667,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.104695+00:00"
+    "discovered_at": "2026-12-19T09:47:01.908656+00:00"
   },
   {
     "id": "unstop:1847824",
@@ -2734,7 +2700,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.100970+00:00"
+    "discovered_at": "2026-12-19T09:47:01.906059+00:00"
   },
   {
     "id": "unstop:1864049",
@@ -2767,7 +2733,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.101767+00:00"
+    "discovered_at": "2026-12-19T09:47:01.906794+00:00"
   },
   {
     "id": "unstop:1861419",
@@ -2801,7 +2767,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.103336+00:00"
+    "discovered_at": "2026-12-19T09:47:01.907883+00:00"
   },
   {
     "id": "unstop:1872132",
@@ -2840,7 +2806,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.513792+00:00"
+    "discovered_at": "2026-12-19T09:46:58.819480+00:00"
   },
   {
     "id": "unstop:1866367",
@@ -2875,7 +2841,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.090804+00:00"
+    "discovered_at": "2026-12-19T09:47:00.344083+00:00"
   },
   {
     "id": "unstop:1845918",
@@ -2913,46 +2879,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.100643+00:00"
-  },
-  {
-    "id": "unstop:1870928",
-    "source": "Unstop",
-    "title": "JoyStix Winter Game Jam",
-    "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
-    "description": "Presented by JoyStix (DTU's Video Game Development Society) &mdash; a week-long online game development challenge open to students and indie developers across India. Participants work solo or in teams to conceptualize, design, and build a complete game based on the announced jam theme, integrating it into gameplay, visuals, or narrative. Theme: To be announced (theme is not decided yet and will be revealed when the jam begins). Rules: Plagiarism is strictly prohibited. Your game must be built entirely during 25&ndash;31 December 2026. Games that do not follow the theme will be disqualified. You may reuse your own previously created assets, or use third-party assets only if you have proper commercial usage rights. Team size: 1&ndash;5 members. Judging Criteria: Originality Theme Implementation Visuals &amp; Asset Harmony Gameplay &amp; Fun Factor Polish &amp; Completeness Submission Process: Requires documentation including credits, assets, and the compiled game; upload a Git repository link including all necessary game files. Entry is invalid if the participant has not registered on Unstop. Provide a concise, engaging overview (title, genre, brief gameplay description). Include screenshots, concept art, or gameplay videos. If applicable, provide a brief narrative/storyline synopsis plus technical info about the game engine, tools, and technologies used. Prizes: Prize Pool: ₹5,000 (In-Kind)",
-    "organizer": "Delhi Technological University (DTU), New Delhi",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-12-17T00:00:00+05:30",
-    "end_date": "2027-01-03T00:33:00+05:30",
-    "registration_deadline": "2026-12-26T00:35:29+05:30",
-    "min_team_size": 1,
-    "max_team_size": 5,
-    "solo_allowed": true,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate",
-      "Management",
-      "Medical",
-      "Law",
-      "Arts, Commerce, Sciences & Others"
-    ],
-    "score": 50,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.513435+00:00"
+    "discovered_at": "2026-12-19T09:47:00.344746+00:00"
   },
   {
     "id": "unstop:1868053",
@@ -2985,7 +2912,46 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.088935+00:00"
+    "discovered_at": "2026-12-19T09:46:58.821233+00:00"
+  },
+  {
+    "id": "unstop:1870928",
+    "source": "Unstop",
+    "title": "JoyStix DTU Winter 2026 Game Jam",
+    "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+    "description": "Presented by JoyStix (DTU's Video Game Development Society) &mdash; a week-long online game development challenge open to students and indie developers across India. Participants work solo or in teams to conceptualize, design, and build a complete game based on the announced jam theme, integrating it into gameplay, visuals, or narrative. Theme: To be announced (theme is not decided yet and will be revealed when the jam begins). Join Whatsapp Group for Announcements:- https://chat.whatsapp.com/IbogBslADOZ7pwLzvJ1zmb&nbsp; Rules: Plagiarism is strictly prohibited. Your game must be built entirely during 25&ndash;31 December 2026. Games that do not follow the theme will be disqualified. You may reuse your own previously created assets, or use third-party assets only if you have proper commercial usage rights. Team size: 1&ndash;5 members. Judging Criteria: Originality Theme Implementation Visuals &amp; Asset Harmony Gameplay &amp; Fun Factor Polish &amp; Completeness Submission Process: Requires documentation including credits, assets, and the compiled game; upload a Git repository link including all necessary game files. Entry is invalid if the participant has not registered on Unstop. Provide a concise, engaging overview (title, genre, brief gameplay description). Include screenshots, concept art, or gameplay videos. If applicable, provide a brief narrative/storyline synopsis plus technical info about the game engine, tools, and technologies used. Prizes: Prize Pool: ₹5,000 (In-Kind)",
+    "organizer": "Delhi Technological University (DTU), New Delhi",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-17T00:00:00+05:30",
+    "end_date": "2027-01-05T18:30:00+05:30",
+    "registration_deadline": "2026-12-31T00:35:29+05:30",
+    "min_team_size": 1,
+    "max_team_size": 5,
+    "solo_allowed": true,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Medical",
+      "Law",
+      "Arts, Commerce, Sciences & Others"
+    ],
+    "score": 50,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-19T09:46:58.819035+00:00"
   },
   {
     "id": "unstop:1871073",
@@ -3018,7 +2984,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.513761+00:00"
+    "discovered_at": "2026-12-19T09:46:58.819377+00:00"
   },
   {
     "id": "unstop:1845920",
@@ -3051,7 +3017,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.091697+00:00"
+    "discovered_at": "2026-12-19T09:47:00.344667+00:00"
   },
   {
     "id": "unstop:1868952",
@@ -3090,7 +3056,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.515072+00:00"
+    "discovered_at": "2026-12-19T09:46:58.820132+00:00"
   },
   {
     "id": "unstop:1872189",
@@ -3126,7 +3092,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.514079+00:00"
+    "discovered_at": "2026-12-19T09:46:58.819515+00:00"
   },
   {
     "id": "unstop:1856859",
@@ -3163,7 +3129,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.090670+00:00"
+    "discovered_at": "2026-12-19T09:47:00.343991+00:00"
   },
   {
     "id": "unstop:1869009",
@@ -3199,7 +3165,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.516416+00:00"
+    "discovered_at": "2026-12-19T09:46:58.820764+00:00"
   },
   {
     "id": "unstop:1854921",
@@ -3232,14 +3198,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.091064+00:00"
+    "discovered_at": "2026-12-19T09:47:00.344251+00:00"
   },
   {
     "id": "devpost:31108",
     "source": "Devpost",
     "title": "InnovArt 2027: Art and Technology Hack Day",
     "url": "https://innovart2027.devpost.com/",
-    "description": "Devpost hackathon. 15 days left",
+    "description": "Devpost hackathon. 14 days left",
     "organizer": "Binnovative",
     "venue": "Online",
     "mode": "Online",
@@ -3267,42 +3233,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.232824+00:00"
-  },
-  {
-    "id": "devpost:32057",
-    "source": "Devpost",
-    "title": "Ryze Hacks 2026",
-    "url": "https://ryzehacks.devpost.com/",
-    "description": "Devpost hackathon. about 4 hours left",
-    "organizer": "ryze",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": null,
-    "country": null,
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": "Dec 10 - 19, 2026",
-    "min_team_size": 1,
-    "max_team_size": null,
-    "solo_allowed": true,
-    "eligibility": "Global Devpost Participants",
-    "prize_pool": "$ 0",
-    "tracks": [
-      "Education",
-      "Beginner Friendly",
-      "Productivity"
-    ],
-    "score": 50,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.232790+00:00"
+    "discovered_at": "2026-12-19T09:47:04.953182+00:00"
   },
   {
     "id": "devpost:32103",
@@ -3335,7 +3266,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.232798+00:00"
+    "discovered_at": "2026-12-19T09:47:04.953161+00:00"
   },
   {
     "id": "devpost:31873",
@@ -3370,7 +3301,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.361055+00:00"
+    "discovered_at": "2026-12-19T09:47:05.136154+00:00"
   },
   {
     "id": "devpost:32017",
@@ -3405,14 +3336,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.361082+00:00"
+    "discovered_at": "2026-12-19T09:47:05.136177+00:00"
   },
   {
     "id": "devpost:32261",
     "source": "Devpost",
     "title": "STEM For Tomorrow",
     "url": "https://stem-for-tomorrow.devpost.com/",
-    "description": "Devpost hackathon. about 5 hours left",
+    "description": "Devpost hackathon. about 22 hours left",
     "organizer": "GlobalInnovationLeague",
     "venue": "Online",
     "mode": "Online",
@@ -3421,7 +3352,7 @@
     "country": null,
     "start_date": null,
     "end_date": null,
-    "registration_deadline": "Nov 30 - Dec 19, 2026",
+    "registration_deadline": "Nov 30 - Dec 20, 2026",
     "min_team_size": 1,
     "max_team_size": null,
     "solo_allowed": true,
@@ -3440,14 +3371,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.361041+00:00"
+    "discovered_at": "2026-12-19T09:47:05.136144+00:00"
   },
   {
     "id": "devpost:31795",
     "source": "Devpost",
     "title": "AccessED Hacks",
     "url": "https://accessed-hacks.devpost.com/",
-    "description": "Devpost hackathon. 2 days left",
+    "description": "Devpost hackathon. 1 day left",
     "organizer": "AccessEDnpo",
     "venue": "Online",
     "mode": "Online",
@@ -3475,7 +3406,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:22:02.232818+00:00"
+    "discovered_at": "2026-12-19T09:47:04.953178+00:00"
   },
   {
     "id": "unstop:1866058",
@@ -3514,7 +3445,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.089428+00:00"
+    "discovered_at": "2026-12-19T09:47:00.343689+00:00"
   },
   {
     "id": "unstop:1866438",
@@ -3549,7 +3480,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:57.090425+00:00"
+    "discovered_at": "2026-12-19T09:47:00.343820+00:00"
   },
   {
     "id": "unstop:1730325",
@@ -3588,7 +3519,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.105248+00:00"
+    "discovered_at": "2026-12-19T09:47:01.909041+00:00"
   },
   {
     "id": "unstop:1859645",
@@ -3623,7 +3554,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.103599+00:00"
+    "discovered_at": "2026-12-19T09:47:01.908055+00:00"
   },
   {
     "id": "unstop:1848744",
@@ -3662,7 +3593,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.105149+00:00"
+    "discovered_at": "2026-12-19T09:47:01.908970+00:00"
   },
   {
     "id": "unstop:1866770",
@@ -3701,46 +3632,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.516298+00:00"
-  },
-  {
-    "id": "unstop:1786997",
-    "source": "Unstop",
-    "title": "Singularity",
-    "url": "https://unstop.com/hackathons/singularity-keshav-mahavidyalaya-kmv-university-of-delhi-du-delhi-1786997",
-    "description": "Singularity is BLITZ&rsquo;s inter-college hybrid hackathon at Keshav Mahavidyalaya, University of Delhi. Teams propose a technology solution online, then shortlisted teams develop and pitch it on campus. Important dates (IST) &bull; 12 December 2026: Registration form launched. &bull; 13 December 2026: Round 1 PPT submissions open on Unstop. &bull; 9 January 2027, 11:59 PM: Registration and PPT submissions close. &bull; 12 January 2027: Round 1 results announced. &bull; 13 January 2027: Final hackathon at the KMV Reading Room. The event is scheduled from 9:00 AM to 5:30 PM, including an eight-hour development and pitching window. Eligibility and registration &bull; Teams must have 3&ndash;5 currently enrolled students from the same college. No individual entries or participation in more than one team. &bull; Register on Unstop. Designate one team leader for submissions and official communication. Bring valid college IDs and proof of registration to the final. Round 1: Online evaluation Submit a presentation covering the problem, proposed solution, architecture and feasibility. A faculty panel will evaluate submissions; the top 10 teams advance to the final. Round 2: On-campus hackathon Bring your laptops. Develop and demonstrate your solution and pitch it to the judging panel. Final deliverables include a project title and description, the selected track, a public GitHub repository with source code and a README, and a demo or deployment link where applicable. Tracks Cybersecurity, FinTech, Healthcare, Robotics/IoT &amp; Automation, Web3, AR/VR &amp; Immersive Experiences, and Open Innovation. Judging and originality Projects are judged on originality, technical execution, impact and feasibility, and presentation. AI tools may assist with ideation and coding, but the team must drive the core design and implementation. Plagiarism and pre-written core project code are not allowed. Prizes and perks Cash prizes will be awarded to winning teams. The listing provides a participation certificate, and event-branded goodies are planned for the offline round. Organized by BLITZ, the Computer Science Society of Keshav Mahavidyalaya, University of Delhi. Follow the dates on this listing if an older rulebook copy differs.",
-    "organizer": "Keshav Mahavidyalaya (KMV), University of Delhi (DU), Delhi",
-    "venue": "hybrid",
-    "mode": "In-Person",
-    "city": null,
-    "state": "hybrid",
-    "country": null,
-    "start_date": "2026-12-12T00:00:00+05:30",
-    "end_date": "2027-01-13T17:30:00+05:30",
-    "registration_deadline": "2027-01-09T23:59:00+05:30",
-    "min_team_size": 3,
-    "max_team_size": 5,
-    "solo_allowed": false,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate",
-      "Management",
-      "Medical",
-      "Law",
-      "Arts, Commerce, Sciences & Others"
-    ],
-    "score": 40,
-    "matched_reasons": [
-      "🌐 **Accessible In-Person Mode** (+15 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, Open Innovation, Cybersecurity]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.104190+00:00"
+    "discovered_at": "2026-12-19T09:46:58.820689+00:00"
   },
   {
     "id": "unstop:1851287",
@@ -3773,7 +3665,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:59.101592+00:00"
+    "discovered_at": "2026-12-19T09:47:01.906667+00:00"
   },
   {
     "id": "unstop:1870235",
@@ -3812,6 +3704,6 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-19T03:21:55.516156+00:00"
+    "discovered_at": "2026-12-19T09:46:58.820578+00:00"
   }
 ]

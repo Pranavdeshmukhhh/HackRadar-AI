@@ -5830,5 +5830,14 @@
     "last_notified": "2026-12-18T23:15:43.676052+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "devpost:32132": {
+    "title": "OVO Hack 48",
+    "url": "https://ovo-hack-48.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-19T03:22:05.889567+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

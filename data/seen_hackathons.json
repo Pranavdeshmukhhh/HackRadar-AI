@@ -5947,5 +5947,23 @@
     "last_notified": "2026-12-20T13:58:21.972133+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1874965": {
+    "title": "ML Open | Enyugma '27-IIIT Bhagalpur",
+    "url": "https://unstop.com/hackathons/ml-open-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874965",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-20T18:10:43.969976+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32319": {
+    "title": "ForgeHacks December 2026",
+    "url": "https://forgehacks-december-2026.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-20T18:10:43.969976+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

@@ -5902,5 +5902,14 @@
     "last_notified": "2026-12-19T19:27:19.222061+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1874736": {
+    "title": "HackWithUs India 2026 – National Hackathon",
+    "url": "https://unstop.com/hackathons/hackwithus-india-2026-national-hackathon-wecodecoders-1874736",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-20T07:26:27.080460+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

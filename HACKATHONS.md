@@ -9,7 +9,7 @@
 |:---:|:---:|:---:|:---:|:---:|
 | **103** | **3** | **94** | **80** | **75** |
 
-*Last Updated:* **2026-12-20 04:10 AM IST** (`2026-12-19 22:40 UTC`)
+*Last Updated:* **2026-12-20 07:05 AM IST** (`2026-12-20 01:35 UTC`)
 
 ---
 
@@ -1313,7 +1313,7 @@
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
 - **Registration Deadline:** `Dec 19, 2026 - Jan 18, 2027`
-- **Prize Pool:** `$ 705`
+- **Prize Pool:** `$ 700`
 - **Tracks:** Beginner Friendly, Open Ended, Education
 - **Organizer:** Cosmo Hacks
 - **Match Factors:** 🌐 **Accessible Online Mode** (+15 pts) • 👤 **Solo Eligible (1 Member)** (+35 pts)

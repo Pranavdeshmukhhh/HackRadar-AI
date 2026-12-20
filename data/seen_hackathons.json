@@ -5911,5 +5911,41 @@
     "last_notified": "2026-12-20T07:26:27.080460+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1874967": {
+    "title": "OSINT Sprint | Enyugma '27-IIIT Bhagalpur",
+    "url": "https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-20T13:58:21.972133+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1874969": {
+    "title": "Codestorm | Enyugma '27-IIIT Bhagalpur",
+    "url": "https://unstop.com/hackathons/codestorm-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874969",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-20T13:58:21.972133+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32134": {
+    "title": "Dev Winter of Creativity",
+    "url": "https://devwoc.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-20T13:58:21.972133+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1875729": {
+    "title": "Bharat AI Launchpad 2027 - National-level AI hackathon",
+    "url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-20T13:58:21.972133+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

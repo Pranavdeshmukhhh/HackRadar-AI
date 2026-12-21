@@ -5965,5 +5965,41 @@
     "last_notified": "2026-12-20T18:10:43.969976+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1858148": {
+    "title": "Evolvers Hyderabad Season 2",
+    "url": "https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-21T08:13:00.556976+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32335": {
+    "title": "NeuroQuest - Exploring the Science of the Mind",
+    "url": "https://neuro-quest.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-21T08:13:00.556976+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1857150": {
+    "title": "TechNova 2027",
+    "url": "https://unstop.com/hackathons/technova-2027-xavier-institute-of-engineering-1857150",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-21T08:13:00.556976+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1877113": {
+    "title": "आRAMBH",
+    "url": "https://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-1877113",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-21T08:13:00.556976+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

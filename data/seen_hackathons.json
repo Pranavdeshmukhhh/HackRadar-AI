@@ -6001,5 +6001,95 @@
     "last_notified": "2026-12-21T08:13:00.556976+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1874095": {
+    "title": "NIRMAAN Hackathon",
+    "url": "https://unstop.com/hackathons/nirmaan-hackathon-gh-raisoni-college-of-engineering-and-management-pune-1874095",
+    "score": 105,
+    "source": "Unstop",
+    "last_notified": "2026-12-21T18:28:33.880527+00:00",
+    "is_nagpur_local": true,
+    "solo_allowed": true
+  },
+  "unstop:1878413": {
+    "title": "Data Analytics Hackathon",
+    "url": "https://unstop.com/hackathons/data-analytics-hackathon-product-space-1878413",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-21T18:28:33.880527+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1878816": {
+    "title": "Brand Rebrand 2026",
+    "url": "https://unstop.com/hackathons/brand-rebrand-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1878816",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-21T18:28:33.880527+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1876152": {
+    "title": "DOOMVERSE Hackathon 2026",
+    "url": "https://unstop.com/hackathons/doomverse-hackathon-2026-invoqe-1876152",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-21T18:28:33.880527+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32284": {
+    "title": "Global FinTech Innovation Challenge 2026",
+    "url": "https://global-fintech-2026.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-21T18:28:33.880527+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "hackerearth:forge-2027": {
+    "title": "FORGE 2027",
+    "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027/",
+    "score": 75,
+    "source": "HackerEarth",
+    "last_notified": "2026-12-21T18:28:33.880527+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1866684": {
+    "title": "DEAD NOCTIS CTF",
+    "url": "https://unstop.com/hackathons/dead-noctis-ctf-koneru-lakshmaiah-education-foundation-kl-university-guntur-1866684",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-21T18:28:33.880527+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1874207": {
+    "title": "YSecCyber Beginner CTF — 20 Challenges, One Night",
+    "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-21T18:28:33.880527+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1879265": {
+    "title": "INNERVE 11",
+    "url": "https://unstop.com/hackathons/innerve-11-army-institute-of-technology-ait-pune-1879265",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-21T18:28:33.880527+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1747444": {
+    "title": "National Level Hackathon 2027",
+    "url": "https://unstop.com/hackathons/national-level-hackathon-2027-thakur-institute-of-management-studies-career-development-and-research-timscdr--1747444",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-21T18:28:33.880527+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

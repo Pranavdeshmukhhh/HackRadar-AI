@@ -6127,5 +6127,68 @@
     "last_notified": "2026-12-22T08:17:26.857676+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1880853": {
+    "title": "DREAMSPARK 2026 –  Open Innovation Hackathon",
+    "url": "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-22T16:23:41.554555+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1881048": {
+    "title": "Winter Data analytics Hackathon",
+    "url": "https://unstop.com/hackathons/winter-data-analytics-hackathon-product-space-1881048",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-22T16:23:41.554555+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1881636": {
+    "title": "BuildAndBreak India National Hackathon",
+    "url": "https://unstop.com/hackathons/buildandbreak-india-national-hackathon-buildx-1881636",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-22T16:23:41.554555+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1881178": {
+    "title": "XYRON FLAGFALL 2027",
+    "url": "https://unstop.com/hackathons/xyron-flagfall-2027-xyronone-1881178",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-22T16:23:41.554555+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32423": {
+    "title": "Learn AR with SPECS",
+    "url": "https://learn-specs.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-22T16:23:41.554555+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1881125": {
+    "title": "UI/UX Showdown",
+    "url": "https://unstop.com/hackathons/uiux-showdown-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhuba-1881125",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-22T16:23:41.554555+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1868404": {
+    "title": "NeuraMorphix HackForge 2.0",
+    "url": "https://unstop.com/hackathons/neuramorphix-hackforge-20-srm-institute-of-science-and-technology-kattankulathur-chennai-1868404",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-22T16:23:41.554555+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

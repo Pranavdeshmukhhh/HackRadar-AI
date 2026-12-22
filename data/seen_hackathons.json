@@ -6091,5 +6091,23 @@
     "last_notified": "2026-12-21T18:28:33.880527+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1880128": {
+    "title": "kode kurio",
+    "url": "https://unstop.com/hackathons/kode-kurio-anil-neerukonda-institute-of-technology-and-sciences-1880128",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-22T01:08:37.695592+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1879273": {
+    "title": "OpenGrid 1.0",
+    "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-22T01:08:37.695592+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

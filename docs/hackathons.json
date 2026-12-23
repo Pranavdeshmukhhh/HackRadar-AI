@@ -36,7 +36,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.350354+00:00"
+    "discovered_at": "2026-12-23T01:54:33.272732+00:00"
   },
   {
     "id": "unstop:1874095",
@@ -70,7 +70,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.048998+00:00"
+    "discovered_at": "2026-12-23T01:54:31.420388+00:00"
   },
   {
     "id": "unstop:1862838",
@@ -110,7 +110,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.114744+00:00"
+    "discovered_at": "2026-12-23T01:54:35.095512+00:00"
   },
   {
     "id": "college:axisvnitin",
@@ -146,7 +146,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:24.997454+00:00"
+    "discovered_at": "2026-12-23T01:54:40.747058+00:00"
   },
   {
     "id": "unstop:1844726",
@@ -187,7 +187,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.350603+00:00"
+    "discovered_at": "2026-12-23T01:54:33.272911+00:00"
   },
   {
     "id": "college:mindsparkorg",
@@ -223,7 +223,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:24.588775+00:00"
+    "discovered_at": "2026-12-23T01:54:40.102828+00:00"
   },
   {
     "id": "unstop:1867330",
@@ -263,7 +263,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.114248+00:00"
+    "discovered_at": "2026-12-23T01:54:35.095177+00:00"
   },
   {
     "id": "unstop:1881048",
@@ -297,7 +297,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.047373+00:00"
+    "discovered_at": "2026-12-23T01:54:31.419302+00:00"
   },
   {
     "id": "unstop:1880853",
@@ -335,7 +335,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.047492+00:00"
+    "discovered_at": "2026-12-23T01:54:31.419380+00:00"
   },
   {
     "id": "unstop:1878413",
@@ -369,7 +369,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.048764+00:00"
+    "discovered_at": "2026-12-23T01:54:31.420239+00:00"
   },
   {
     "id": "unstop:1867352",
@@ -409,7 +409,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.114143+00:00"
+    "discovered_at": "2026-12-23T01:54:35.095106+00:00"
   },
   {
     "id": "unstop:1867476",
@@ -449,7 +449,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.114010+00:00"
+    "discovered_at": "2026-12-23T01:54:35.095017+00:00"
   },
   {
     "id": "unstop:1867451",
@@ -489,7 +489,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.114210+00:00"
+    "discovered_at": "2026-12-23T01:54:35.095150+00:00"
   },
   {
     "id": "unstop:1870094",
@@ -527,7 +527,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.350508+00:00"
+    "discovered_at": "2026-12-23T01:54:33.272844+00:00"
   },
   {
     "id": "unstop:1845929",
@@ -567,7 +567,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.114544+00:00"
+    "discovered_at": "2026-12-23T01:54:35.095378+00:00"
   },
   {
     "id": "unstop:1868991",
@@ -601,7 +601,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.113598+00:00"
+    "discovered_at": "2026-12-23T01:54:35.094711+00:00"
   },
   {
     "id": "unstop:1878816",
@@ -635,7 +635,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.048192+00:00"
+    "discovered_at": "2026-12-23T01:54:31.419850+00:00"
   },
   {
     "id": "unstop:1868505",
@@ -671,7 +671,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.113747+00:00"
+    "discovered_at": "2026-12-23T01:54:35.094827+00:00"
   },
   {
     "id": "unstop:1874207",
@@ -705,7 +705,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.048377+00:00"
+    "discovered_at": "2026-12-23T01:54:31.419978+00:00"
   },
   {
     "id": "unstop:1866812",
@@ -745,7 +745,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.114482+00:00"
+    "discovered_at": "2026-12-23T01:54:35.095336+00:00"
   },
   {
     "id": "unstop:1876152",
@@ -779,7 +779,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.048518+00:00"
+    "discovered_at": "2026-12-23T01:54:31.420070+00:00"
   },
   {
     "id": "unstop:1870723",
@@ -819,7 +819,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.348316+00:00"
+    "discovered_at": "2026-12-23T01:54:33.271649+00:00"
   },
   {
     "id": "unstop:1867659",
@@ -859,7 +859,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.113936+00:00"
+    "discovered_at": "2026-12-23T01:54:35.094965+00:00"
   },
   {
     "id": "unstop:1874821",
@@ -897,7 +897,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.349810+00:00"
+    "discovered_at": "2026-12-23T01:54:33.272377+00:00"
   },
   {
     "id": "unstop:1851375",
@@ -931,7 +931,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.349888+00:00"
+    "discovered_at": "2026-12-23T01:54:33.272423+00:00"
   },
   {
     "id": "unstop:1870719",
@@ -965,7 +965,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.350420+00:00"
+    "discovered_at": "2026-12-23T01:54:33.272779+00:00"
   },
   {
     "id": "unstop:1856934",
@@ -1002,7 +1002,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.114848+00:00"
+    "discovered_at": "2026-12-23T01:54:35.095580+00:00"
   },
   {
     "id": "unstop:1760483",
@@ -1042,7 +1042,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.350227+00:00"
+    "discovered_at": "2026-12-23T01:54:33.272642+00:00"
   },
   {
     "id": "unstop:1868247",
@@ -1079,7 +1079,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.350727+00:00"
+    "discovered_at": "2026-12-23T01:54:33.273007+00:00"
   },
   {
     "id": "unstop:1870113",
@@ -1117,7 +1117,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.350942+00:00"
+    "discovered_at": "2026-12-23T01:54:33.273154+00:00"
   },
   {
     "id": "unstop:1881636",
@@ -1157,7 +1157,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.047161+00:00"
+    "discovered_at": "2026-12-23T01:54:31.419165+00:00"
   },
   {
     "id": "unstop:1874967",
@@ -1193,7 +1193,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.049800+00:00"
+    "discovered_at": "2026-12-23T01:54:31.420941+00:00"
   },
   {
     "id": "unstop:1874819",
@@ -1232,7 +1232,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.349540+00:00"
+    "discovered_at": "2026-12-23T01:54:33.272255+00:00"
   },
   {
     "id": "unstop:1878358",
@@ -1266,7 +1266,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.046824+00:00"
+    "discovered_at": "2026-12-23T01:54:31.418916+00:00"
   },
   {
     "id": "unstop:1874736",
@@ -1303,7 +1303,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.049822+00:00"
+    "discovered_at": "2026-12-23T01:54:31.420959+00:00"
   },
   {
     "id": "unstop:1881178",
@@ -1337,7 +1337,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.047295+00:00"
+    "discovered_at": "2026-12-23T01:54:31.419251+00:00"
   },
   {
     "id": "unstop:1874279",
@@ -1371,7 +1371,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.349980+00:00"
+    "discovered_at": "2026-12-23T01:54:33.272471+00:00"
   },
   {
     "id": "unstop:1874965",
@@ -1407,7 +1407,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.049385+00:00"
+    "discovered_at": "2026-12-23T01:54:31.420642+00:00"
   },
   {
     "id": "devpost:32282",
@@ -1443,7 +1443,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.744709+00:00"
+    "discovered_at": "2026-12-23T01:54:37.980811+00:00"
   },
   {
     "id": "devpost:32231",
@@ -1479,7 +1479,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.613343+00:00"
+    "discovered_at": "2026-12-23T01:54:37.851656+00:00"
   },
   {
     "id": "devpost:31893",
@@ -1515,7 +1515,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.508455+00:00"
+    "discovered_at": "2026-12-23T01:54:37.724741+00:00"
   },
   {
     "id": "devpost:32093",
@@ -1551,7 +1551,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.744652+00:00"
+    "discovered_at": "2026-12-23T01:54:37.980759+00:00"
   },
   {
     "id": "devpost:32285",
@@ -1587,7 +1587,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.744687+00:00"
+    "discovered_at": "2026-12-23T01:54:37.980793+00:00"
   },
   {
     "id": "devpost:32228",
@@ -1623,7 +1623,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.613380+00:00"
+    "discovered_at": "2026-12-23T01:54:37.851690+00:00"
   },
   {
     "id": "devpost:32230",
@@ -1659,7 +1659,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.613375+00:00"
+    "discovered_at": "2026-12-23T01:54:37.851686+00:00"
   },
   {
     "id": "devpost:32197",
@@ -1695,7 +1695,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.508497+00:00"
+    "discovered_at": "2026-12-23T01:54:37.724775+00:00"
   },
   {
     "id": "devpost:32319",
@@ -1731,7 +1731,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.508482+00:00"
+    "discovered_at": "2026-12-23T01:54:37.724762+00:00"
   },
   {
     "id": "devpost:32284",
@@ -1767,7 +1767,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.744704+00:00"
+    "discovered_at": "2026-12-23T01:54:37.980807+00:00"
   },
   {
     "id": "devpost:32423",
@@ -1803,7 +1803,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.744683+00:00"
+    "discovered_at": "2026-12-23T01:54:37.980790+00:00"
   },
   {
     "id": "hackerearth:google-operations-center-codequest-front-end-developer-specialist",
@@ -1839,7 +1839,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:23.483480+00:00"
+    "discovered_at": "2026-12-23T01:54:38.856484+00:00"
   },
   {
     "id": "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2",
@@ -1875,7 +1875,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:23.483486+00:00"
+    "discovered_at": "2026-12-23T01:54:38.856488+00:00"
   },
   {
     "id": "hackerearth:forge-2027",
@@ -1911,7 +1911,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:23.483473+00:00"
+    "discovered_at": "2026-12-23T01:54:38.856478+00:00"
   },
   {
     "id": "hackerearth:contextcon-remember-everything",
@@ -1947,7 +1947,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:23.483449+00:00"
+    "discovered_at": "2026-12-23T01:54:38.856454+00:00"
   },
   {
     "id": "devpost:30740",
@@ -1983,14 +1983,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.613364+00:00"
+    "discovered_at": "2026-12-23T01:54:37.851677+00:00"
   },
   {
     "id": "devpost:30764",
     "source": "Devpost",
     "title": "Syntax Summit",
     "url": "https://syntax-summit.devpost.com/",
-    "description": "Devpost hackathon. 23 days left",
+    "description": "Devpost hackathon. 22 days left",
     "organizer": "Student Organization",
     "venue": "Online",
     "mode": "Online",
@@ -2019,7 +2019,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.613384+00:00"
+    "discovered_at": "2026-12-23T01:54:37.851693+00:00"
   },
   {
     "id": "devpost:31787",
@@ -2055,7 +2055,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.508487+00:00"
+    "discovered_at": "2026-12-23T01:54:37.724767+00:00"
   },
   {
     "id": "devpost:31972",
@@ -2091,7 +2091,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.508492+00:00"
+    "discovered_at": "2026-12-23T01:54:37.724771+00:00"
   },
   {
     "id": "devpost:32026",
@@ -2127,7 +2127,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.508431+00:00"
+    "discovered_at": "2026-12-23T01:54:37.724716+00:00"
   },
   {
     "id": "devpost:31905",
@@ -2163,7 +2163,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.613389+00:00"
+    "discovered_at": "2026-12-23T01:54:37.851697+00:00"
   },
   {
     "id": "devpost:31571",
@@ -2199,7 +2199,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.508463+00:00"
+    "discovered_at": "2026-12-23T01:54:37.724748+00:00"
   },
   {
     "id": "devpost:31886",
@@ -2235,7 +2235,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.508476+00:00"
+    "discovered_at": "2026-12-23T01:54:37.724758+00:00"
   },
   {
     "id": "devpost:32071",
@@ -2271,14 +2271,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.613398+00:00"
+    "discovered_at": "2026-12-23T01:54:37.851704+00:00"
   },
   {
     "id": "devpost:32133",
     "source": "Devpost",
     "title": "Creators AI Winter Challenge ",
     "url": "https://creators-ai-winter-challenge.devpost.com/",
-    "description": "Devpost hackathon. 1 day left",
+    "description": "Devpost hackathon. about 21 hours left",
     "organizer": "Creators AI ",
     "venue": "Online",
     "mode": "Online",
@@ -2307,7 +2307,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.744678+00:00"
+    "discovered_at": "2026-12-23T01:54:37.980786+00:00"
   },
   {
     "id": "unstop:1858769",
@@ -2345,7 +2345,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.349053+00:00"
+    "discovered_at": "2026-12-23T01:54:33.271995+00:00"
   },
   {
     "id": "unstop:1866684",
@@ -2379,7 +2379,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.048679+00:00"
+    "discovered_at": "2026-12-23T01:54:31.420182+00:00"
   },
   {
     "id": "unstop:1874325",
@@ -2415,7 +2415,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.350017+00:00"
+    "discovered_at": "2026-12-23T01:54:33.272497+00:00"
   },
   {
     "id": "unstop:1868053",
@@ -2448,7 +2448,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.113821+00:00"
+    "discovered_at": "2026-12-23T01:54:35.094880+00:00"
   },
   {
     "id": "unstop:1879265",
@@ -2482,7 +2482,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.048025+00:00"
+    "discovered_at": "2026-12-23T01:54:31.419744+00:00"
   },
   {
     "id": "unstop:1870928",
@@ -2521,7 +2521,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.350075+00:00"
+    "discovered_at": "2026-12-23T01:54:33.272536+00:00"
   },
   {
     "id": "unstop:1868499",
@@ -2556,7 +2556,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.113666+00:00"
+    "discovered_at": "2026-12-23T01:54:35.094768+00:00"
   },
   {
     "id": "unstop:1871073",
@@ -2589,7 +2589,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.350132+00:00"
+    "discovered_at": "2026-12-23T01:54:33.272577+00:00"
   },
   {
     "id": "unstop:1868952",
@@ -2628,7 +2628,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.348864+00:00"
+    "discovered_at": "2026-12-23T01:54:33.271904+00:00"
   },
   {
     "id": "unstop:1872189",
@@ -2664,7 +2664,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.350269+00:00"
+    "discovered_at": "2026-12-23T01:54:33.272671+00:00"
   },
   {
     "id": "unstop:1747444",
@@ -2703,7 +2703,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.047720+00:00"
+    "discovered_at": "2026-12-23T01:54:31.419553+00:00"
   },
   {
     "id": "unstop:1869009",
@@ -2739,7 +2739,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.350987+00:00"
+    "discovered_at": "2026-12-23T01:54:33.273185+00:00"
   },
   {
     "id": "unstop:1858148",
@@ -2778,7 +2778,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.047877+00:00"
+    "discovered_at": "2026-12-23T01:54:31.419655+00:00"
   },
   {
     "id": "unstop:1874969",
@@ -2814,7 +2814,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.049728+00:00"
+    "discovered_at": "2026-12-23T01:54:31.420883+00:00"
   },
   {
     "id": "devpost:31108",
@@ -2849,14 +2849,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.613393+00:00"
+    "discovered_at": "2026-12-23T01:54:37.851700+00:00"
   },
   {
     "id": "devpost:32134",
     "source": "Devpost",
     "title": "Dev Winter of Creativity",
     "url": "https://devwoc.devpost.com/",
-    "description": "Devpost hackathon. 1 day left",
+    "description": "Devpost hackathon. about 23 hours left",
     "organizer": "Hackspire AI",
     "venue": "Online",
     "mode": "Online",
@@ -2884,7 +2884,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.744699+00:00"
+    "discovered_at": "2026-12-23T01:54:37.980803+00:00"
   },
   {
     "id": "devpost:32103",
@@ -2917,7 +2917,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.613370+00:00"
+    "discovered_at": "2026-12-23T01:54:37.851681+00:00"
   },
   {
     "id": "devpost:30455",
@@ -2952,7 +2952,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.508470+00:00"
+    "discovered_at": "2026-12-23T01:54:37.724753+00:00"
   },
   {
     "id": "devpost:31873",
@@ -2987,7 +2987,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.744671+00:00"
+    "discovered_at": "2026-12-23T01:54:37.980781+00:00"
   },
   {
     "id": "devpost:32017",
@@ -3022,7 +3022,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:22.744694+00:00"
+    "discovered_at": "2026-12-23T01:54:37.980799+00:00"
   },
   {
     "id": "unstop:1875729",
@@ -3059,7 +3059,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.049645+00:00"
+    "discovered_at": "2026-12-23T01:54:31.420825+00:00"
   },
   {
     "id": "unstop:1746233",
@@ -3098,7 +3098,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.115996+00:00"
+    "discovered_at": "2026-12-23T01:54:35.096340+00:00"
   },
   {
     "id": "unstop:1746232",
@@ -3137,7 +3137,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.115834+00:00"
+    "discovered_at": "2026-12-23T01:54:35.096242+00:00"
   },
   {
     "id": "unstop:1746142",
@@ -3176,7 +3176,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.115921+00:00"
+    "discovered_at": "2026-12-23T01:54:35.096291+00:00"
   },
   {
     "id": "unstop:1746234",
@@ -3215,7 +3215,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.116070+00:00"
+    "discovered_at": "2026-12-23T01:54:35.096389+00:00"
   },
   {
     "id": "unstop:1730325",
@@ -3254,7 +3254,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.115265+00:00"
+    "discovered_at": "2026-12-23T01:54:35.095851+00:00"
   },
   {
     "id": "unstop:1831393",
@@ -3293,7 +3293,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.115490+00:00"
+    "discovered_at": "2026-12-23T01:54:35.096014+00:00"
   },
   {
     "id": "unstop:1831381",
@@ -3332,7 +3332,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.115565+00:00"
+    "discovered_at": "2026-12-23T01:54:35.096065+00:00"
   },
   {
     "id": "unstop:1831390",
@@ -3371,7 +3371,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.115641+00:00"
+    "discovered_at": "2026-12-23T01:54:35.096116+00:00"
   },
   {
     "id": "unstop:1831389",
@@ -3410,7 +3410,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.115757+00:00"
+    "discovered_at": "2026-12-23T01:54:35.096192+00:00"
   },
   {
     "id": "unstop:1848744",
@@ -3449,7 +3449,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:20.115186+00:00"
+    "discovered_at": "2026-12-23T01:54:35.095797+00:00"
   },
   {
     "id": "unstop:1879273",
@@ -3483,7 +3483,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.047573+00:00"
+    "discovered_at": "2026-12-23T01:54:31.419434+00:00"
   },
   {
     "id": "unstop:1866770",
@@ -3522,7 +3522,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.350893+00:00"
+    "discovered_at": "2026-12-23T01:54:33.273125+00:00"
   },
   {
     "id": "unstop:1857150",
@@ -3561,7 +3561,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.049476+00:00"
+    "discovered_at": "2026-12-23T01:54:31.420706+00:00"
   },
   {
     "id": "unstop:1874966",
@@ -3596,7 +3596,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.349651+00:00"
+    "discovered_at": "2026-12-23T01:54:33.272305+00:00"
   },
   {
     "id": "unstop:1877113",
@@ -3629,7 +3629,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.049334+00:00"
+    "discovered_at": "2026-12-23T01:54:31.420607+00:00"
   },
   {
     "id": "unstop:1870235",
@@ -3668,7 +3668,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:18.350783+00:00"
+    "discovered_at": "2026-12-23T01:54:33.273046+00:00"
   },
   {
     "id": "unstop:1881125",
@@ -3703,7 +3703,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.046670+00:00"
+    "discovered_at": "2026-12-23T01:54:31.418807+00:00"
   },
   {
     "id": "unstop:1868404",
@@ -3742,6 +3742,6 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-22T21:46:17.046519+00:00"
+    "discovered_at": "2026-12-23T01:54:31.418702+00:00"
   }
 ]

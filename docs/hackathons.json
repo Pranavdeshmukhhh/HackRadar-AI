@@ -36,7 +36,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.195022+00:00"
+    "discovered_at": "2026-12-23T16:11:00.643930+00:00"
   },
   {
     "id": "unstop:1874095",
@@ -70,7 +70,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.143639+00:00"
+    "discovered_at": "2026-12-23T16:10:59.426360+00:00"
   },
   {
     "id": "unstop:1862838",
@@ -110,7 +110,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.805494+00:00"
+    "discovered_at": "2026-12-23T16:11:00.645648+00:00"
   },
   {
     "id": "college:axisvnitin",
@@ -146,14 +146,51 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:29.686199+00:00"
+    "discovered_at": "2026-12-23T16:11:06.172793+00:00"
+  },
+  {
+    "id": "unstop:1882169",
+    "source": "Unstop",
+    "title": "Agentic AI Hackathon | Ignisia27: MIT-WPU International Tech Fest",
+    "url": "https://unstop.com/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fest-mit-world-peac-1882169",
+    "description": "Ignisia 2027 &ndash; MIT-WPU International Tech Fest brings together innovators, developers, designers, cybersecurity enthusiasts and robotics builders for two days of technology, innovation and competition on 26&ndash;27 February 2027 at MIT World Peace University, Pune. Organised by the Department of Polytechnic and Skill Development with the support of Ignisia Club, the fest features: Agentic AI Hackathon &ndash; 24-hour international AI challenge FlagFall &ndash; 12-hour overnight Capture the Flag Abstra &ndash; 12-hour Design Hackathon Syntrix &ndash; 12-hour Hardware Hackathon RoboQuest &ndash; Beetleweight Robot War Explore hands-on workshops, a technology expo, industry mentorship, networking, internship opportunities, trophies and certificates.",
+    "organizer": "MIT World Peace University, Pune, Maharashtra",
+    "venue": "hybrid",
+    "mode": "In-Person",
+    "city": null,
+    "state": "hybrid",
+    "country": null,
+    "start_date": "2026-12-24T09:00:00+05:30",
+    "end_date": "2027-01-05T00:00:00+05:30",
+    "registration_deadline": "2027-01-05T00:00:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 4,
+    "solo_allowed": true,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate"
+    ],
+    "score": 100,
+    "matched_reasons": [
+      "🏢 **Maharashtra Proximity** (+25 pts) [Maharashtra, Pune]",
+      "🌐 **Accessible In-Person Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, Agentic Ai, Cybersecurity]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": true,
+    "is_active": true,
+    "discovered_at": "2026-12-23T16:10:58.354450+00:00"
   },
   {
     "id": "unstop:1844726",
     "source": "Unstop",
     "title": "Nirmaan '27",
     "url": "https://unstop.com/hackathons/nirmaan-27-mukesh-patel-school-of-technology-management-and-engineering-nmims-mumbai-1844726",
-    "description": "A National-Level Automation Hackathon Organised by: SPARC (Smart Process Automation and Research Club), Department of Computer Engineering, MPSTME, NMIMS, Mumbai, co-organised with SheBuilds. Build Beyond Boundary. Nirmaan is the flagship hackathon of SPARC. It brings together developers, problem-solvers, and builders to tackle real-world problems through AI and workflow automation, starting with an online qualifier and ending in an on-campus finale. Every problem statement in Nirmaan centres on one idea: \"Find a task worth automating, and build a solution that actually delivers.\" Event Details Event: Nirmaan '27 Format: Online Qualifier + On-Campus Finale Theme: AI / Workflow Automation Online Qualifier: 1 January 2027, 12:00 PM to 23 January 2027, 11:59 PM Shortlisted Team Announcement: 24 January 2027 (Tentative) On-Campus Finale: 30 January 2027, 8:00 AM onwards Venue (Finale): MPSTME, NMIMS Mumbai Team Size: 1 to 3 members Who Can Take Part Teams of 1 to 3 members. Solo participation is allowed. All skill levels are welcome. There is no experience bar. Cross-college teams are allowed. Each participant can be on only one team. Teams cannot be changed once registered. Finalists must bring a valid government ID and college ID to the on-campus round. Registration Register through the official Unstop opportunity. Add accurate details for everyone on your team. The Challenge Problem statements across multiple domains, all centred on AI and workflow automation, will be released on 1 January 2027, when the qualifier opens. Each team picks one problem statement to build on. How It Works Round 1: Online Qualifier (1 January to 23 January) Pick one of the problem statements and build a working prototype. Submit your work on Unstop by 23 January, 11:59 PM. The strongest teams move to the finale. Round 2: On-Campus Finale (30 January) Shortlisted teams present their work to the panel through a live demo and PPT. Each team gets 10 minutes for the presentation, followed by 5 minutes of Q&amp;A. Teams must also submit their GitHub repository. All team members must be present in person at the finale. Failure to be present will result in disqualification of the team. What You'll Submit Round 1: PPT in the format shared by organisers, demo video of working build and your GitHub repository link, submitted on Unstop Finale: Demo and PPT (10 minutes per team), 5 minutes of Q&amp;A Deadlines and formats are firm. No extensions. What's in It for You Companies finding useful automations give paid internship interview opportunities. The best project built by an all-girls team wins a prize from SheBuilds. Top performers get swag from Notion and Unstop. A month spent building something real with your team. Partners SheBuilds &ndash; Co-host Zepto &ndash; Problem Statement Partner Notion &ndash; Documentation Partner I-Foc &ndash; Talent Partner Dr. Rashel &ndash; Talent Partner Hosted on Unstop Bring to the Finale Laptop and charger (Mandatory) College ID (Mandatory) Government ID (Mandatory) Lunch (Recommended) Water bottle (Recommended) Disqualification Teams can be disqualified for fake demos, missed deadlines, plagiarism, breaking the code of conduct, or not showing up for mandatory finale and judging sessions. All the best! Team SPARC, MPSTME",
+    "description": "A National-Level Automation Hackathon Organised by: SPARC (Smart Process Automation and Research Club), Department of Computer Engineering, MPSTME, NMIMS, Mumbai, co-organised with SheBuilds. Build Beyond Boundary. Nirmaan is the flagship hackathon of SPARC. It brings together developers, problem-solvers, and builders to tackle real-world problems through AI and workflow automation, starting with an online qualifier and ending in an on-campus finale. Every problem statement in Nirmaan centres on one idea: \"Find a task worth automating, and build a solution that actually delivers.\" Event Details Event: Nirmaan '27 Format: Online Qualifier + On-Campus Finale Theme: AI / Workflow Automation Prize Pool: ₹20,000 Registration Deadline: 20 January 2027, 11:59 PM Online Qualifier: 1 January 2027, 12:00 PM to 23 January 2027, 11:59 PM Shortlisted Team Announcement: 24 January 2027 (Tentative) On-Campus Finale: 30 January 2027, 8:00 AM onwards Venue (Finale): MPSTME, NMIMS Mumbai Team Size: 1 to 3 members Who Can Take Part Teams of 1 to 3 members. Solo participation is allowed. All skill levels are welcome. There is no experience bar. Cross-college teams are allowed. Each participant can be on only one team. Teams cannot be changed once registered. Finalists must bring a valid government ID and college ID to the on-campus round. Registration Register through the official Unstop opportunity. Add accurate details for everyone on your team. The Challenge Problem statements across multiple domains, all centred on AI and workflow automation, will be released on 1 January 2027, when the qualifier opens. Each team picks one problem statement to build on. How It Works Round 1: Online Qualifier (1 January to 23 January) Pick one of the problem statements and build a working prototype. Submit your work on Unstop by 23 January, 11:59 PM. The strongest teams move to the finale. Round 2: On-Campus Finale (30 January) Shortlisted teams present their work to the panel through a live demo and PPT. Each team gets 10 minutes for the presentation, followed by 5 minutes of Q&amp;A. Teams must also submit their GitHub repository. All team members must be present in person at the finale. Failure to be present will result in disqualification of the team. What You'll Submit Round 1: PPT in the format shared by organisers, demo video of working build and your GitHub repository link, submitted on Unstop Finale: Demo and PPT (10 minutes per team), 5 minutes of Q&amp;A Deadlines and formats are firm. No extensions. What's in It for You Prize Pool of ₹20,000 Companies finding useful automations give paid internship interview opportunities. The best project built by an all-girls team wins a prize from SheBuilds. Top performers get swag from Notion and Unstop. A month spent building something real with your team. Partners SheBuilds &ndash; Co-host Zepto Notion &ndash; Documentation Partner I-Foc &ndash; Talent Partner Dr. Rashel &ndash; Talent Partner Hosted on Unstop Bring to the Finale Laptop and charger (Mandatory) College ID (Mandatory) Government ID (Mandatory) Lunch (Recommended) Water bottle (Recommended) Join the Community Discord: https://discord.gg/enYEtUgJmY WhatsApp: https://chat.whatsapp.com/JUhBayMIVYO00mb2YuXuA7 Disqualification Teams can be disqualified for fake demos, missed deadlines, plagiarism, breaking the code of conduct, or not showing up for mandatory finale and judging sessions. All the best! Team SPARC, MPSTME",
     "organizer": "Mukesh Patel School of Technology Management and Engineering (NMIMS), Mumbai",
     "venue": "hybrid",
     "mode": "In-Person",
@@ -187,7 +224,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.195338+00:00"
+    "discovered_at": "2026-12-23T16:11:00.644331+00:00"
   },
   {
     "id": "college:mindsparkorg",
@@ -223,7 +260,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:29.383688+00:00"
+    "discovered_at": "2026-12-23T16:11:05.661903+00:00"
   },
   {
     "id": "unstop:1881048",
@@ -257,7 +294,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.141018+00:00"
+    "discovered_at": "2026-12-23T16:10:58.356118+00:00"
   },
   {
     "id": "unstop:1880853",
@@ -295,7 +332,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.141176+00:00"
+    "discovered_at": "2026-12-23T16:10:58.356269+00:00"
   },
   {
     "id": "unstop:1878413",
@@ -329,47 +366,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.143347+00:00"
-  },
-  {
-    "id": "unstop:1867476",
-    "source": "Unstop",
-    "title": "Ai Agent Sprint Hackathon",
-    "url": "https://unstop.com/hackathons/ai-agent-sprint-hackathon-product-space-1867476",
-    "description": "Overview: Registrations: &nbsp;Now Open Kickoff Session: 26th Dec (Saturday), 2026 [ Mandatory ] Join the WhatsApp Group for All Hackathon Updates &amp; Details: https://chat.whatsapp.com/E20XtJjPsaBFwixSHxOceB?s=cl&amp;p=a&amp;iam=2 This is a&nbsp; hands-on, build-first hackathon &nbsp;created for individuals who want to&nbsp; launch a real AI product , not just present ideas or mockups. What You&rsquo;ll Do: During this one day, participants will: Conceptualize, build, and launch a&nbsp;complete agentic AI solution Work on&nbsp;practical, real-world challenges Go through the entire product journey: Identifying the problem Designing system architecture Integrating tools and APIs Delivering a functional end product The core focus is on building&nbsp;AI agents ready for real-world use&nbsp;that can: Think and make decisions. Interact with tools. Execute tasks independently. By the end, you&rsquo;ll walk away with a&nbsp;working AI product&nbsp;that can be: Added to your portfolio. Demonstrated in interviews. Expanded into real-world use cases. Participation Guidelines: You can join&nbsp;individually or in teams (up to 2 members recommended). All development must happen&nbsp;within the hackathon timeframe. You are free to use&nbsp;AI tools, APIs, and frameworks. Participants must clearly&nbsp;document their process&nbsp;(problem &rarr; solution &rarr; architecture). A&nbsp;functional prototype or live demo is required. Submission Requirements: A&nbsp; demo video or live working product. Access to the&nbsp; codebase (GitHub or equivalent). A brief explanation of your solution. ️ Rules: Fully pre-built solutions are&nbsp;not allowed&nbsp;(starter templates are acceptable). Any form of&nbsp;copying or plagiarism will result in disqualification. Teams must clearly specify their actual contribution vs. AI-generated output. Submissions must be&nbsp;fully working products, not just designs or presentations. All entries must be submitted&nbsp;before the deadline.",
-    "organizer": "Product Space",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-12-16T00:00:00+05:30",
-    "end_date": "2026-12-27T23:59:00+05:30",
-    "registration_deadline": "2026-12-27T23:59:00+05:30",
-    "min_team_size": 1,
-    "max_team_size": 2,
-    "solo_allowed": true,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate",
-      "Management",
-      "Medical",
-      "Law",
-      "Arts, Commerce, Sciences & Others"
-    ],
-    "score": 75,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, Agentic Ai, Ai Agents]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.805075+00:00"
+    "discovered_at": "2026-12-23T16:10:59.426050+00:00"
   },
   {
     "id": "unstop:1870094",
@@ -407,7 +404,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.195219+00:00"
+    "discovered_at": "2026-12-23T16:11:00.644149+00:00"
   },
   {
     "id": "unstop:1845929",
@@ -447,7 +444,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.805237+00:00"
+    "discovered_at": "2026-12-23T16:11:00.645377+00:00"
   },
   {
     "id": "unstop:1868991",
@@ -481,7 +478,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.195932+00:00"
+    "discovered_at": "2026-12-23T16:11:00.644966+00:00"
   },
   {
     "id": "unstop:1878816",
@@ -515,7 +512,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.142590+00:00"
+    "discovered_at": "2026-12-23T16:10:59.425270+00:00"
   },
   {
     "id": "unstop:1868505",
@@ -551,7 +548,77 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.804755+00:00"
+    "discovered_at": "2026-12-23T16:11:00.645139+00:00"
+  },
+  {
+    "id": "unstop:1814354",
+    "source": "Unstop",
+    "title": "India AI Fest 2027 | AI Hackathon",
+    "url": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
+    "description": "The India AI Fest 2027 Hackathon invites startups, developers, researchers, student teams and AI innovators to build practical, scalable AI solutions addressing real-world industry challenges. Participants can choose from 11 industry-focused tracks, identify a problem and develop an innovative AI-powered solution. The competition will progress through idea submission, prototype development and expert evaluation, culminating in a live showcase of 33 finalist teams (3 from each track) at India AI Fest 2027 in Bengaluru. Eligibility: Open to AI startups, student teams, independent developers, researchers, technology professionals and AI innovators. Participation Guidelines: Participants must select one of the 11 thematic tracks. Each team must identify an industry problem within its selected track. The proposed solution must leverage AI and demonstrate practical applicability. Inter-college and inter-specialisation team participation guidelines are yet to be confirmed. Participants can apply with an early-stage idea, emerging product or working prototype. Participants must register on Unstop and provide accurate details. Final team-size requirements will be announced separately. Participants must provide accurate registration and college details. Each submission must address a relevant problem within the selected thematic track. Solutions must demonstrate an AI-based approach and practical applicability. Shortlisted teams must submit their prototypes and technical materials within the specified deadlines. Finalists must be available to present their solutions at India AI Fest 2027 in Bengaluru. All submissions will be subject to eligibility checks and evaluation by the designated screening and expert jury panels. Competition Format Round 1: Idea Submission: The Idea Submission round will be the first round of the competition. Participants are required to select any one of the 11 thematic tracks provided for the competition. Teams are required to submit a 2-3slide PPT providing a concise explanation of their proposed solution to the problem statement. Teams must identify an industry-specific problem and propose an innovative AI-based solution addressing the identified challenge. Participants are required to submit their proposed solution approach, its feasibility, and the expected impact. All applications will undergo an initial screening process conducted by Unstop. Shortlisted teams from this round will qualify for the second round of the competition. Round 2: Prototype Development: The Prototype Development round will be the second round of the competition. Shortlisted teams from Round 1 will be required to develop or refine their proposed AI solutions into functional working prototypes. Teams must submit their working prototypes along with relevant technical details explaining the solution, its implementation, and functionality. The submitted prototypes will be evaluated by an expert jury based on the proposed solution and its technical implementation. Teams shortlisted from this round will advance to the final round of the competition. Round 3: Final Showcase &amp; Live Presentation: The Final Showcase round will be the concluding round of the competition. A total of 33 finalist teams, with three teams selected from each of the 11 thematic tracks, will qualify for the final round. The selected teams will get an opportunity to showcase their AI-based solutions at India AI Fest 2027, Bengaluru . Teams will be required to present their working prototypes through live demonstrations before an expert jury. Finalists will also get an opportunity to interact with industry leaders, experts, and jury members. The final evaluation will recognise innovative, feasible, and impactful AI-based solutions addressing real-world industry challenges. Important Dates: Registration &amp; Initial Submissions: pending Prototype Development: pending Finalist Announcement: pending Live Showcase: pending Rewards: To Be Announced",
+    "organizer": "Internet and Mobile Association of India",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-18T15:00:00+05:30",
+    "end_date": "2027-02-18T23:59:00+05:30",
+    "registration_deadline": "2027-01-02T23:59:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 2,
+    "solo_allowed": true,
+    "eligibility": "Open to college students & coders",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "All"
+    ],
+    "score": 75,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-23T16:10:58.354654+00:00"
+  },
+  {
+    "id": "unstop:1883713",
+    "source": "Unstop",
+    "title": "DataQuest 2027",
+    "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
+    "description": "Step into the future, data warriors! Megalith 2027, IIT Kharagpur presents DataQuest 2027, an online data science and AI hackathon that challenges participants to design and build intelligent systems capable of reasoning over information and generating meaningful outputs. DataQuest 2027 focuses on applied AI, system design, and problem-solving using modern machine learning approaches. Event overview: DataQuest 2027 is the data science hackathon of Megalith 2027, IIT Kharagpur. It runs fully online: an AI readiness assessment, a session that introduces the problem statement, then a project submitted with a video. Reizend, the event&rsquo;s AI Engineering Knowledge Partner, builds the problem statement and evaluates the work. Eligibility: Engineering students Team size: 1&ndash;3 members (teams of 3 preferred) Prizes Worth: ₹40,000 About Yardstick Lite: Yardstick Lite is Reizend&rsquo;s MCQ-based AI Readiness Assessment. It is a shorter version of Yardstick, the assessment Reizend already uses with engineering teams in industry. Every question is scored on three dimensions, the ABC framework: Approach: how you frame and break down a problem before reaching for AI. Behaviour: how you work with AI tools, including when you check, question or override them. Capability: what you know and can do with AI. The assessment takes 30 minutes and runs online, on desktop or mobile. AI Engineering Knowledge Partner: Reizend Reizend Private Limited is an AI engineering company based at Technopark, Thiruvananthapuram. Its work centers on AI YIELD, an enterprise AI engineering transformation program. AI YIELD helps enterprise engineering teams change how they build software with AI. It looks at how engineers work with AI, not only what they know about it. Beyond DataQuest: YARD YARD (Yield Applied Research &amp; Discovery) is AI YIELD&rsquo;s industry&ndash;academia research collaboration. Megalith 2027, IIT Kharagpur is a YARD partner, and DataQuest 2027 is one way in. Reizend may invite top performers to join YARD as Research Fellows. Fellows spend about 40 hours over six months, online and alongside their studies, on applied AI research with a Reizend mentor. Reizend alone decides who is invited, how many and on what criteria. It may use Yardstick Lite and Yardstick Pro results along with competition performance. An online session with Reizend on 8 January 2027, alongside the Problem Statement Session, introduces YARD.",
+    "organizer": "Indian Institute of Technology (IIT), Kharagpur",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-23T00:00:00+05:30",
+    "end_date": "2027-01-24T23:59:00+05:30",
+    "registration_deadline": "2027-01-02T23:59:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 3,
+    "solo_allowed": true,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate"
+    ],
+    "score": 75,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, Machine Learning, Data Science]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-23T16:10:58.354761+00:00"
   },
   {
     "id": "unstop:1874207",
@@ -585,7 +652,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.142842+00:00"
+    "discovered_at": "2026-12-23T16:10:59.425538+00:00"
   },
   {
     "id": "unstop:1876152",
@@ -619,7 +686,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.143025+00:00"
+    "discovered_at": "2026-12-23T16:10:59.425728+00:00"
   },
   {
     "id": "unstop:1870723",
@@ -659,47 +726,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.144967+00:00"
-  },
-  {
-    "id": "unstop:1867659",
-    "source": "Unstop",
-    "title": "HACK KRMU 6.0",
-    "url": "https://unstop.com/hackathons/hack-krmu-60-kr-mangalam-university-1867659",
-    "description": "HACK KRMU 6.0 is a national-level, three-day hackathon organised by K.R. Mangalam University, Gurgaon from 25&ndash;27 February 2027, bringing together passionate developers, designers, innovators, and problem-solvers from across the country. Designed to push the boundaries of creativity and technology, HACK KRMU 6.0 provides a platform to transform innovative ideas into impactful real-world solutions, foster collaboration, and challenge conventional thinking. Participation &amp; Selection Process: Round 1 &ndash; Online Idea Submission (Free): Registration and participation in Round 1 are completely free. Teams are required to submit a PPT presenting an innovative idea of their own choice. No predefined problem statements will be provided for this round. Submissions will be evaluated based on innovation, originality, feasibility, technical approach, and potential impact. Teams shortlisted by the evaluation panel will be invited to participate in the offline hackathon. Round 2 &ndash; Grand Offline Hackathon: Shortlisted teams must pay a participation fee of ₹799 per team of 4 members to confirm their participation in the offline hackathon. The offline hackathon will be conducted at K.R. Mangalam University from 25&ndash;27 February 2027. Participants will have the opportunity to compete through two approaches: Problem Statement-Based Tracks: Predefined problem statements will be revealed by the organising team on the day of the offline hackathon. Participants will be required to develop innovative and practical solutions to their chosen problem statement within the stipulated time. Open Innovation Tracks: Two predefined open innovation themes will be announced by the organising team. Participants opting for open innovation must select one of these two themes and formulate their own problem statement strictly aligned with the selected theme. No predefined problem statements will be provided under these tracks, allowing participants to identify relevant challenges and develop original solutions within the scope of their chosen theme. Important Note: The idea submitted during Round 1 is solely for evaluation and shortlisting purposes. Participants are not required to continue with the same idea during the offline hackathon. What Awaits You? Three days of innovation, technology, and collaboration. Real-world challenges and theme-based open innovation opportunities. National-level competitive exposure. Networking with passionate innovators from across the country. Expert mentorship and industry interaction. Exciting prizes and recognition. An opportunity to showcase your creativity and technical capabilities. Registration &amp; Participation Fee: Round 1 &ndash; Online PPT submission: Completely free. Round 2 &ndash; Offline hackathon: ₹799 per shortlisted team of 2 - 4 members. No payment is required at the time of initial registration. The participation fee is applicable only to shortlisted teams proceeding to the offline hackathon.",
-    "organizer": "K.R. Mangalam University",
-    "venue": "hybrid",
-    "mode": "In-Person",
-    "city": null,
-    "state": "hybrid",
-    "country": null,
-    "start_date": "2026-12-16T00:00:00+05:30",
-    "end_date": "2027-02-27T18:00:00+05:30",
-    "registration_deadline": "2027-01-05T00:00:00+05:30",
-    "min_team_size": 1,
-    "max_team_size": 4,
-    "solo_allowed": true,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate",
-      "Management",
-      "Medical",
-      "Law",
-      "Arts, Commerce, Sciences & Others"
-    ],
-    "score": 75,
-    "matched_reasons": [
-      "🌐 **Accessible In-Person Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [Open Innovation]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.804978+00:00"
+    "discovered_at": "2026-12-23T16:10:59.427031+00:00"
   },
   {
     "id": "unstop:1874821",
@@ -737,7 +764,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.194401+00:00"
+    "discovered_at": "2026-12-23T16:10:59.428511+00:00"
   },
   {
     "id": "unstop:1851375",
@@ -771,7 +798,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.194479+00:00"
+    "discovered_at": "2026-12-23T16:10:59.428591+00:00"
   },
   {
     "id": "unstop:1870719",
@@ -805,7 +832,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.195108+00:00"
+    "discovered_at": "2026-12-23T16:11:00.644024+00:00"
   },
   {
     "id": "unstop:1856934",
@@ -842,7 +869,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.805624+00:00"
+    "discovered_at": "2026-12-23T16:11:00.645784+00:00"
   },
   {
     "id": "unstop:1760483",
@@ -882,7 +909,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.194869+00:00"
+    "discovered_at": "2026-12-23T16:10:59.428970+00:00"
   },
   {
     "id": "unstop:1868247",
@@ -919,7 +946,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.195489+00:00"
+    "discovered_at": "2026-12-23T16:11:00.644495+00:00"
   },
   {
     "id": "unstop:1870113",
@@ -957,7 +984,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.195750+00:00"
+    "discovered_at": "2026-12-23T16:11:00.644770+00:00"
   },
   {
     "id": "unstop:1881636",
@@ -997,7 +1024,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.140740+00:00"
+    "discovered_at": "2026-12-23T16:10:58.355851+00:00"
   },
   {
     "id": "unstop:1874967",
@@ -1033,7 +1060,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.144751+00:00"
+    "discovered_at": "2026-12-23T16:10:59.428204+00:00"
   },
   {
     "id": "unstop:1874819",
@@ -1072,7 +1099,41 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.194193+00:00"
+    "discovered_at": "2026-12-23T16:10:59.428288+00:00"
+  },
+  {
+    "id": "unstop:1883952",
+    "source": "Unstop",
+    "title": "LNMHacks 9.0: CTF 4.O",
+    "url": "https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952",
+    "description": "Hunt the exploit. Capture every flag. A cybersecurity sprint you can play from anywhere in the country. CTF 4.0 is the cybersecurity competition of LNMHacks 9.0, organised by Cipher. It is a jeopardy-style Capture The Flag competition held entirely online, allowing students and security enthusiasts from across India to compete without travelling. More than 700 hackers and security researchers competed in the last edition, and this year's challenges are bigger and sharper. Event Details Team Size: 1&ndash;4 members (solo or squad). Start Date: 22 January 2027, 6:00 PM IST. End Date: 24 January 2027, 6:00 AM IST (time to be confirmed). Mode: Online. Platform: Platform link and credentials will be shared with registered teams. Guidelines Teams of 1&ndash;4 members can participate; solo players are welcome. Each team must register once and play from a single team account on the CTF platform. A stable internet connection and a personal laptop are required. Participants may use any tools, scripts, and public documentation, but must not share flags or hints with other teams. Format &amp; Objective Type: Jeopardy-style CTF with challenges across multiple categories. Duration: To be confirmed. Categories: Web Exploitation, Reverse Engineering, Cryptography, and Digital Forensics. Objective: Solve challenges, capture flags, and score the maximum points before the CTF ends. Key Rules Flags follow the format LNMHACKS{...} , unless stated otherwise in the challenge. Attacking the CTF platform, its infrastructure, or other participants is strictly prohibited. Brute-forcing the flag submission endpoint is not allowed. Excessive wrong submissions may lead to a temporary lockout. Sharing flags, solutions, or hints during the event will lead to disqualification. Top-ranked teams may be asked to submit write-ups to verify their solves. Decisions by the organisers are final and binding. Scoring Challenges use dynamic scoring: the value of a challenge decreases as more teams solve it. The leaderboard ranks teams by total points. Ties are broken by the time of the last successful submission. Prizes will be awarded to the top teams on the final leaderboard.",
+    "organizer": "LNM Institute of Information Technology (LNMIIT), Jaipur",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-23T00:00:00+05:30",
+    "end_date": "2027-01-21T00:00:00+05:30",
+    "registration_deadline": "2027-01-21T00:00:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 4,
+    "solo_allowed": true,
+    "eligibility": "Open to college students & coders",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "All"
+    ],
+    "score": 75,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [Cybersecurity]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-23T16:10:58.353916+00:00"
   },
   {
     "id": "unstop:1878358",
@@ -1106,7 +1167,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.141374+00:00"
+    "discovered_at": "2026-12-23T16:10:58.355275+00:00"
   },
   {
     "id": "unstop:1874736",
@@ -1143,7 +1204,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.194146+00:00"
+    "discovered_at": "2026-12-23T16:10:59.428237+00:00"
   },
   {
     "id": "unstop:1881178",
@@ -1177,7 +1238,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.140915+00:00"
+    "discovered_at": "2026-12-23T16:10:58.356018+00:00"
   },
   {
     "id": "unstop:1874279",
@@ -1211,7 +1272,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.194561+00:00"
+    "discovered_at": "2026-12-23T16:10:59.428676+00:00"
   },
   {
     "id": "unstop:1874965",
@@ -1247,14 +1308,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.144156+00:00"
+    "discovered_at": "2026-12-23T16:10:59.427599+00:00"
   },
   {
     "id": "devpost:32282",
     "source": "Devpost",
     "title": "UrbanForge: Engineering Tomorrow's Cities",
     "url": "https://urbanforge.devpost.com/",
-    "description": "Devpost hackathon. 6 days left",
+    "description": "Devpost hackathon. 5 days left",
     "organizer": "GlobalInnovationLeague",
     "venue": "Online",
     "mode": "Online",
@@ -1283,7 +1344,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.579411+00:00"
+    "discovered_at": "2026-12-23T16:11:03.600726+00:00"
   },
   {
     "id": "devpost:32231",
@@ -1319,7 +1380,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.461564+00:00"
+    "discovered_at": "2026-12-23T16:11:03.520714+00:00"
   },
   {
     "id": "devpost:31893",
@@ -1355,14 +1416,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.370868+00:00"
+    "discovered_at": "2026-12-23T16:11:03.426602+00:00"
   },
   {
     "id": "devpost:32093",
     "source": "Devpost",
     "title": "FRONTIER//26",
     "url": "https://frontier26.devpost.com/",
-    "description": "Devpost hackathon. 2 days left",
+    "description": "Devpost hackathon. 1 day left",
     "organizer": "LoveHack",
     "venue": "Online",
     "mode": "Online",
@@ -1391,7 +1452,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.579332+00:00"
+    "discovered_at": "2026-12-23T16:11:03.600644+00:00"
   },
   {
     "id": "devpost:32285",
@@ -1427,7 +1488,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.579378+00:00"
+    "discovered_at": "2026-12-23T16:11:03.600692+00:00"
   },
   {
     "id": "devpost:32228",
@@ -1463,14 +1524,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.461608+00:00"
+    "discovered_at": "2026-12-23T16:11:03.520761+00:00"
   },
   {
     "id": "devpost:32230",
     "source": "Devpost",
     "title": "HackTheFashion Global'26",
     "url": "https://hackthefashion-global-26.devpost.com/",
-    "description": "Devpost hackathon. 9 days left",
+    "description": "Devpost hackathon. 8 days left",
     "organizer": "AI SKILLS LAB KIET",
     "venue": "Online",
     "mode": "Online",
@@ -1499,7 +1560,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.461601+00:00"
+    "discovered_at": "2026-12-23T16:11:03.520753+00:00"
   },
   {
     "id": "devpost:32197",
@@ -1535,7 +1596,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.370925+00:00"
+    "discovered_at": "2026-12-23T16:11:03.426661+00:00"
   },
   {
     "id": "devpost:32319",
@@ -1571,7 +1632,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.370903+00:00"
+    "discovered_at": "2026-12-23T16:11:03.426638+00:00"
   },
   {
     "id": "devpost:32284",
@@ -1607,7 +1668,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.579403+00:00"
+    "discovered_at": "2026-12-23T16:11:03.600718+00:00"
   },
   {
     "id": "devpost:32423",
@@ -1643,43 +1704,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.579369+00:00"
-  },
-  {
-    "id": "hackerearth:google-operations-center-codequest-front-end-developer-specialist",
-    "source": "HackerEarth",
-    "title": "Developer Specialist (Front-End)",
-    "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/",
-    "description": "",
-    "organizer": "HackerEarth Community",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": null,
-    "country": null,
-    "start_date": "Wednesday, Dec 23, 2026",
-    "end_date": "Dec 31, 2026",
-    "registration_deadline": "Dec 31, 2026",
-    "min_team_size": 1,
-    "max_team_size": null,
-    "solo_allowed": true,
-    "eligibility": "Open to all coders",
-    "prize_pool": "Prizes, Hiring & Certificates",
-    "tracks": [
-      "Software",
-      "AI/ML",
-      "Hiring Challenge"
-    ],
-    "score": 75,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, ML]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-23T08:07:28.298254+00:00"
+    "discovered_at": "2026-12-23T16:11:03.600666+00:00"
   },
   {
     "id": "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2",
@@ -1715,7 +1740,43 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:28.298262+00:00"
+    "discovered_at": "2026-12-23T16:11:04.424549+00:00"
+  },
+  {
+    "id": "hackerearth:google-operations-center-codequest-front-end-developer-specialist",
+    "source": "HackerEarth",
+    "title": "Developer Specialist (Front-End)",
+    "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/",
+    "description": "",
+    "organizer": "HackerEarth Community",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": null,
+    "country": null,
+    "start_date": "Wednesday, Dec 23, 2026",
+    "end_date": "Dec 31, 2026",
+    "registration_deadline": "Dec 31, 2026",
+    "min_team_size": 1,
+    "max_team_size": null,
+    "solo_allowed": true,
+    "eligibility": "Open to all coders",
+    "prize_pool": "Prizes, Hiring & Certificates",
+    "tracks": [
+      "Software",
+      "AI/ML",
+      "Hiring Challenge"
+    ],
+    "score": 75,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, ML]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-23T16:11:04.424557+00:00"
   },
   {
     "id": "hackerearth:forge-2027",
@@ -1751,7 +1812,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:28.298245+00:00"
+    "discovered_at": "2026-12-23T16:11:04.424539+00:00"
   },
   {
     "id": "hackerearth:contextcon-remember-everything",
@@ -1787,7 +1848,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:28.298220+00:00"
+    "discovered_at": "2026-12-23T16:11:04.424513+00:00"
   },
   {
     "id": "devpost:30740",
@@ -1823,7 +1884,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.461584+00:00"
+    "discovered_at": "2026-12-23T16:11:03.520736+00:00"
   },
   {
     "id": "devpost:30764",
@@ -1859,14 +1920,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.461615+00:00"
+    "discovered_at": "2026-12-23T16:11:03.520776+00:00"
   },
   {
     "id": "devpost:31787",
     "source": "Devpost",
     "title": "GenHacks",
     "url": "https://genhacks-open.devpost.com/",
-    "description": "Devpost hackathon. 4 days left",
+    "description": "Devpost hackathon. 3 days left",
     "organizer": "Shail & Sharaf",
     "venue": "Online",
     "mode": "Online",
@@ -1895,14 +1956,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.370911+00:00"
+    "discovered_at": "2026-12-23T16:11:03.426646+00:00"
   },
   {
     "id": "devpost:31972",
     "source": "Devpost",
     "title": "SLAY HACKS",
     "url": "https://slayy-hacks.devpost.com/",
-    "description": "Devpost hackathon. 3 days left",
+    "description": "Devpost hackathon. 2 days left",
     "organizer": "cite & slayy",
     "venue": "Online",
     "mode": "Online",
@@ -1931,7 +1992,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.370918+00:00"
+    "discovered_at": "2026-12-23T16:11:03.426653+00:00"
   },
   {
     "id": "devpost:32026",
@@ -1967,7 +2028,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.370839+00:00"
+    "discovered_at": "2026-12-23T16:11:03.426578+00:00"
   },
   {
     "id": "devpost:31905",
@@ -2003,7 +2064,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.461623+00:00"
+    "discovered_at": "2026-12-23T16:11:03.520769+00:00"
   },
   {
     "id": "devpost:31571",
@@ -2039,7 +2100,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.370879+00:00"
+    "discovered_at": "2026-12-23T16:11:03.426614+00:00"
   },
   {
     "id": "devpost:31886",
@@ -2075,7 +2136,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.370895+00:00"
+    "discovered_at": "2026-12-23T16:11:03.426630+00:00"
   },
   {
     "id": "devpost:32071",
@@ -2111,14 +2172,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.461630+00:00"
+    "discovered_at": "2026-12-23T16:11:03.520784+00:00"
   },
   {
     "id": "devpost:32133",
     "source": "Devpost",
     "title": "Creators AI Winter Challenge ",
     "url": "https://creators-ai-winter-challenge.devpost.com/",
-    "description": "Devpost hackathon. about 14 hours left",
+    "description": "Devpost hackathon. about 8 hours left",
     "organizer": "Creators AI ",
     "venue": "Online",
     "mode": "Online",
@@ -2147,7 +2208,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.579361+00:00"
+    "discovered_at": "2026-12-23T16:11:03.600685+00:00"
   },
   {
     "id": "unstop:1858769",
@@ -2185,7 +2246,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.193795+00:00"
+    "discovered_at": "2026-12-23T16:11:00.645284+00:00"
   },
   {
     "id": "unstop:1866684",
@@ -2219,7 +2280,46 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.143236+00:00"
+    "discovered_at": "2026-12-23T16:10:59.425937+00:00"
+  },
+  {
+    "id": "unstop:1883949",
+    "source": "Unstop",
+    "title": "LNMHacks 9.0: Hackathon",
+    "url": "https://unstop.com/hackathons/lnmhacks-90-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1883949",
+    "description": "LNMHacks is the flagship event of Cipher, the Cybersecurity and Blockchain Club of LNMIIT. Now in its 9th edition, it has grown into one of the largest student-run hackathons in India, with 700+ hackers competing and a prize pool of over $9,000 in the last edition. Over three days on campus, participants build, learn, and compete across Web3 and security tracks, with workshops, mentor sessions, and a final demo round. Event Details Team Size: 1&ndash;4 members (to be confirmed). Start Date: 22 January 2027. Check-in: 9:00 AM IST onwards. Hacking Begins: Time to be confirmed. End Date: 24 January 2027. Code Freeze: Time to be confirmed. Demos &amp; Awards: Following the code freeze. Location: LNMIIT, Jaipur (In-Person). Duration: 72 Hours. Guidelines Open to all students; participants must carry a valid college ID. Projects must be started after hacking officially begins on 22 January. Pre-existing libraries, SDKs, and open-source tools may be used with proper attribution. Every team must register on the official website before the deadline. Participants must follow the LNMHacks Code of Conduct throughout the event. Format &amp; Objective Type: 72-hour, in-person hackathon at LNMIIT, Jaipur. Objective: Build a working product or prototype in one of the announced tracks and present it to the judges. Mentoring: Mentors from the industry and the Web3 community will be available on call throughout the hacking window. Workshops: Hands-on workshops will run alongside the hackathon. Key Rules Submissions made after the code freeze will not be evaluated. Each team must submit a GitHub repository, a short demo video, and a project description. Use of AI coding assistants is allowed, but teams must be able to explain every part of their project. Plagiarism, pre-built projects, or any form of cheating will lead to immediate disqualification. Tracks, problem statements, and detailed rules will be announced along with registrations. Decisions by the judges will be final and binding. Judging Criteria Innovation: Originality of the idea and the approach. Technical Depth: Quality of the implementation and architecture. Impact &amp; Usability: Real-world relevance and polish of the product. Presentation: Clarity of the demo and the pitch. Prizes A prize pool of $9,000+ was offered in the last edition. The 2027 prize pool will be revealed with registrations. Track-wise and sponsor prizes will be announced soon. Important Information The event will be conducted in person at LNMIIT, Jaipur. The team size and exact hacking and code-freeze timings are yet to be confirmed.",
+    "organizer": "LNM Institute of Information Technology (LNMIIT), Jaipur",
+    "venue": "offline",
+    "mode": "In-Person",
+    "city": null,
+    "state": "offline",
+    "country": null,
+    "start_date": "2026-12-23T00:00:00+05:30",
+    "end_date": "2027-01-21T00:00:00+05:30",
+    "registration_deadline": "2027-01-21T00:00:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 4,
+    "solo_allowed": true,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Medical",
+      "Law",
+      "Arts, Commerce, Sciences & Others"
+    ],
+    "score": 60,
+    "matched_reasons": [
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, Cybersecurity, WEB3]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-23T16:10:58.354123+00:00"
   },
   {
     "id": "unstop:1874325",
@@ -2255,30 +2355,36 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.194604+00:00"
+    "discovered_at": "2026-12-23T16:10:59.428719+00:00"
   },
   {
-    "id": "unstop:1868053",
+    "id": "unstop:1883172",
     "source": "Unstop",
-    "title": "Coding in Christmas",
-    "url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
-    "description": "Unwrap your coding skills this holiday season! Welcome to Coding in Christmas , an exciting two-stage coding Quiz and project-building challenge designed to test your technical knowledge, creativity, and rapid development skills. As a solo developer, gear up to solve problems, build an innovative project, and end the year on a high note! Event Format &amp; Timeline The competition consists of two elimination/qualifying rounds : Round 1: The Christmas Tech Quiz (Online) Date: 26th December 2026 Time Window: 12:00 PM &ndash; 6:00 PM IST Format: An online assessment covering core programming concepts, data structures, algorithms, logic, and general tech trivia. Note: Participants can take the quiz anytime within the 6-hour window. Top performers will qualify for the final building round. Round 2: Project Building Sprint (Online-Hackathon Round) Date: 27th December 2026 Time Window: 8:00 AM &ndash; 8:00 PM IST Format: Shortlisted participants/teams will receive a specific theme/problem statement at 8:00 AM sharp. You will need to conceptualize, code, and submit a working project based on the given theme within the stipulated deadline. Kindly Check your Spam Folders if you haven't received within the time. Guidelines &amp; Rules Eligibility: Open to all students and tech enthusiasts across India. Team Size: Individual participation Originality: All code and project assets for Round 2 must be built from scratch after the theme is announced on 27th December at 8:00 AM. Plagiarism will lead to immediate disqualification. Submission Requirements (Round 2): Participants must submit their GitHub repository link, a brief project description, and a Deployed link before the deadline. Why Participate? Hands-on Experience: Turn a fresh idea into a working prototype under real-world time constraints. Certificates &amp; Recognition: Participation E-Certificates for all active participants and merit certificates for top performers. Ready to code your way through the holidays? Register now and get ready for 26th December! &nbsp;",
-    "organizer": "Unstop Igniters Club SRM AP",
+    "title": "DV Python Debugging Test ",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-abes-engineering-college-1883172",
+    "description": "Data Visualization Using Python&nbsp; Format 10 code-debugging questions. Each question provides a buggy Python program. Participants must fix the bugs so that the programs pass all test cases. Input will be read from standard input, and output must be printed to standard output. Marks: 10 marks per question. Total Marks: 100. Topics Covered Need for Interactive Visuals. Plotly Basics: Scatter, Bar &amp; Line. Interactive Features: Hover, Click, Zoom. Animation &amp; Time-Series Visuals. Dash Framework Fundamentals. Layouts &amp; Callback Functions. Packaging Dashboards for Web. Feature Storytelling. Streamlit. Real-Time Dashboards. APIs. D3.js. Case: Interactive Visualisation of Business Data. Difficulty Level: Easy to Medium.",
+    "organizer": "ABES Engineering College",
     "venue": "Online",
     "mode": "Online",
     "city": null,
     "state": "online",
     "country": null,
-    "start_date": "2026-12-16T12:00:00+05:30",
-    "end_date": "2026-12-27T20:00:00+05:30",
-    "registration_deadline": "2026-12-26T12:00:32+05:30",
+    "start_date": "2026-12-23T00:00:00+05:30",
+    "end_date": "2026-12-30T09:35:00+05:30",
+    "registration_deadline": "2026-12-30T00:01:00+05:30",
     "min_team_size": 1,
     "max_team_size": 1,
     "solo_allowed": true,
-    "eligibility": "Open to college students & coders",
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
     "prize_pool": "Prizes & Certificates",
     "tracks": [
-      "All"
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Medical",
+      "Law",
+      "Arts, Commerce, Sciences & Others"
     ],
     "score": 50,
     "matched_reasons": [
@@ -2288,7 +2394,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.804849+00:00"
+    "discovered_at": "2026-12-23T16:10:58.353781+00:00"
   },
   {
     "id": "unstop:1879265",
@@ -2322,7 +2428,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.142353+00:00"
+    "discovered_at": "2026-12-23T16:10:59.425013+00:00"
   },
   {
     "id": "unstop:1870928",
@@ -2361,7 +2467,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.194684+00:00"
+    "discovered_at": "2026-12-23T16:10:59.428787+00:00"
   },
   {
     "id": "unstop:1868499",
@@ -2396,7 +2502,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.804623+00:00"
+    "discovered_at": "2026-12-23T16:11:00.645029+00:00"
   },
   {
     "id": "unstop:1871073",
@@ -2429,7 +2535,200 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.194757+00:00"
+    "discovered_at": "2026-12-23T16:10:59.428858+00:00"
+  },
+  {
+    "id": "unstop:1875904",
+    "source": "Unstop",
+    "title": "DV Python Debugging Test - Unit 5 Set A (Visualization Best Practices and Case Studies)",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-a-visualization-best-practices-and-case-studies-abes-engineering-college-1875904",
+    "description": "This is a debugging assessment for the course Data Visualization using Python, covering Unit 5 (Visualization Best Practices and Real Case Studies), Set A. The test has 10 simple auto-graded coding questions. Each question presents a short Python program that contains a bug, along with a problem statement, input format, output format and constraints. Your task is to read the code carefully, find the error, and fix the code so that the program produces the correct output for every test case. Input is read from standard input and output is written to standard output. Each question carries 10 marks and the total is 100 marks. Python 3 is the only language available. Read each problem statement fully before editing the code, and run the sample test case before submitting your final solution. Do not switch tabs or windows during the test. Eligibility Students of ABES Engineering College. Individual participation only. Format Online coding test with 10 debugging questions of 10 marks each (100 marks). Language: Python 3. Process Register using the link shared by your faculty. Open the assessment during the test window: 21 Dec 2026, 12:00 AM to 31 Dec 2026, 11:59 PM IST. Fix the errors in each program, run it and submit. Answers are auto-graded against test cases. Rules Attempt the test on your own. Do not switch tabs or screens more than once. Do not copy or share code or questions. Prizes No prizes. This is an internal academic assessment.",
+    "organizer": "ABES Engineering College",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-20T00:00:00+05:30",
+    "end_date": "2027-01-03T00:00:00+05:30",
+    "registration_deadline": "2027-01-03T00:00:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 1,
+    "solo_allowed": true,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Medical",
+      "Law",
+      "Arts, Commerce, Sciences & Others"
+    ],
+    "score": 50,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-23T16:10:58.354180+00:00"
+  },
+  {
+    "id": "unstop:1875971",
+    "source": "Unstop",
+    "title": "DV Python Debugging Test - Unit 5 Set B (Visualization Best Practices and Case Studies)",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-b-visualization-best-practices-and-case-studies-abes-engineering-college-1875971",
+    "description": "This is a debugging assessment for the course Data Visualization using Python, covering Unit 5 (Visualization Best Practices and Real Case Studies), Set B. The test has 10 simple auto-graded coding questions. Each question presents a short Python program that contains a bug, along with a problem statement, input format, output format and constraints. Your task is to read the code carefully, find the error, and fix the code so that the program produces the correct output for every test case. Input is read from standard input and output is written to standard output. Each question carries 10 marks and the total is 100 marks. Python 3 is the only language available. Read each problem statement fully before editing the code, and run the sample test case before submitting your final solution. Do not switch tabs or windows during the test. Eligibility Students of ABES Engineering College. Individual participation only. Format Online coding test with 10 debugging questions of 10 marks each (100 marks). Language: Python 3. Process Register using the link shared by your faculty. Open the assessment during the test window: 21 Dec 2026, 12:00 AM to 31 Dec 2026, 11:59 PM IST. Fix the errors in each program, run it and submit. Answers are auto-graded against test cases. Rules Attempt the test on your own. Do not switch tabs or screens more than once. Do not copy or share code or questions. Prizes No prizes. This is an internal academic assessment.",
+    "organizer": "ABES Engineering College",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-20T00:00:00+05:30",
+    "end_date": "2027-01-03T00:00:00+05:30",
+    "registration_deadline": "2027-01-03T00:00:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 1,
+    "solo_allowed": true,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Medical",
+      "Law",
+      "Arts, Commerce, Sciences & Others"
+    ],
+    "score": 50,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-23T16:10:58.354235+00:00"
+  },
+  {
+    "id": "unstop:1877348",
+    "source": "Unstop",
+    "title": "DV Python Debugging Test - Unit 4 Set 1 (Interactive Visualization) ",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-1-interactive-visualization-abes-engineering-college-1877348",
+    "description": "This is a debugging assessment for the course Data Visualization using Python, covering Unit 4 (Interactive Visualization), Set A. The test has 10 simple auto-graded coding questions. Each question shows a short Python program that contains a bug, together with a problem statement, input format, output format and constraints. Your task is to read the code carefully, find the error, and fix the code so that the program produces the correct output for every test case. Input is read from standard input and output is written to standard output. Each question carries 10 marks and the total is 100 marks. Python 3 is the only language available. Read each problem statement fully before editing the code, and run the sample test case before submitting your final solution. Do not switch tabs or windows during the test. Eligibility Students of ABES Engineering College. Individual participation only. Format Online coding test with 10 debugging questions of 10 marks each (100 marks). Language: Python 3. Process Register using the link shared by your faculty. Open the assessment during the test window: 21 Dec 2026, 12:00 AM to 31 Dec 2026, 11:59 PM IST. Fix the errors in each program, run it and submit. Answers are auto-graded against test cases. Rules Attempt the test on your own. Do not switch tabs or screens more than once. Do not copy or share code or questions. Prizes No prizes. This is an internal academic assessment.",
+    "organizer": "ABES Engineering College",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-21T00:00:00+05:30",
+    "end_date": "2027-01-04T00:00:00+05:30",
+    "registration_deadline": "2027-01-04T00:00:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 1,
+    "solo_allowed": true,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Medical",
+      "Law",
+      "Arts, Commerce, Sciences & Others"
+    ],
+    "score": 50,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-23T16:10:58.354288+00:00"
+  },
+  {
+    "id": "unstop:1877356",
+    "source": "Unstop",
+    "title": "DV Python Debugging Test - Unit 4 Set 2 (Interactive Visualization) ",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-2-interactive-visualization-abes-engineering-college-1877356",
+    "description": "Data Visualization using Python - Debugging Test (Unit 4 Set B: Interactive Visualization) Each question shows a short Python program that has one bug. Read the problem statement and the buggy code, find the error and write the corrected program. Rules: 10 questions, 100 marks, Python only. Enter your name with branch and roll number as the username and log in with your college ID. Do not switch tabs or screens. Switching screens more than once may get the test submitted. Eligibility Students of ABES Engineering College. Individual participation only. Format Online coding test with 10 debugging questions of 10 marks each (100 marks). Language: Python 3. Process Register using the link shared by your faculty. Open the assessment during the test window: 21 Dec 2026, 12:00 AM to 31 Dec 2026, 11:59 PM IST. Fix the errors in each program, run it and submit. Answers are auto-graded against test cases. Additional Rules Attempt the test on your own. Do not copy or share code or questions. Prizes No prizes. This is an internal academic assessment.",
+    "organizer": "ABES Engineering College",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-21T00:00:00+05:30",
+    "end_date": "2027-01-04T00:00:00+05:30",
+    "registration_deadline": "2027-01-04T00:00:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 1,
+    "solo_allowed": true,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Medical",
+      "Law",
+      "Arts, Commerce, Sciences & Others"
+    ],
+    "score": 50,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-23T16:10:58.354345+00:00"
+  },
+  {
+    "id": "unstop:1883068",
+    "source": "Unstop",
+    "title": "INVERTIX'27",
+    "url": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
+    "description": "InvertiX'27 is a Reverse Hackathon where participants analyze an existing project, identify its flaws, and redesign it into an improved solution. The event tests logical thinking, problem-solving, creativity, technical knowledge, teamwork, and presentation skills. Eligibility: Open to undergraduate students of all branches. Team Size: 2 members. Inter-college and inter-specialization teams are allowed. Competition Format: The event consists of 3 rounds: Round 1 &ndash; Decode the Flaw: Analyze the assigned project and identify its issues. Round 2 &ndash; Rebuild the Logic: Develop an improved solution and redesign the project workflow. Round 3 &ndash; Pitch Your Prototype: Present the proposed solution through a PPT followed by a Q&amp;A session. Rules: Each team can consist only of two members. Each team will receive one randomly assigned problem statement. Participants must carry their own laptop and charger. Plagiarism or unfair practices will lead to disqualification. The judges' decision will be final and binding.",
+    "organizer": "Jeppiaar Engineering College (JEC), Chennai",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-23T00:00:00+05:30",
+    "end_date": "2027-01-06T00:00:00+05:30",
+    "registration_deadline": "2027-01-06T00:00:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 2,
+    "solo_allowed": true,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Arts, Commerce, Sciences & Others"
+    ],
+    "score": 50,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-23T16:10:58.353740+00:00"
   },
   {
     "id": "unstop:1868952",
@@ -2468,7 +2767,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.193634+00:00"
+    "discovered_at": "2026-12-23T16:10:59.427455+00:00"
   },
   {
     "id": "unstop:1872189",
@@ -2504,7 +2803,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.194918+00:00"
+    "discovered_at": "2026-12-23T16:11:00.643799+00:00"
   },
   {
     "id": "unstop:1747444",
@@ -2543,7 +2842,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.141970+00:00"
+    "discovered_at": "2026-12-23T16:10:58.355539+00:00"
   },
   {
     "id": "unstop:1869009",
@@ -2579,7 +2878,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.195804+00:00"
+    "discovered_at": "2026-12-23T16:11:00.644828+00:00"
   },
   {
     "id": "unstop:1858148",
@@ -2618,7 +2917,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.142173+00:00"
+    "discovered_at": "2026-12-23T16:10:58.355735+00:00"
   },
   {
     "id": "unstop:1874969",
@@ -2654,7 +2953,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.144651+00:00"
+    "discovered_at": "2026-12-23T16:10:59.428100+00:00"
   },
   {
     "id": "devpost:31108",
@@ -2689,14 +2988,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.461638+00:00"
+    "discovered_at": "2026-12-23T16:11:03.520792+00:00"
   },
   {
     "id": "devpost:32134",
     "source": "Devpost",
     "title": "Dev Winter of Creativity",
     "url": "https://devwoc.devpost.com/",
-    "description": "Devpost hackathon. about 14 hours left",
+    "description": "Devpost hackathon. about 7 hours left",
     "organizer": "Hackspire AI",
     "venue": "Online",
     "mode": "Online",
@@ -2724,14 +3023,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.579395+00:00"
+    "discovered_at": "2026-12-23T16:11:03.600711+00:00"
   },
   {
     "id": "devpost:32103",
     "source": "Devpost",
     "title": "Syntax Hacks 2026",
     "url": "https://syntax-hacks-2026.devpost.com/",
-    "description": "Devpost hackathon. 26 days left",
+    "description": "Devpost hackathon. 25 days left",
     "organizer": "Syntax Hacks Team",
     "venue": "Online",
     "mode": "Online",
@@ -2757,14 +3056,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.461593+00:00"
+    "discovered_at": "2026-12-23T16:11:03.520744+00:00"
   },
   {
     "id": "devpost:30455",
     "source": "Devpost",
     "title": "Cosmo Hacks 2026",
     "url": "https://cosmohacks.devpost.com/",
-    "description": "Devpost hackathon. 27 days left",
+    "description": "Devpost hackathon. 26 days left",
     "organizer": "Cosmo Hacks",
     "venue": "Online",
     "mode": "Online",
@@ -2792,7 +3091,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.370888+00:00"
+    "discovered_at": "2026-12-23T16:11:03.426623+00:00"
   },
   {
     "id": "devpost:31873",
@@ -2827,14 +3126,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.579353+00:00"
+    "discovered_at": "2026-12-23T16:11:03.600676+00:00"
   },
   {
     "id": "devpost:32017",
     "source": "Devpost",
     "title": "Inceptrix 3.0",
     "url": "https://inceptrix-hackathon.devpost.com/",
-    "description": "Devpost hackathon. 1 day left",
+    "description": "Devpost hackathon. about 20 hours left",
     "organizer": "Tech Council - Jain Univeristy",
     "venue": "Online",
     "mode": "Online",
@@ -2862,7 +3161,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:27.579388+00:00"
+    "discovered_at": "2026-12-23T16:11:03.600703+00:00"
   },
   {
     "id": "unstop:1875729",
@@ -2899,7 +3198,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.144519+00:00"
+    "discovered_at": "2026-12-23T16:10:59.427978+00:00"
   },
   {
     "id": "unstop:1746233",
@@ -2938,7 +3237,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.807049+00:00"
+    "discovered_at": "2026-12-23T16:11:00.647271+00:00"
   },
   {
     "id": "unstop:1746232",
@@ -2977,7 +3276,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.806864+00:00"
+    "discovered_at": "2026-12-23T16:11:00.647077+00:00"
   },
   {
     "id": "unstop:1746142",
@@ -3016,46 +3315,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.806958+00:00"
-  },
-  {
-    "id": "unstop:1746234",
-    "source": "Unstop",
-    "title": "Craft N Code (Tamil Nadu)",
-    "url": "https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234",
-    "description": "Craft N Code &ndash; Tamil Nadu State Qualifier This State Round is exclusively for students studying in colleges across Tamil Nadu. Please register only if your institution is located in Tamil Nadu. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Tamil Nadu State Qualifier . This qualifier provides an opportunity for Tamil Nadu's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon , hosted by IIIT Bhubaneswar. The Tamil Nadu State Qualifier will follow a structured evaluation process where teams will get the opportunity to understand the challenge, brainstorm innovative ideas, develop technology-driven solutions, and present their projects. Participants will be evaluated on their problem-solving approach, innovation, technical implementation, creativity, presentation, and overall impact of their solutions. The National Finals of Craft N Code will be held at IIIT Bhubaneswar from 5th to 7th February 2027 , bringing together the top qualifying teams from across India. Craft N Code is more than just a coding competition; it is a platform for solving real-world problems through technology, collaboration, creativity, and innovation. Participants will get the opportunity to transform their ideas into practical solutions while working alongside talented students and developers from across Tamil Nadu. The following are the tracks for the prelims: HealthTech: Build solutions that improve access, quality, or efficiency of healthcare. Think about diagnostics, telemedicine platforms, mental health tools, patient record management, wearable-driven health monitoring, etc. EdTech: Create tools that make learning more personalized, accessible, or effective. This spans adaptive learning platforms, skill-gap assessment tools, accessibility aids for differently-abled learners, solutions for low-resource/rural education, etc. Cybersecurity &amp; Privacy: Tackle problems around securing systems, data, and identities. Ideas can include threat/anomaly detection, secure authentication mechanisms, privacy-preserving data sharing, tools that help everyday users protect themselves online, etc. Mobility &amp; Transportation: Solve for movement of people or goods; traffic optimization, EV charging infrastructure, public transit efficiency, logistics/fleet management, road safety, etc. AgriTech &amp; Food Security: Address challenges across the farm-to-table chain: crop health monitoring, yield prediction, supply chain traceability, market access for farmers, food waste reduction, etc. Open Innovation: No fixed domain &ndash; bring any technically sound idea that solves a genuine problem, even outside the five tracks above. This is the track for interdisciplinary or unconventional ideas. If you're ready to challenge yourself, build innovative solutions, and showcase your technical skills, this is your opportunity to step forward. Let's innovate. Let's build. Let's Craft N Code.",
-    "organizer": "International Institute of Information Technology (IIIT), Bhubaneswar",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-08-30T00:01:00+05:30",
-    "end_date": "2027-02-06T16:00:00+05:30",
-    "registration_deadline": "2026-12-31T22:39:27+05:30",
-    "min_team_size": 2,
-    "max_team_size": 4,
-    "solo_allowed": false,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate",
-      "Management",
-      "Medical",
-      "Law",
-      "Arts, Commerce, Sciences & Others"
-    ],
-    "score": 40,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [Open Innovation, Cybersecurity]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.807144+00:00"
+    "discovered_at": "2026-12-23T16:11:00.647175+00:00"
   },
   {
     "id": "unstop:1730325",
@@ -3094,7 +3354,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.806141+00:00"
+    "discovered_at": "2026-12-23T16:11:00.646330+00:00"
   },
   {
     "id": "unstop:1831393",
@@ -3133,7 +3393,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.806420+00:00"
+    "discovered_at": "2026-12-23T16:11:00.646626+00:00"
   },
   {
     "id": "unstop:1831381",
@@ -3172,7 +3432,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.806515+00:00"
+    "discovered_at": "2026-12-23T16:11:00.646726+00:00"
   },
   {
     "id": "unstop:1831390",
@@ -3211,7 +3471,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.806612+00:00"
+    "discovered_at": "2026-12-23T16:11:00.646826+00:00"
   },
   {
     "id": "unstop:1831389",
@@ -3250,7 +3510,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.806770+00:00"
+    "discovered_at": "2026-12-23T16:11:00.646978+00:00"
   },
   {
     "id": "unstop:1848744",
@@ -3289,7 +3549,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:24.806041+00:00"
+    "discovered_at": "2026-12-23T16:11:00.646211+00:00"
   },
   {
     "id": "unstop:1879273",
@@ -3323,7 +3583,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.141819+00:00"
+    "discovered_at": "2026-12-23T16:10:58.355390+00:00"
   },
   {
     "id": "unstop:1866770",
@@ -3362,7 +3622,40 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.195700+00:00"
+    "discovered_at": "2026-12-23T16:11:00.644718+00:00"
+  },
+  {
+    "id": "unstop:1871933",
+    "source": "Unstop",
+    "title": "HACKWARTS – The Wizarding Hackathon",
+    "url": "https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933",
+    "description": "Where Code Becomes Magic. Welcome to HACKWARTS &ndash; The Wizarding Hackathon , where the magical world of wizardry meets the limitless possibilities of technology. Presented by Tech Fusion Club, Parul University, this 24-hour offline hackathon invites aspiring wizard-developers to join one of four legendary houses, conquer three challenging trials and transform extraordinary ideas into real-world solutions. Gather your team, master your coding spells and compete for the House Cup and the ultimate title of HACKWARTS Champion. Four Houses. Three Trials. One Champion. Benefits and Opportunities Every participant: Certificate of Participation and HACKWARTS goodies. Top three teams: Champion, First Runner-up and Second Runner-up awards. House Cup: Recognition for the highest-scoring house. Special awards: Recognition for outstanding projects and track champions. Mentorship: Technical guidance during the development phase. Food: Dinner on 19 January and breakfast on 20 January will be provided during the hackathon. Event Details Registrations open: 23 December 2026. Dates: 19&ndash;20 January 2027. Duration: 24 hours, from 10:00 AM to 10:00 AM. Check-in: 19 January, 9:00&ndash;10:00 AM. Venue: Lakshya Building, Parul University, Vadodara. Mode: Offline. Team size: 2&ndash;4 members. Capacity: 60 teams. Eligibility and Participation Fee Open to Parul University students across eligible departments. Initial registration and participation in Online Round are free. Only participants qualifying for Round 1 will be required to pay the applicable ₹150 participation fee. Payment instructions will be shared after Online Round results. Hackathon Tracks Charms &amp; Artificial Intelligence: AI and automation. Defense Against the Dark Arts: Cybersecurity and digital forensics. Potions &amp; Data Science: Data analytics and insights. Spellcraft: web application,mobile application and etc Competition Format The Dementor's Trial: A two-hour elimination round with logic, debugging and programming challenges. The two lowest-scoring teams in each house will be eliminated. The Wizarding Build: Qualified teams develop and submit a functional project in their chosen track. The Triwizard Finale: Final project presentations and live demonstrations before a panel of judges. Rules and Guidelines Participants must carry valid university IDs and report on time. Teams must develop original work during the event and disclose external libraries, APIs, datasets and pre-existing code used. Plagiarism, cheating and unauthorized cybersecurity activities are prohibited. Final submissions must include the project repository, README, demo and work summary before the deadline. All participants must respect fellow attendees and comply with university and event guidelines. Eliminated teams may contribute to the House Cup through optional activities. House Cup points and project judging scores are evaluated independently. Four Houses. One Champion.",
+    "organizer": "Tech Fusion Club",
+    "venue": "hybrid",
+    "mode": "In-Person",
+    "city": null,
+    "state": "hybrid",
+    "country": null,
+    "start_date": "2026-12-23T09:00:00+05:30",
+    "end_date": "2027-01-20T10:00:00+05:30",
+    "registration_deadline": "2027-01-11T23:59:00+05:30",
+    "min_team_size": 2,
+    "max_team_size": 4,
+    "solo_allowed": false,
+    "eligibility": "Open to college students & coders",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "All"
+    ],
+    "score": 40,
+    "matched_reasons": [
+      "🌐 **Accessible In-Person Mode** (+15 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, Artificial Intelligence, Cybersecurity]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-23T16:10:59.429094+00:00"
   },
   {
     "id": "unstop:1857150",
@@ -3401,7 +3694,77 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.144281+00:00"
+    "discovered_at": "2026-12-23T16:10:59.427733+00:00"
+  },
+  {
+    "id": "unstop:1884813",
+    "source": "Unstop",
+    "title": "QuantAI Hackathon ",
+    "url": "https://unstop.com/hackathons/quantai-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884813",
+    "description": "Event Details: Team Size: 2&ndash;4 members; cross-college and cross-specialization teams allowed Eligibility: Undergraduate and postgraduate students across India Format: 2 rounds: online qualifying round via Unstop + on-campus finale at LNMIIT Dates: Online before PLINTH; finale during PLINTH 2027; exact dates TBA Registration Fee: Free Prize Pool: ₹15,000; reward types TBA Where artificial intelligence, mathematics and finance converge. Overview: Bridge AI, mathematical modelling and quantitative finance. Explore real-world financial challenges through data, models and rigorous reasoning in Finlogue's QuantAI Hackathon at PLINTH 2027. QuantAI brings together machine learning, applied mathematics and modern finance. Participants will apply analytical and quantitative thinking to financial challenges, demonstrating a strong grasp of mathematical assumptions, AI/ML methods and real-world financial considerations. Specific challenge tracks, datasets and required technical outputs will be announced by the organizers. Potential Areas of Focus: Mathematical modelling, statistics and optimization for financial decision-making. Machine learning and quantitative algorithms applied to financial data. Potential problem themes such as risk analysis, portfolio optimization, fraud detection or financial forecasting; these are examples only, not announced competition tracks. Competition Rounds: Round 1: Online Qualification Mode: Online via Unstop Schedule: Before PLINTH 2027; exact dates TBA Task: Qualifying challenge and technical submission requirements: TBA. Problem statements, datasets and exact deliverables will be announced through Unstop. If a deck is required, there will be no slide limit. Shortlisting count: TBA. Round 2: Grand Finale Mode: On campus at LNMIIT Jaipur Schedule: During PLINTH 2027; exact date/time TBA Task: Final-round model-development format, live coding or demonstration requirements, presentation duration and Q&amp;A duration: TBA. Finalists will receive the confirmed technical instructions in advance. Evaluation Criteria: An expert panel of industry professionals and faculty (names TBA) will evaluate broad dimensions as applicable. Specific scoring metrics and assessment methodology remain TBA; no numerical weights are assigned. Mathematical Rigor &amp; Formulation: Soundness of assumptions, modelling and optimization logic AI/ML Approach &amp; Model Quality: Appropriate methods, features, validation and generalization, as applicable Financial Viability &amp; Risk: Real-world applicability, financial reasoning and risk awareness Code Quality &amp; Reproducibility: Clarity and reproducibility if code is included in final requirements Innovation &amp; Robustness: Originality and resilience against noisy or unusual data Communication &amp; Defense: Clarity of technical and financial explanations, where applicable Rules &amp; Eligibility: Open to undergraduate and postgraduate students across India. Team size: 2&ndash;4. Cross-college and cross-specialization teams are welcome. Unstop registration is free. PLINTH entry-pass requirements for offline finalists: TBA. Participation in multiple Finlogue competitions: TBA. Team composition cannot be changed after registration. Round 1 PDF/PPT/PPTX submissions may be updated until the official deadline. Submitted work must be original and properly credit third-party material. Plagiarism may lead to disqualification. Problem tracks, datasets, Round 1 technical submissions, model-development format, shortlist count, live demo requirements and quantitative scoring metrics are TBA. Standard open-source mathematical and ML libraries/frameworks are permitted subject to final round instructions; external data must be properly credited. Shortlisted finalists must attend the LNMIIT Jaipur finale with a valid college ID and Unstop registration confirmation. Travel and accommodation support will not be provided. Meals and refreshments: TBA. Important announcements, round instructions and shortlist updates will be published through Unstop and registered email addresses. Generative AI usage: TBA; the use of generative coding assistants and related requirements will be announced by the organizers. The judging panel and organizing committee have final authority over event decisions. Awards &amp; Certificates: Total prize pool: ₹15,000 (reward types and winner-wise distribution: TBA). Participants who successfully complete Round 1 receive e-certificates; winners receive merit certificates. FAQ: How many rounds are there? Two: an online qualifying stage and an offline grand finale at LNMIIT. When will problem statements and datasets be released? TBA. Updates will appear on Unstop and via registered email addresses. What must we submit in Round 1? Technical submission requirements are TBA. If a slide deck is requested, no slide limit will apply. Will finalists code on campus or demonstrate pre-built models? TBA. The final-round execution format is not yet finalized. Can we use generative AI coding assistants? The QuantAI generative AI usage policy is TBA. How many teams advance, and how long will pitches be? Finalist count, presentation timing and Q&amp;A timing are TBA.",
+    "organizer": "LNM Institute of Information Technology (LNMIIT), Jaipur",
+    "venue": "hybrid",
+    "mode": "In-Person",
+    "city": null,
+    "state": "hybrid",
+    "country": null,
+    "start_date": "2026-12-23T00:00:00+05:30",
+    "end_date": "2027-01-21T00:00:00+05:30",
+    "registration_deadline": "2027-01-21T00:00:00+05:30",
+    "min_team_size": 2,
+    "max_team_size": 4,
+    "solo_allowed": false,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Arts, Commerce, Sciences & Others"
+    ],
+    "score": 40,
+    "matched_reasons": [
+      "🌐 **Accessible In-Person Mode** (+15 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, Artificial Intelligence, Machine Learning]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-23T16:10:58.353455+00:00"
+  },
+  {
+    "id": "unstop:1884677",
+    "source": "Unstop",
+    "title": " Product Management Hackathon ",
+    "url": "https://unstop.com/hackathons/product-management-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884677",
+    "description": "Event Details: Team Size: 2&ndash;4 members; cross-college and cross-specialization teams allowed Eligibility: Undergraduate and postgraduate students across India, including MBA students Format: Round 1: Online via Unstop; Round 2: Offline at LNMIIT Jaipur Dates: Before PLINTH Day 1 (online); on campus during PLINTH 2027; exact dates TBA Registration Fee: Free Prize Pool: ₹15,000; reward types TBA From user problems to product solutions with measurable impact. Overview: Think like a product manager. Analyze a real-world product challenge, build a customer-focused product strategy and pitch an actionable roadmap before an expert jury at PLINTH 2027. The Product Management Hackathon is Finlogue's product strategy and innovation sprint for aspiring product managers, designers, strategists and builders. Teams will diagnose a real-world product bottleneck, understand its users, develop an informed solution and pitch a realistic product plan balancing customer value, feasibility and business growth. What We Are Looking For: User Empathy and Problem Framing: Clear personas, user pain points, root-cause analysis and evidence-based assumptions. Product Thinking and Execution: Relevant feature prioritization, user journeys, product requirements and practical UI/UX mockups. Business Viability: Go-to-market strategy, monetization assumptions, measurable North Star metrics, guardrail KPIs and execution risks. Competition Rounds: Round 1: Product Teardown &amp; Concept Deck Mode: Online via Unstop Schedule: Before Day 1 of PLINTH; exact dates TBA Task: A common product problem statement is released simultaneously to all registered teams at the start of Round 1. Teams submit a Product Concept Deck (PDF/PPT/PPTX) addressing user pain points, root-cause analysis, proposed features and expected impact. No slide limit. Top 10 teams advance. Round 2: Grand Finale Pitch Mode: On campus at LNMIIT Jaipur Schedule: During PLINTH 2027; exact date/time TBA Task: Finalists submit and present an expanded product strategy covering a PRD, wireframes, user journeys, prioritized roadmap, GTM strategy and success metrics. No slide limit. Each team receives 10 minutes to pitch, followed by 3&ndash;5 minutes of Q&amp;A. Evaluation Criteria: An expert panel of industry professionals and faculty (names TBA) will evaluate the following criteria; no percentage weightages have been assigned. Problem Identification &amp; User Empathy: User research quality, persona clarity, pain-point validation Product Innovation &amp; Prioritization: Usefulness, differentiation and logical prioritization UI/UX &amp; User Journey: Clarity, usability and completeness of mockups/user flows GTM &amp; Monetization: Market realism, adoption planning and business viability Success Metrics &amp; Risk: North Star and guardrail KPIs, risk identification and mitigation Presentation &amp; Q&amp;A: Structure, clarity and ability to defend product decisions Rules &amp; Eligibility: Open to undergraduate and postgraduate students across India. Team size: 2&ndash;4. Cross-college and cross-specialization teams are welcome. Unstop registration is free. PLINTH entry-pass requirements for offline finalists: TBA. Participation in multiple Finlogue competitions: TBA. Team composition cannot be changed after registration. Round 1 PDF/PPT/PPTX submissions may be updated until the official deadline. Submitted work must be original and properly credit third-party material. Plagiarism may lead to disqualification. Production code is not compulsory. Strong product research, PRD, strategy and wireframes are sufficient; working prototypes are optional. Shortlisted finalists must attend the LNMIIT Jaipur finale with a valid college ID and Unstop registration confirmation. Travel and accommodation support will not be provided. Meals and refreshments: TBA. Important announcements, round instructions and shortlist updates will be published through Unstop and registered email addresses. Generative AI usage: allowed with mandatory disclosure. Teams must explain and defend AI-assisted work. The judging panel and organizing committee have final authority over event decisions. Awards &amp; Certificates: Total prize pool: ₹15,000 (reward types and winner-wise distribution: TBA). Participants who successfully complete Round 1 receive e-certificates; winners receive merit certificates. FAQ: When is the problem statement released? Simultaneously to all registered teams at the start of Round 1. Is there a slide limit? No. Neither Round 1 nor the offline finale has a slide limit; finale presentation timing still applies. Must we build a working app? No. Production code is not mandatory; a clear product strategy and supporting wireframes are sufficient. May we use ChatGPT or other AI tools? Yes, with mandatory disclosure and the ability to explain and defend the work. Will finalists be provided travel or lodging? No. Travel and accommodation are the participants' responsibility.",
+    "organizer": "LNM Institute of Information Technology (LNMIIT), Jaipur",
+    "venue": "hybrid",
+    "mode": "In-Person",
+    "city": null,
+    "state": "hybrid",
+    "country": null,
+    "start_date": "2026-12-23T00:00:00+05:30",
+    "end_date": "2027-01-21T00:00:00+05:30",
+    "registration_deadline": "2027-01-21T00:00:00+05:30",
+    "min_team_size": 2,
+    "max_team_size": 4,
+    "solo_allowed": false,
+    "eligibility": "Open to college students & coders",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "All"
+    ],
+    "score": 40,
+    "matched_reasons": [
+      "🌐 **Accessible In-Person Mode** (+15 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, Generative Ai]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-23T16:10:58.353686+00:00"
   },
   {
     "id": "unstop:1874966",
@@ -3436,7 +3799,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.194275+00:00"
+    "discovered_at": "2026-12-23T16:10:59.428383+00:00"
   },
   {
     "id": "unstop:1877113",
@@ -3469,7 +3832,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.144088+00:00"
+    "discovered_at": "2026-12-23T16:10:59.426807+00:00"
   },
   {
     "id": "unstop:1870235",
@@ -3508,7 +3871,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:23.195555+00:00"
+    "discovered_at": "2026-12-23T16:11:00.644570+00:00"
   },
   {
     "id": "unstop:1881125",
@@ -3543,7 +3906,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.140602+00:00"
+    "discovered_at": "2026-12-23T16:10:58.355081+00:00"
   },
   {
     "id": "unstop:1868404",
@@ -3582,6 +3945,6 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-23T08:07:21.140398+00:00"
+    "discovered_at": "2026-12-23T16:10:58.354883+00:00"
   }
 ]

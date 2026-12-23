@@ -6190,5 +6190,131 @@
     "last_notified": "2026-12-22T16:23:41.554555+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1882169": {
+    "title": "Agentic AI Hackathon | Ignisia27: MIT-WPU International Tech Fest",
+    "url": "https://unstop.com/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fest-mit-world-peac-1882169",
+    "score": 100,
+    "source": "Unstop",
+    "last_notified": "2026-12-23T16:11:06.370837+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1814354": {
+    "title": "India AI Fest 2027 | AI Hackathon",
+    "url": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-23T16:11:06.370837+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1883713": {
+    "title": "DataQuest 2027",
+    "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-23T16:11:06.370837+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1883952": {
+    "title": "LNMHacks 9.0: CTF 4.O",
+    "url": "https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-23T16:11:06.370837+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1883949": {
+    "title": "LNMHacks 9.0: Hackathon",
+    "url": "https://unstop.com/hackathons/lnmhacks-90-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1883949",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-23T16:11:06.370837+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1883172": {
+    "title": "DV Python Debugging Test ",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-abes-engineering-college-1883172",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-23T16:11:06.370837+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1875904": {
+    "title": "DV Python Debugging Test - Unit 5 Set A (Visualization Best Practices and Case Studies)",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-a-visualization-best-practices-and-case-studies-abes-engineering-college-1875904",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-23T16:11:06.370837+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1875971": {
+    "title": "DV Python Debugging Test - Unit 5 Set B (Visualization Best Practices and Case Studies)",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-b-visualization-best-practices-and-case-studies-abes-engineering-college-1875971",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-23T16:11:06.370837+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1877348": {
+    "title": "DV Python Debugging Test - Unit 4 Set 1 (Interactive Visualization) ",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-1-interactive-visualization-abes-engineering-college-1877348",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-23T16:11:06.370837+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1877356": {
+    "title": "DV Python Debugging Test - Unit 4 Set 2 (Interactive Visualization) ",
+    "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-2-interactive-visualization-abes-engineering-college-1877356",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-23T16:11:06.370837+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1883068": {
+    "title": "INVERTIX'27",
+    "url": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-23T16:11:06.370837+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1871933": {
+    "title": "HACKWARTS – The Wizarding Hackathon",
+    "url": "https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-23T16:11:06.370837+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1884813": {
+    "title": "QuantAI Hackathon ",
+    "url": "https://unstop.com/hackathons/quantai-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884813",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-23T16:11:06.370837+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1884677": {
+    "title": " Product Management Hackathon ",
+    "url": "https://unstop.com/hackathons/product-management-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884677",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-23T16:11:06.370837+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

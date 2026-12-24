@@ -6397,5 +6397,50 @@
     "last_notified": "2026-12-24T16:57:20.018959+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1888814": {
+    "title": "CTF – Capture The Flag",
+    "url": "https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-nav-1888814",
+    "score": 100,
+    "source": "Unstop",
+    "last_notified": "2026-12-24T21:50:18.093025+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1888850": {
+    "title": "CineSynth (🎬 AI Wizarding Film Challenge)",
+    "url": "https://unstop.com/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850",
+    "score": 85,
+    "source": "Unstop",
+    "last_notified": "2026-12-24T21:50:18.093025+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1888216": {
+    "title": "HACK-A-THON 7.0",
+    "url": "https://unstop.com/hackathons/hack-a-thon-70-iim-sambalpur-1888216",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-24T21:50:18.093025+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1887116": {
+    "title": "CodeOrCope Hackathon",
+    "url": "https://unstop.com/hackathons/codeorcope-hackathon-justcode-1887116",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-24T21:50:18.093025+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1888373": {
+    "title": "0xTi 2.0 ",
+    "url": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-24T21:50:18.093025+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

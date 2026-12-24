@@ -6379,5 +6379,23 @@
     "last_notified": "2026-12-24T09:41:51.033267+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1886554": {
+    "title": "Blinkpals AI Hackathon",
+    "url": "https://unstop.com/hackathons/blinkpals-ai-hackathon-blinkpals-1886554",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-24T16:57:20.018959+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1883353": {
+    "title": "SOZO ",
+    "url": "https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-24T16:57:20.018959+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

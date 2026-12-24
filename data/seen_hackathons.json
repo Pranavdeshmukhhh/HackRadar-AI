@@ -6352,5 +6352,32 @@
     "last_notified": "2026-12-23T21:45:20.590717+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1874525": {
+    "title": "Beyond Tomorrow Summit Chapter 2",
+    "url": "https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-24T09:41:51.033267+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1886805": {
+    "title": "MatruCare AI: 36-Hour National-Level Online Hackathon 2027",
+    "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-24T09:41:51.033267+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1882198": {
+    "title": "Algo15 – 24-Hour SDG Challenge (Software Edition)",
+    "url": "https://unstop.com/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-24T09:41:51.033267+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

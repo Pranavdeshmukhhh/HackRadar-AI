@@ -6460,5 +6460,32 @@
     "last_notified": "2026-12-25T09:44:09.403426+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1889657": {
+    "title": "Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity",
+    "url": "https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657",
+    "score": 105,
+    "source": "Unstop",
+    "last_notified": "2026-12-25T16:57:50.831263+00:00",
+    "is_nagpur_local": true,
+    "solo_allowed": true
+  },
+  "unstop:1889876": {
+    "title": "CodeStorm X – AI Cybersecurity Open Innovation Hackathon",
+    "url": "https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-25T16:57:50.831263+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1889873": {
+    "title": "SSOJet Hackathon India 2027: Build a B2B SaaS App",
+    "url": "https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-25T16:57:50.831263+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

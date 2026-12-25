@@ -6442,5 +6442,14 @@
     "last_notified": "2026-12-24T21:50:18.093025+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1866332": {
+    "title": "HackOverflow 5.0",
+    "url": "https://unstop.com/hackathons/hackoverflow-50-pillai-hoc-college-of-engineering-technology-phcet-maharashtra-1866332",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-25T02:01:39.473612+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

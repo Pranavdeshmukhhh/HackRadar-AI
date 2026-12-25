@@ -6451,5 +6451,14 @@
     "last_notified": "2026-12-25T02:01:39.473612+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "devpost:32218": {
+    "title": "Global Perceive Drawing Challenge  ",
+    "url": "https://perceive-drawing-challenge.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-25T09:44:09.403426+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

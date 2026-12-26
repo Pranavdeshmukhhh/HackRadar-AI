@@ -6568,5 +6568,14 @@
     "last_notified": "2026-12-26T15:26:35.949495+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1879484": {
+    "title": "QUESTCON CTF 27",
+    "url": "https://unstop.com/hackathons/questcon-ctf-27-owasp-student-chapter-pccoe-1879484",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-26T19:51:02.718287+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

@@ -6505,5 +6505,23 @@
     "last_notified": "2026-12-26T01:57:27.097962+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1891199": {
+    "title": "Bengaluru Hacks 2027",
+    "url": "https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-26T08:10:02.772323+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32062": {
+    "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+    "url": "https://codethecure-winter-hackathon.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-26T08:10:02.772323+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

@@ -6523,5 +6523,50 @@
     "last_notified": "2026-12-26T08:10:02.772323+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1892667": {
+    "title": "My 2027: Make It Happen Night",
+    "url": "https://unstop.com/hackathons/my-2027-make-it-happen-night-madhav-institute-of-technology-and-science-1892667",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-26T15:26:35.949495+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1887611": {
+    "title": "Hack The New Year 2027",
+    "url": "https://unstop.com/hackathons/hack-the-new-year-2027-lgtm-1887611",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-26T15:26:35.949495+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1891302": {
+    "title": "Zenithon 2.0 – Zenith of Hacks Burst of Ideas",
+    "url": "https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-26T15:26:35.949495+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1892385": {
+    "title": "CodeQuest",
+    "url": "https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-26T15:26:35.949495+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1889920": {
+    "title": "Craft N Code Gujarat",
+    "url": "https://unstop.com/hackathons/craft-n-code-gujarat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1889920",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-26T15:26:35.949495+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

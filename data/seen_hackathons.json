@@ -6487,5 +6487,23 @@
     "last_notified": "2026-12-25T16:57:50.831263+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "devpost:32337": {
+    "title": "GenomeX: Decoding the Blueprint of Life",
+    "url": "https://genomex.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-26T01:57:27.097962+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32334": {
+    "title": "BioDiscovery: Exploring the Science of Life",
+    "url": "https://biodiscovery.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-26T01:57:27.097962+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

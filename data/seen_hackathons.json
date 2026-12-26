@@ -6577,5 +6577,41 @@
     "last_notified": "2026-12-26T19:51:02.718287+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1892683": {
+    "title": "FirstCheq's Build with AI challenge || Entrepreneurship Cel,",
+    "url": "https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683",
+    "score": 100,
+    "source": "Unstop",
+    "last_notified": "2026-12-26T23:15:54.354476+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32395": {
+    "title": "checkpoint x lineage — unfinished business",
+    "url": "https://checkpoint-x-lineage.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-26T23:15:54.354476+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:31924": {
+    "title": "HACKRISE'26 ",
+    "url": "https://hackrise-26.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-26T23:15:54.354476+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32387": {
+    "title": "Agora Edtech Sprint (HCM)",
+    "url": "https://agora-edtech-sprint-hcm.devpost.com/",
+    "score": 60,
+    "source": "Devpost",
+    "last_notified": "2026-12-26T23:15:54.354476+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

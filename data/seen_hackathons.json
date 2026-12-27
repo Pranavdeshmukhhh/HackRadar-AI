@@ -6730,5 +6730,14 @@
     "last_notified": "2026-12-27T17:14:01.596563+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1896163": {
+    "title": "Execute Hackathon",
+    "url": "https://unstop.com/hackathons/execute-hackathon-dtu-new-delhi-1896163",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-27T21:44:56.176663+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

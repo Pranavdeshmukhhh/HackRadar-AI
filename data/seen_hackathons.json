@@ -6613,5 +6613,77 @@
     "last_notified": "2026-12-26T23:15:54.354476+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1877963": {
+    "title": "Aurora 3.0",
+    "url": "https://unstop.com/hackathons/aurora-30-parsec-70-iit-dharwad-1877963",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-27T10:52:36.707496+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1894842": {
+    "title": "MechNova: New Year Edition",
+    "url": "https://unstop.com/hackathons/mechnova-new-year-edition-vellore-institute-of-technology-vit-chennai-1894842",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-27T10:52:36.707496+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1877801": {
+    "title": "Singularity 2.0",
+    "url": "https://unstop.com/hackathons/singularity-20-parsec-70-iit-dharwad-1877801",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-27T10:52:36.707496+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1877977": {
+    "title": "Starquest",
+    "url": "https://unstop.com/hackathons/starquest-parsec-70-iit-dharwad-1877977",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-27T10:52:36.707496+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1893905": {
+    "title": "DevSprint India Hackathon",
+    "url": "https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-27T10:52:36.707496+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32296": {
+    "title": "12 days of AI",
+    "url": "https://12-days-of-ai.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-27T10:52:36.707496+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1877961": {
+    "title": "Electroverse",
+    "url": "https://unstop.com/hackathons/electroverse-parsec-70-iit-dharwad-1877961",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-27T10:52:36.707496+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1881869": {
+    "title": "DevHack 8.0",
+    "url": "https://unstop.com/hackathons/devhack-80-parsec-70-iit-dharwad-1881869",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-27T10:52:36.707496+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

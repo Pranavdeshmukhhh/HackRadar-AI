@@ -6685,5 +6685,50 @@
     "last_notified": "2026-12-27T10:52:36.707496+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "devpost:32343": {
+    "title": "AI in Finance: Investing & Financial Decisions",
+    "url": "https://ai-in-finance-investing.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-27T17:14:01.596563+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1895289": {
+    "title": "SUPERBRAIN – The Ultimate Intelligence & Innovation Challenge",
+    "url": "https://unstop.com/hackathons/superbrain-the-ultimate-intelligence-innovation-challenge-admiezo-solutions-pvt-lmtd-1895289",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-27T17:14:01.596563+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:30359": {
+    "title": "CrackleHacks",
+    "url": "https://cracklehacks.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-27T17:14:01.596563+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32340": {
+    "title": "NUS FinTech Summit 2027",
+    "url": "https://nus-fintech-summit-2027.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-27T17:14:01.596563+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1881319": {
+    "title": "DRONICS - Drone Hackathon",
+    "url": "https://unstop.com/hackathons/dronics-drone-hackathon-national-forensic-science-university-goa-1881319",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-27T17:14:01.596563+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

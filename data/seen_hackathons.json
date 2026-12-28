@@ -6775,5 +6775,104 @@
     "last_notified": "2026-12-28T09:07:41.844547+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1899725": {
+    "title": "Code Club Online Assessment (FY)",
+    "url": "https://unstop.com/hackathons/code-club-online-assessment-fy-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1899725",
+    "score": 100,
+    "source": "Unstop",
+    "last_notified": "2026-12-28T20:30:15.858933+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1801661": {
+    "title": "SynapseForge 2026: Autonomous AI & Code Sprint",
+    "url": "https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-28T20:30:15.858933+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1897053": {
+    "title": "Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+    "url": "https://unstop.com/hackathons/marketing-strategy-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorith-1897053",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-28T20:30:15.858933+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1899726": {
+    "title": "Ignition: online project competition, January 2027",
+    "url": "https://unstop.com/hackathons/ignition-online-project-competition-january-2027-onewho-1899726",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-28T20:30:15.858933+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1842258": {
+    "title": "Speed Demon II: Golden Gate Grand Prix",
+    "url": "https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-28T20:30:15.858933+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1898100": {
+    "title": "HACKAXIOS 2K27",
+    "url": "https://unstop.com/hackathons/hackaxios-2k27-indian-institute-of-information-technology-iiit-bhopal-1898100",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-28T20:30:15.858933+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1883760": {
+    "title": "The Flutter Protocol ",
+    "url": "https://unstop.com/hackathons/the-flutter-protocol-hackers-cult-1883760",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-28T20:30:15.858933+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1897756": {
+    "title": "Espresso - 100 Day DSA Challenge",
+    "url": "https://unstop.com/hackathons/espresso-100-day-dsa-challenge-vellore-institute-of-technology-chennai-campus-1897756",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-28T20:30:15.858933+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1897608": {
+    "title": "Punehacks",
+    "url": "https://unstop.com/hackathons/punehacks-dr-d-y-patil-technical-campus-1897608",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-28T20:30:15.858933+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1896177": {
+    "title": "Ideathon",
+    "url": "https://unstop.com/hackathons/ideathon-skill-learners-1896177",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-28T20:30:15.858933+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:32267": {
+    "title": "Global Open source competition (Elite Coders Winter of Code)",
+    "url": "https://ecwoc.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-28T20:30:15.858933+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

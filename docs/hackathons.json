@@ -31,7 +31,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.183802+00:00"
+    "discovered_at": "2026-12-28T09:07:35.239057+00:00"
   },
   {
     "id": "unstop:1874095",
@@ -65,7 +65,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.563382+00:00"
+    "discovered_at": "2026-12-28T09:07:36.342914+00:00"
   },
   {
     "id": "unstop:1862838",
@@ -105,7 +105,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.564288+00:00"
+    "discovered_at": "2026-12-28T09:07:36.343711+00:00"
   },
   {
     "id": "college:axisvnitin",
@@ -141,7 +141,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:11.867489+00:00"
+    "discovered_at": "2026-12-28T09:07:41.653878+00:00"
   },
   {
     "id": "unstop:1880095",
@@ -180,7 +180,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.397110+00:00"
+    "discovered_at": "2026-12-28T09:07:35.241855+00:00"
   },
   {
     "id": "unstop:1882169",
@@ -217,7 +217,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.397359+00:00"
+    "discovered_at": "2026-12-28T09:07:35.242290+00:00"
   },
   {
     "id": "unstop:1892683",
@@ -252,7 +252,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.183210+00:00"
+    "discovered_at": "2026-12-28T09:07:33.931857+00:00"
   },
   {
     "id": "unstop:1888814",
@@ -291,7 +291,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.396211+00:00"
+    "discovered_at": "2026-12-28T09:07:35.240378+00:00"
   },
   {
     "id": "unstop:1888850",
@@ -329,7 +329,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.183887+00:00"
+    "discovered_at": "2026-12-28T09:07:35.239201+00:00"
   },
   {
     "id": "unstop:1747444",
@@ -369,43 +369,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.396079+00:00"
-  },
-  {
-    "id": "college:mindsparkorg",
-    "source": "CollegePortal",
-    "title": "MindSpark '26 | 20th Edition Annual National Technical Festival | COEP Tech",
-    "url": "https://mind-spark.org",
-    "description": "College hackathon detected at mind-spark.org. Check official portal for rules and registration.",
-    "organizer": "mind-spark.org",
-    "venue": "mind-spark.org",
-    "mode": "In-Person",
-    "city": null,
-    "state": null,
-    "country": null,
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "min_team_size": 1,
-    "max_team_size": 4,
-    "solo_allowed": true,
-    "eligibility": "College and Engineering Students",
-    "prize_pool": "Prizes & Cash Awards",
-    "tracks": [
-      "Software",
-      "Web Development",
-      "AI/ML"
-    ],
-    "score": 85,
-    "matched_reasons": [
-      "🏢 **Maharashtra Proximity** (+25 pts) [Coep]",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, ML, Web Development]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": true,
-    "is_active": true,
-    "discovered_at": "2026-12-28T01:52:11.037845+00:00"
+    "discovered_at": "2026-12-28T09:07:35.240154+00:00"
   },
   {
     "id": "unstop:1845929",
@@ -445,7 +409,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.564110+00:00"
+    "discovered_at": "2026-12-28T09:07:36.343480+00:00"
   },
   {
     "id": "unstop:1887611",
@@ -485,7 +449,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.183416+00:00"
+    "discovered_at": "2026-12-28T09:07:33.932195+00:00"
   },
   {
     "id": "unstop:1892385",
@@ -525,7 +489,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.182960+00:00"
+    "discovered_at": "2026-12-28T09:07:33.931356+00:00"
   },
   {
     "id": "unstop:1878816",
@@ -559,7 +523,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.562767+00:00"
+    "discovered_at": "2026-12-28T09:07:36.342006+00:00"
   },
   {
     "id": "unstop:1874525",
@@ -593,7 +557,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.396958+00:00"
+    "discovered_at": "2026-12-28T09:07:35.241607+00:00"
   },
   {
     "id": "unstop:1883713",
@@ -629,7 +593,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.397666+00:00"
+    "discovered_at": "2026-12-28T09:07:36.340070+00:00"
   },
   {
     "id": "unstop:1874207",
@@ -663,7 +627,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.562911+00:00"
+    "discovered_at": "2026-12-28T09:07:36.342230+00:00"
   },
   {
     "id": "unstop:1876152",
@@ -697,7 +661,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.563023+00:00"
+    "discovered_at": "2026-12-28T09:07:36.342397+00:00"
   },
   {
     "id": "unstop:1877963",
@@ -733,7 +697,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.182111+00:00"
+    "discovered_at": "2026-12-28T09:07:33.930185+00:00"
   },
   {
     "id": "unstop:1879273",
@@ -773,7 +737,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.562481+00:00"
+    "discovered_at": "2026-12-28T09:07:36.341629+00:00"
   },
   {
     "id": "unstop:1894842",
@@ -813,7 +777,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.182291+00:00"
+    "discovered_at": "2026-12-28T09:07:33.930975+00:00"
   },
   {
     "id": "unstop:1891302",
@@ -848,44 +812,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.182856+00:00"
-  },
-  {
-    "id": "unstop:1856934",
-    "source": "Unstop",
-    "title": "SPICE 01",
-    "url": "https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934",
-    "description": "Spice 01 is a 48-hour online build sprint hosted by pepperbuild &nbsp;for student and indie developers who care about shipping real, working software. No canva slide decks. no theoretical pitches. you get 48 hours to take an idea from a blank github repository to a live, deployed product&mdash;graded strictly on working functionality, edge cases, verified git commit history, and a 2-minute unedited walkthrough. Eligibility &amp; Team Formation Guidelines: Register at - https://www.pepperbuild.in/spice Join the Discord - https://discord.gg/kJXDBfaBHW Who can apply: open to all college students (undergraduate &amp; postgraduate across any year) as well as independent/self-taught student developers. Team size: 1 to 3 members (solo builders are welcome, or form a squad of up to 3). Inter-college teams: allowed. you can team up with builders from any college or university. Inter-specialization teams: allowed. students from any branch, degree, or specialization (cs, it, electronics, design, etc.) can team up together. Competition Format (Single 48-Hour Build Round): Mode: 100% online (single round) Number of problem statements: 3&ndash;4 focused build tracks / problem briefs (spanning full-stack web, ai &amp; agentic workflows, and developer/productivity tools), plus an open innovation option. exact problem statements drop live at kickoff. Build &amp; submission round (jan 8, 2027, 8:00 pm ist &ndash; jan 10, 2027, 8:00 pm ist): Duration: 48 hours continuous build window: Public github repository url (created strictly after kickoff) Live deployed application url 2-minute unedited screen-recording walkthrough Evaluation Rubric (100 Points Total): Every valid submission undergoes automated git &amp; deployment verification followed by manual review from experienced software engineers and builders: Working product &amp; edge cases (40%): does the deployed app work end-to-end? how cleanly does it handle real user input, broken states, and edge cases beyond the happy path? Code quality &amp; architecture (25%): clean folder structure, readable logic, sensible state/api design, and minimal dead boilerplate. Verified git progression (20%): consistent, incremental commits pushed across the 48-hour window. single giant commit dumps near the deadline are flagged and penalized. 2-minute walkthrough clarity (15%): a crisp, unedited screen recording proving the app works live, demonstrating edge cases, and explaining technical decisions clearly. Competition Rules: Fresh github repository only: your repository must be created after kickoff on jan 8, 2027 (8:00 pm ist). pre-built projects, boilerplate dumps, or older repositories will be disqualified. No single-commit dumps: repositories with only 1 commit&mdash;or where the entire codebase is pushed in a single bulk commit near the deadline will be immediately disqualified. your git history must reflect real, incremental progress across the 48 hours. Verified squad contributions: every member in a 2- or 3-person squad must push verifiable commits to the repository. free-riders will be removed from certificates and leaderboard rankings. Ai tools policy: ai coding assistants are allowed, provided the architecture is sound and the team understands and owns the codebase. No slide-only submissions: figma prototypes, slide decks, or non-deployed local-only apps will not be evaluated. One account per builder: duplicate accounts or manipulated git commit timestamps will lead to immediate disqualification. Rewards &amp; Outcomes: Top 3 winning squads: sponsor developer credits, custom domain perks for deployed builds, featured permanent placement on the pepperbuild spice 01 leaderboard, and a verified winner certificate linked to your public repo and rank. All verified finishers: a verified finisher certificate (awarded only to squads that ship a working deployment and pass git commit verification&mdash;no participation trophies).",
-    "organizer": "Pepper Build",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-12-11T00:00:00+05:30",
-    "end_date": "2027-01-10T20:00:00+05:30",
-    "registration_deadline": "2027-01-10T20:00:00+05:30",
-    "min_team_size": 1,
-    "max_team_size": 3,
-    "solo_allowed": true,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Postgraduate",
-      "Undergraduate",
-      "Management",
-      "Arts, Commerce, Sciences & Others"
-    ],
-    "score": 75,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI, Open Innovation, API]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.564375+00:00"
+    "discovered_at": "2026-12-28T09:07:33.931204+00:00"
   },
   {
     "id": "unstop:1877801",
@@ -923,7 +850,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.182639+00:00"
+    "discovered_at": "2026-12-28T09:07:33.930769+00:00"
   },
   {
     "id": "unstop:1877977",
@@ -959,7 +886,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.182154+00:00"
+    "discovered_at": "2026-12-28T09:07:33.930251+00:00"
   },
   {
     "id": "unstop:1889876",
@@ -993,7 +920,181 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.183581+00:00"
+    "discovered_at": "2026-12-28T09:07:33.932434+00:00"
+  },
+  {
+    "id": "unstop:1897033",
+    "source": "Unstop",
+    "title": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+    "url": "https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033",
+    "description": "FIN-IDEATHON 2027 | ZECKATHON &ndash; WIN TO GET HIRED Think Beyond Numbers. Transform Ideas Into Financial Innovation. Zetheta Algorithms Pvt. Ltd. presents Fin-IdeaThon, a finance-focused ideathon under ZECKATHON 2027, designed for aspiring financial professionals, entrepreneurs, business analysts and strategic thinkers. Challenge conventional approaches to finance and develop innovative business ideas addressing real-world financial problems. Explore opportunities in financial inclusion, investment products, wealth management, personal finance, financial services and emerging business models. Unlike the technical hackathon tracks, Fin-IdeaThon focuses on ideation, research, financial reasoning, feasibility and strategic presentation rather than coding. Event Highlights ₹5 lakhs worth of internship stipends for this track. Part of ZECKATHON 2027's ₹30 lakh aggregate stipend pool across six tracks. Three-month summer internship opportunities at Zetheta's Mumbai office. No coding requirement for solution submission. Interactive assessment games and AI-powered interviews. Dates: 15&ndash;18 January 2027. Mode: Fully online. Team size: 1&ndash;3 members. Who Should Participate? Students from B.Com, BBA, MBA, M.Com, economics, finance, management, entrepreneurship and other academic backgrounds with an interest in financial innovation. Competition Format Round 1 &ndash; Common Assessment Games: Play Prompt War Game and Virtual Risk Analyser. Round 2 &ndash; Track Selection &amp; Track Game: Select Fin-IdeaThon and complete Portfolio Tetris. Round 3 &ndash; Problem Statement &amp; Solution Submission: Select a finance-related problem statement, conduct relevant research and develop an innovative, financially viable solution. Submit a presentation deck by the evening of 17 January 2027. Round 4 &ndash; AI-Powered Interview: Participate in an AI-assessed interview covering your idea, financial reasoning, feasibility and research. Round 5 &ndash; Grand Finale: The top six teams will pitch their ideas live before a judging panel on 18 January 2027. Rewards Per Winning Team Winner: ₹2,50,000 First Runner-Up: ₹1,50,000 Second Runner-Up: ₹1,00,000 Rewards are three-month summer internships at Zetheta's Mumbai office, with aggregate stipends comprising cash and Stock Appreciation Rights (SARs). Internship rewards are non-transferable and subject to Zetheta's internship policies. Eligibility &amp; Rules No qualification restrictions for Round 1. Maximum three members per team. Each team may participate in only one ZECKATHON track. All ideas and submissions must represent original work. Participants must comply with applicable track-specific terms and deadlines. Think strategically. Innovate financially. Win to Get Hired! LET'S BUILD THE EXTRAORDINARY!",
+    "organizer": "Zetheta Algorithms Pvt. Ltd",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-28T00:00:00+05:30",
+    "end_date": "2027-01-14T00:00:00+05:30",
+    "registration_deadline": "2027-01-14T00:00:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 3,
+    "solo_allowed": true,
+    "eligibility": "Open to college students & coders",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "All"
+    ],
+    "score": 75,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-28T09:07:33.929341+00:00"
+  },
+  {
+    "id": "unstop:1897019",
+    "source": "Unstop",
+    "title": "HealthTech 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+    "url": "https://unstop.com/hackathons/healthtech-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897019",
+    "description": "HEALTHTECH 2027 | ZECKATHON &ndash; WIN TO GET HIRED Build Technology That Makes a Difference. Zetheta Algorithms Pvt. Ltd. presents HealthTech, a technical hackathon under ZECKATHON 2027 that brings together innovative minds passionate about healthcare and technology. Explore how artificial intelligence, software development, data analytics and digital innovation can address healthcare challenges, improve operational efficiency and support better patient experiences. Event Highlights ₹5 lakhs worth of internship stipends for this track. Part of ZECKATHON 2027's ₹30 lakh aggregate stipend pool across six tracks. Three-month summer internship opportunities at Zetheta's Mumbai office. Interactive assessments and AI-powered evaluation. Opportunity to present innovative healthcare technology solutions. Dates: 15&ndash;18 January 2027. Mode: Fully online. Team size: 1&ndash;3 members. Who Should Participate? Students interested in computer science, healthcare, biotechnology, biomedical engineering, artificial intelligence, data science and digital health innovation. Competition Format Round 1 &ndash; Common Assessment Games: Play Prompt War Game and Virtual Risk Analyser. Round 2 &ndash; Track Selection &amp; Track Game: Select HealthTech and complete Spot the Bug. Round 3 &ndash; Problem Statement &amp; Solution Submission: Select a healthcare technology problem statement and develop an innovative, practical solution with appropriate consideration for patient safety and privacy. Submit a GitHub repository and presentation deck by the evening of 17 January 2027. Round 4 &ndash; AI-Powered Interview: Participate in an AI-assessed interview based on your submitted solution. Round 5 &ndash; Grand Finale: The top six teams will present their solutions live before a judging panel on 18 January 2027. Rewards Per Winning Team Winner: ₹2,50,000 First Runner-Up: ₹1,50,000 Second Runner-Up: ₹1,00,000 Rewards are three-month summer internships at Zetheta's Mumbai office, with aggregate stipends comprising cash and Stock Appreciation Rights (SARs). Internship rewards are non-transferable and subject to Zetheta's internship policies. Eligibility &amp; Rules No qualification restrictions for Round 1. Maximum three members per team. Each team may participate in only one ZECKATHON track. All submissions must represent original work. Participants must comply with applicable track-specific terms and deadlines. Innovate for better healthcare. Create meaningful impact. Win to Get Hired! LET'S BUILD THE EXTRAORDINARY!",
+    "organizer": "Zetheta Algorithms Pvt. Ltd",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-28T00:00:00+05:30",
+    "end_date": "2027-01-14T00:00:00+05:30",
+    "registration_deadline": "2027-01-14T00:00:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 3,
+    "solo_allowed": true,
+    "eligibility": "Open to college students & coders",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "All"
+    ],
+    "score": 75,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, Artificial Intelligence, Software Development]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-28T09:07:33.929476+00:00"
+  },
+  {
+    "id": "unstop:1897001",
+    "source": "Unstop",
+    "title": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+    "url": "https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001",
+    "description": "BANK-A-THON 2027 | ZECKATHON &ndash; WIN TO GET HIRED Innovate. Secure. Transform the Future of Banking. Zetheta Algorithms Pvt. Ltd. presents Bank-a-Thon, a technical hackathon under ZECKATHON 2027, designed to challenge aspiring innovators to develop intelligent, secure and impactful solutions for the banking and financial services industry. Explore opportunities in digital banking, fraud detection, cybersecurity, financial inclusion, automation and customer experience through technology-driven innovation. Event Highlights ₹5 lakhs worth of internship stipends for this track. Part of ZECKATHON 2027's ₹30 lakh aggregate stipend pool across six tracks. Three-month summer internship opportunities at Zetheta's Mumbai office. Interactive games and AI-powered assessments. Live solution presentations before a judging panel. Dates: 15&ndash;18 January 2027. Mode: Fully online. Team size: 1&ndash;3 members. Who Should Participate? Students interested in banking, financial services, cybersecurity, engineering, computer science, artificial intelligence, data science and FinTech. Competition Format Round 1 &ndash; Common Assessment Games: Play Prompt War Game and Virtual Risk Analyser. Round 2 &ndash; Track Selection &amp; Track Game: Select Bank-a-Thon and complete Spot a Phish. Round 3 &ndash; Problem Statement &amp; Solution Submission: Select a banking technology problem statement and develop an innovative solution. Submit a GitHub repository and presentation deck by the evening of 17 January 2027. Round 4 &ndash; AI-Powered Interview: Participate in an AI-assessed interview based on your submitted solution. Round 5 &ndash; Grand Finale: The top six teams will present their solutions live before a judging panel on 18 January 2027. Rewards Per Winning Team Winner: ₹2,50,000 First Runner-Up: ₹1,50,000 Second Runner-Up: ₹1,00,000 Rewards are three-month summer internships at Zetheta's Mumbai office, with aggregate stipends comprising cash and Stock Appreciation Rights (SARs). Internship rewards are non-transferable and subject to Zetheta's internship policies. Eligibility &amp; Rules No qualification restrictions for Round 1. Maximum three members per team. Each team may participate in only one ZECKATHON track. All submissions must represent original work. Participants must comply with applicable track-specific terms and deadlines. Build smarter financial systems. Transform banking. Win to Get Hired! LET'S BUILD THE EXTRAORDINARY!",
+    "organizer": "Zetheta Algorithms Pvt. Ltd",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-28T00:00:00+05:30",
+    "end_date": "2027-01-14T00:00:00+05:30",
+    "registration_deadline": "2027-01-14T00:00:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 3,
+    "solo_allowed": true,
+    "eligibility": "Open to college students & coders",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "All"
+    ],
+    "score": 75,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, Artificial Intelligence, Cybersecurity]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-28T09:07:33.929579+00:00"
+  },
+  {
+    "id": "unstop:1896967",
+    "source": "Unstop",
+    "title": "Invest-Thon 2027 | Hackathon by Zetheta | ₹5,00,000 Worth of Internship Stipends",
+    "url": "https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967",
+    "description": "INVEST-THON 2027 | ZECKATHON &ndash; WIN TO GET HIRED Where Technology Meets the Future of Investing. Zetheta Algorithms Pvt. Ltd. presents Invest-Thon, a technical hackathon under ZECKATHON 2027 designed for aspiring developers, finance enthusiasts, quantitative thinkers and FinTech innovators. Harness technology, artificial intelligence and data-driven insights to address challenges in investment management, portfolio analytics, financial research and risk assessment. Event Highlights ₹5 lakhs worth of internship stipends for this track. Part of ZECKATHON 2027's ₹30 lakh aggregate stipend pool across six tracks. Three-month summer internship opportunities at Zetheta's Mumbai office. Interactive assessment games and AI-powered evaluation. Fully online competition. Dates: 15&ndash;18 January 2027. Team size: 1&ndash;3 members. Who Should Participate? Students interested in finance, economics, engineering, computer science, statistics, quantitative finance, artificial intelligence and investment technology. Competition Format Round 1 &ndash; Common Assessment Games: Play Prompt War Game and Virtual Risk Analyser. Round 2 &ndash; Track Selection &amp; Track Game: Select Invest-Thon and complete Two Truths &amp; AI. Round 3 &ndash; Problem Statement &amp; Solution Submission: Select an investment technology problem statement and develop a practical, data-driven solution. Submit a GitHub repository and presentation deck by the evening of 17 January 2027. Round 4 &ndash; AI-Powered Interview: Participate in an AI-assessed interview evaluating your solution, reasoning and technical understanding. Round 5 &ndash; Grand Finale: The top six teams will present their solutions before a judging panel on 18 January 2027. Rewards Per Winning Team Winner: ₹2,50,000 First Runner-Up: ₹1,50,000 Second Runner-Up: ₹1,00,000 Rewards are three-month summer internships at Zetheta's Mumbai office, with aggregate stipends comprising cash and Stock Appreciation Rights (SARs). Internship rewards are non-transferable and subject to Zetheta's internship policies. Eligibility &amp; Rules No qualification restrictions for Round 1. Maximum three members per team. Each team may participate in only one ZECKATHON track. All submissions must be original. Participants must follow applicable track-specific terms and deadlines. Register Now: www.zeckathon.com Innovate today. Build the future of investing. Win to Get Hired! LET'S BUILD THE EXTRAORDINARY!",
+    "organizer": "Zetheta Algorithms Pvt. Ltd",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-28T00:00:00+05:30",
+    "end_date": "2027-01-14T00:00:00+05:30",
+    "registration_deadline": "2027-01-14T00:00:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 3,
+    "solo_allowed": true,
+    "eligibility": "Open to college students & coders",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "All"
+    ],
+    "score": 75,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI, Artificial Intelligence]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-28T09:07:33.929685+00:00"
+  },
+  {
+    "id": "unstop:1877958",
+    "source": "Unstop",
+    "title": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
+    "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
+    "description": "Zetheta Algorithms Pvt. Ltd. presents ZECKATHON 2027, a national-level hackathon and ideathon bringing together aspiring developers, innovators, finance enthusiasts, business strategists and creative thinkers. Whether you belong to a technical or non-technical background, ZECKATHON offers you an opportunity to showcase your skills, solve real-world challenges and compete for valuable internship opportunities. Event Highlights: ₹30,00,000 worth of internship stipends. Six technical and non-technical competition tracks. Five exciting competition rounds. 36 finalist teams and 18 winning teams across six tracks. Three-month summer internship opportunities at Zetheta's Mumbai office. Interactive assessment games and AI-powered interviews. Live presentations before judging panels. 100% online competition. Event Details: Date: 15&ndash;18 January 2027 Mode: Online Team Size: 1&ndash;3 members Competition Tracks: Technical Tracks: HR-Thon: Human resources and recruitment technology. Invest-Thon: Investment and financial technology. Bank-a-Thon: Banking and financial services innovation. HealthTech: Technology-driven healthcare solutions. Ideathon Tracks: Fin-IdeaThon: Financial innovation and business ideas. Marketing Strategy IdeaThon: Marketing strategies, customer engagement and business growth. Stages and Rounds: Round 1: Common Assessment Games Participants will begin their ZECKATHON journey by playing two common assessment games: Prompt War Game. Virtual Risk Analyser. These games evaluate participants' analytical thinking, AI prompting skills, decision-making and risk assessment capabilities. Round 2: Track Selection &amp; Track-Specific Game Each team will select one of the six competition tracks and complete its corresponding track-specific game: HR-Thon: Zone In Invest-Thon: Two Truths &amp; AI Bank-a-Thon: Spot a Phish HealthTech: Spot the Bug Fin-IdeaThon: Portfolio Tetris Marketing Strategy IdeaThon : Escape Theta Round 3: Problem Statement Selection &amp; Solution Submission Teams will select a problem statement from their chosen track and develop an innovative, practical and impactful solution. Submission Requirements: Technical Tracks: GitHub repository and presentation deck. Ideathon Tracks: Presentation deck. Submission Deadline : Evening of 17 January 2027. Round 4: AI-Powered Interview Teams will undergo an AI-powered interview based on their submitted solutions. The interview will assess their problem understanding, reasoning, implementation approach, technical or business knowledge and ownership of their work. The top six teams from each track will advance to the grand finale. Round 5: Grand Finale &ndash; Live Judging The shortlisted finalist teams will present their solutions before a judging panel through Google Meet on 18 January 2027. Each team will receive 20 minutes: 5 minutes for the presentation. 15 minutes for questions and answers. The judging panel will select the top three teams from each competition track. Rewards and Internship Opportunities: Prizes per Winning Team, in Each Track: Winner: ₹2,50,000 First Runner-Up: ₹1,50,000 Second Runner-Up: ₹1,00,000 Total Stipend Value Per Track: ₹5,00,000 Total Stipend Value Across Six Tracks: ₹30,00,000 The prizes comprise three-month summer internships at Zetheta's Mumbai office, with aggregate stipends offered through a combination of cash stipends and Stock Appreciation Rights (SARs) of Zetheta. Additional cash prizes may be awarded at the discretion of Zetheta. Eligibility and Guidelines: No qualification restrictions for Round 1. Participants from technical and non-technical backgrounds are encouraged to participate. Teams can consist of one to three members. Each team may participate in only one competition track. All competition rounds will be conducted online. Rules and Regulations: All submissions must represent the team's original work. Plagiarism, unlicensed use of intellectual property or violations of competition rules may result in disqualification. Participants must adhere to the specified deadlines. Internship rewards are non-transferable and subject to Zetheta's internship policies.",
+    "organizer": "Zetheta Algorithms Pvt. Ltd",
+    "venue": "Online",
+    "mode": "Online",
+    "city": null,
+    "state": "online",
+    "country": null,
+    "start_date": "2026-12-23T00:00:00+05:30",
+    "end_date": "2027-02-17T23:59:00+05:30",
+    "registration_deadline": "2027-01-14T00:01:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 3,
+    "solo_allowed": true,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Arts, Commerce, Sciences & Others"
+    ],
+    "score": 75,
+    "matched_reasons": [
+      "🌐 **Accessible Online Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2026-12-28T09:07:35.242019+00:00"
   },
   {
     "id": "unstop:1886554",
@@ -1027,7 +1128,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.396801+00:00"
+    "discovered_at": "2026-12-28T09:07:35.241344+00:00"
   },
   {
     "id": "unstop:1891199",
@@ -1065,7 +1166,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.183506+00:00"
+    "discovered_at": "2026-12-28T09:07:33.932326+00:00"
   },
   {
     "id": "unstop:1881636",
@@ -1102,7 +1203,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.561893+00:00"
+    "discovered_at": "2026-12-28T09:07:36.340853+00:00"
   },
   {
     "id": "unstop:1878358",
@@ -1136,7 +1237,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.395994+00:00"
+    "discovered_at": "2026-12-28T09:07:35.239996+00:00"
   },
   {
     "id": "unstop:1883952",
@@ -1170,7 +1271,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.397722+00:00"
+    "discovered_at": "2026-12-28T09:07:36.340165+00:00"
   },
   {
     "id": "unstop:1886805",
@@ -1204,7 +1305,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.397038+00:00"
+    "discovered_at": "2026-12-28T09:07:35.241735+00:00"
   },
   {
     "id": "unstop:1881178",
@@ -1238,7 +1339,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.562000+00:00"
+    "discovered_at": "2026-12-28T09:07:36.341007+00:00"
   },
   {
     "id": "unstop:1893905",
@@ -1272,52 +1373,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.182736+00:00"
-  },
-  {
-    "id": "unstop:1877958",
-    "source": "Unstop",
-    "title": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
-    "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
-    "description": "Zetheta Algorithms Pvt. Ltd. presents ZECKATHON 2027, a national-level hackathon and ideathon bringing together aspiring developers, innovators, finance enthusiasts, business strategists and creative thinkers. Whether you belong to a technical or non-technical background, ZECKATHON offers you an opportunity to showcase your skills, solve real-world challenges and compete for valuable internship opportunities. Event Highlights: ₹30,00,000 worth of internship stipends. Six technical and non-technical competition tracks. Five exciting competition rounds. 36 finalist teams and 18 winning teams across six tracks. Three-month summer internship opportunities at Zetheta's Mumbai office. Interactive assessment games and AI-powered interviews. Live presentations before judging panels. 100% online competition. Event Details: Date: 15&ndash;18 January 2027 Mode: Online Team Size: 1&ndash;3 members Competition Tracks: Technical Tracks: HR-Thon: Human resources and recruitment technology. Invest-Thon: Investment and financial technology. Bank-a-Thon: Banking and financial services innovation. HealthTech: Technology-driven healthcare solutions. Ideathon Tracks: Fin-IdeaThon: Financial innovation and business ideas. Marketing Strategy IdeaThon: Marketing strategies, customer engagement and business growth. Stages and Rounds: Round 1: Common Assessment Games Participants will begin their ZECKATHON journey by playing two common assessment games: Prompt War Game. Virtual Risk Analyser. These games evaluate participants' analytical thinking, AI prompting skills, decision-making and risk assessment capabilities. Round 2: Track Selection &amp; Track-Specific Game Each team will select one of the six competition tracks and complete its corresponding track-specific game: HR-Thon: Zone In Invest-Thon: Two Truths &amp; AI Bank-a-Thon: Spot a Phish HealthTech: Spot the Bug Fin-IdeaThon: Portfolio Tetris Marketing Strategy IdeaThon : Escape Theta Round 3: Problem Statement Selection &amp; Solution Submission Teams will select a problem statement from their chosen track and develop an innovative, practical and impactful solution. Submission Requirements: Technical Tracks: GitHub repository and presentation deck. Ideathon Tracks: Presentation deck. Submission Deadline : Evening of 17 January 2027. Round 4: AI-Powered Interview Teams will undergo an AI-powered interview based on their submitted solutions. The interview will assess their problem understanding, reasoning, implementation approach, technical or business knowledge and ownership of their work. The top six teams from each track will advance to the grand finale. Round 5: Grand Finale &ndash; Live Judging The shortlisted finalist teams will present their solutions before a judging panel through Google Meet on 18 January 2027. Each team will receive 20 minutes: 5 minutes for the presentation. 15 minutes for questions and answers. The judging panel will select the top three teams from each competition track. Rewards and Internship Opportunities: Prizes per Winning Team, in Each Track: Winner: ₹2,50,000 First Runner-Up: ₹1,50,000 Second Runner-Up: ₹1,00,000 Total Stipend Value Per Track: ₹5,00,000 Total Stipend Value Across Six Tracks: ₹30,00,000 The prizes comprise three-month summer internships at Zetheta's Mumbai office, with aggregate stipends offered through a combination of cash stipends and Stock Appreciation Rights (SARs) of Zetheta. Additional cash prizes may be awarded at the discretion of Zetheta. Eligibility and Guidelines: No qualification restrictions for Round 1. Participants from technical and non-technical backgrounds are encouraged to participate. Teams can consist of one to three members. Each team may participate in only one competition track. All competition rounds will be conducted online. Rules and Regulations: All submissions must represent the team's original work. Plagiarism, unlicensed use of intellectual property or violations of competition rules may result in disqualification. Participants must adhere to the specified deadlines. Internship rewards are non-transferable and subject to Zetheta's internship policies.",
-    "organizer": "Zetheta Algorithms Pvt. Ltd",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-12-23T00:00:00+05:30",
-    "end_date": "2027-02-17T23:59:00+05:30",
-    "registration_deadline": "2027-02-14T00:01:00+05:30",
-    "min_team_size": 1,
-    "max_team_size": 3,
-    "solo_allowed": true,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate",
-      "Management",
-      "Arts, Commerce, Sciences & Others"
-    ],
-    "score": 75,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.397209+00:00"
+    "discovered_at": "2026-12-28T09:07:33.931789+00:00"
   },
   {
     "id": "devpost:32282",
     "source": "Devpost",
     "title": "UrbanForge: Engineering Tomorrow's Cities",
     "url": "https://urbanforge.devpost.com/",
-    "description": "Devpost hackathon. about 18 hours left",
+    "description": "Devpost hackathon. about 11 hours left",
     "organizer": "GlobalInnovationLeague",
     "venue": "Online",
     "mode": "Online",
@@ -1346,14 +1409,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.962934+00:00"
+    "discovered_at": "2026-12-28T09:07:39.456913+00:00"
   },
   {
     "id": "devpost:32231",
     "source": "Devpost",
     "title": "Zyrelyx Global AI Hackathon",
     "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-    "description": "Devpost hackathon. 4 days left",
+    "description": "Devpost hackathon. 3 days left",
     "organizer": "Zyrelyx",
     "venue": "Online",
     "mode": "Online",
@@ -1382,7 +1445,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.694982+00:00"
+    "discovered_at": "2026-12-28T09:07:39.219364+00:00"
   },
   {
     "id": "devpost:31893",
@@ -1418,7 +1481,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.694956+00:00"
+    "discovered_at": "2026-12-28T09:07:39.219330+00:00"
   },
   {
     "id": "devpost:32335",
@@ -1454,14 +1517,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.962938+00:00"
+    "discovered_at": "2026-12-28T09:07:39.456920+00:00"
   },
   {
     "id": "devpost:32228",
     "source": "Devpost",
     "title": "ConstructEd 2026",
     "url": "https://constructed-2026.devpost.com/",
-    "description": "Devpost hackathon. 1 day left",
+    "description": "Devpost hackathon. about 21 hours left",
     "organizer": "LeapOn",
     "venue": "Online",
     "mode": "Online",
@@ -1490,7 +1553,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.834171+00:00"
+    "discovered_at": "2026-12-28T09:07:39.317921+00:00"
   },
   {
     "id": "devpost:32230",
@@ -1526,7 +1589,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.834176+00:00"
+    "discovered_at": "2026-12-28T09:07:39.317928+00:00"
   },
   {
     "id": "devpost:32343",
@@ -1562,7 +1625,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.962956+00:00"
+    "discovered_at": "2026-12-28T09:07:39.456942+00:00"
   },
   {
     "id": "devpost:32197",
@@ -1598,7 +1661,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.694978+00:00"
+    "discovered_at": "2026-12-28T09:07:39.219358+00:00"
   },
   {
     "id": "devpost:32423",
@@ -1634,7 +1697,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.834151+00:00"
+    "discovered_at": "2026-12-28T09:07:39.317899+00:00"
   },
   {
     "id": "devpost:32296",
@@ -1670,7 +1733,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.962949+00:00"
+    "discovered_at": "2026-12-28T09:07:39.456932+00:00"
   },
   {
     "id": "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2",
@@ -1706,7 +1769,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:09.843732+00:00"
+    "discovered_at": "2026-12-28T09:07:40.283822+00:00"
   },
   {
     "id": "hackerearth:google-operations-center-codequest-front-end-developer-specialist",
@@ -1742,7 +1805,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:09.843736+00:00"
+    "discovered_at": "2026-12-28T09:07:40.283829+00:00"
   },
   {
     "id": "hackerearth:forge-2027",
@@ -1778,7 +1841,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:09.843726+00:00"
+    "discovered_at": "2026-12-28T09:07:40.283815+00:00"
   },
   {
     "id": "hackerearth:contextcon-remember-everything",
@@ -1814,7 +1877,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:09.843703+00:00"
+    "discovered_at": "2026-12-28T09:07:40.283789+00:00"
   },
   {
     "id": "devpost:30740",
@@ -1850,14 +1913,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.694986+00:00"
+    "discovered_at": "2026-12-28T09:07:39.219369+00:00"
   },
   {
     "id": "devpost:30764",
     "source": "Devpost",
     "title": "Syntax Summit",
     "url": "https://syntax-summit.devpost.com/",
-    "description": "Devpost hackathon. 18 days left",
+    "description": "Devpost hackathon. 17 days left",
     "organizer": "Student Organization",
     "venue": "Online",
     "mode": "Online",
@@ -1886,14 +1949,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.834187+00:00"
+    "discovered_at": "2026-12-28T09:07:39.317945+00:00"
   },
   {
     "id": "devpost:32026",
     "source": "Devpost",
     "title": "Open Agentic Web Challenge",
     "url": "https://cognizant-agenticweb.devpost.com/",
-    "description": "Devpost hackathon. 15 days left",
+    "description": "Devpost hackathon. 14 days left",
     "organizer": "Cognizant",
     "venue": "Online",
     "mode": "Online",
@@ -1922,7 +1985,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.694930+00:00"
+    "discovered_at": "2026-12-28T09:07:39.219302+00:00"
   },
   {
     "id": "devpost:31905",
@@ -1958,14 +2021,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.834184+00:00"
+    "discovered_at": "2026-12-28T09:07:39.317939+00:00"
   },
   {
     "id": "devpost:31571",
     "source": "Devpost",
     "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
     "url": "https://cloud9.devpost.com/",
-    "description": "Devpost hackathon. 16 days left",
+    "description": "Devpost hackathon. 15 days left",
     "organizer": "Cloud9",
     "venue": "Online",
     "mode": "Online",
@@ -1994,7 +2057,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.694964+00:00"
+    "discovered_at": "2026-12-28T09:07:39.219340+00:00"
   },
   {
     "id": "devpost:31886",
@@ -2030,14 +2093,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.694973+00:00"
+    "discovered_at": "2026-12-28T09:07:39.219352+00:00"
   },
   {
     "id": "devpost:32071",
     "source": "Devpost",
     "title": "AWS Partnerships re:Imagined - Agents and Automations Hackathon",
     "url": "https://awspartnerautomation.devpost.com/",
-    "description": "Devpost hackathon. 24 days left",
+    "description": "Devpost hackathon. 23 days left",
     "organizer": "Amazon",
     "venue": "Online",
     "mode": "Online",
@@ -2066,7 +2129,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.834194+00:00"
+    "discovered_at": "2026-12-28T09:07:39.317956+00:00"
   },
   {
     "id": "unstop:1879265",
@@ -2101,7 +2164,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.562594+00:00"
+    "discovered_at": "2026-12-28T09:07:36.341794+00:00"
   },
   {
     "id": "unstop:1882095",
@@ -2140,7 +2203,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.395825+00:00"
+    "discovered_at": "2026-12-28T09:07:35.239725+00:00"
   },
   {
     "id": "unstop:1866684",
@@ -2174,14 +2237,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.563204+00:00"
+    "discovered_at": "2026-12-28T09:07:36.342653+00:00"
   },
   {
     "id": "unstop:1879484",
     "source": "Unstop",
     "title": "QUESTCON CTF 27",
     "url": "https://unstop.com/hackathons/questcon-ctf-27-owasp-student-chapter-pccoe-1879484",
-    "description": "ENTER THE QUEST. MASTER THE DIGITAL FRONTIER. QUESTCON CTF 2027 is a Jeopardy-style Capture The Flag (CTF) competition organized by the OWASP PCCOE Student Chapter, Department of Computer Engineering, Pimpri Chinchwad College of Engineering, Pune , and supported by State Street and IITB Trust Lab . The competition provides cybersecurity enthusiasts with an opportunity to solve technical challenges, discover hidden flags and demonstrate their cybersecurity and problem-solving skills. Event Details Date: 23 January 2027 Reporting Time: 8:30 AM IST Competition Time: 9:00 AM &ndash; 6:00 PM IST Duration: 9 hours Mode: Offline Venue: PCCOE Campus, Akurdi, Pune Format: Jeopardy-style CTF Team Size: 1&ndash;5 members Registration Fee: ₹100 per team Registration Deadline: 22 January 2027 Challenge Domains Web Security Cryptography Digital Forensics Reverse Engineering Binary Exploitation Open-Source Intelligence (OSINT) Steganography AI Security Miscellaneous (MISC) Eligibility and Team Formation Beginners and experienced cybersecurity enthusiasts are welcome. Individual and team participation is allowed. Inter-college and inter-specialization teams are allowed. Each participant can register as part of only one team. Competition Format Participants will solve challenges across multiple cybersecurity domains and earn points by submitting correct flags. Teams can attempt challenges in any order. Final rankings will be determined through the competition scoreboard according to the official scoring rules. Cash Prize Pool &ndash; ₹45,000 Winner: ₹20,000 First Runner-Up: ₹15,000 Second Runner-Up: ₹10,000 All participants will receive participation certificates. Participant Requirements Participants must bring their own laptops and chargers. Participants must carry a valid identity card. Participants must report to the venue by 8:30 AM IST. Food and refreshments will be provided. Rules and Regulations Registration through Unstop is mandatory. Participants must compete using their registered teams. Sharing flags or challenge solutions between teams is strictly prohibited. Attacking the competition platform, infrastructure or other participants is prohibited. Participants must only interact with designated challenge environments. Any form of cheating, unfair practice or misconduct may result in immediate disqualification. Participants must follow all instructions and announcements from the organizing team. The decisions of the organizing committee regarding scoring, rankings, disqualification and disputes will be final and binding. Community and Updates Discord: https://discord.gg/9BpjC2TxeK WhatsApp: https://chat.whatsapp.com/I6Tjfb6vfgDAngbbjI3Xiy?s=cl&amp;p=a&amp;iam=2 Contact the Organizers Suyog Jadhav: +91 98813 92295 Sarthak Warale: +91 80103 60482 Tanishka Nikam: +91 96691 92828 Email: owasp@pccoepune.org Think Beyond Limits. Hack the Challenge. Capture the Flag.",
+    "description": "ENTER THE QUEST. MASTER THE DIGITAL FRONTIER. QUESTCON CTF 2027 is a Jeopardy-style Capture The Flag (CTF) competition organized by the OWASP PCCOE Student Chapter, Department of Computer Engineering, Pimpri Chinchwad College of Engineering, Pune , and supported by State Street and IITB Trust Lab . The competition provides cybersecurity enthusiasts with an opportunity to solve technical challenges, discover hidden flags and demonstrate their cybersecurity and problem-solving skills. Event Details Date: 23 January 2027 Reporting Time: 8:30 AM IST Competition Time: 9:00 AM &ndash; 6:00 PM IST Duration: 9 hours Mode: Offline Venue: PCCOE Campus, Akurdi, Pune Format: Jeopardy-style CTF Team Size: 1&ndash;5 members Registration Fee: ₹100 per team Registration Deadline: 22 January 2027 Challenge Domains Web Security Cryptography Digital Forensics Reverse Engineering Binary Exploitation Open-Source Intelligence (OSINT) Steganography AI Security Miscellaneous (MISC) Eligibility and Team Formation Beginners and experienced cybersecurity enthusiasts are welcome. Individual and team participation is allowed. Inter-college and inter-specialization teams are allowed. Each participant can register as part of only one team. Competition Format Participants will solve challenges across multiple cybersecurity domains and earn points by submitting correct flags. Teams can attempt challenges in any order. Final rankings will be determined through the competition scoreboard according to the official scoring rules. Cash Prize Pool &ndash; ₹45,000 Winner: ₹20,000 First Runner-Up: ₹15,000 Second Runner-Up: ₹10,000 All participants will receive participation certificates. Participant Requirements Participants must bring their own laptops and chargers. Participants must carry a valid identity card. Participants must report to the venue by 8:30 AM IST. Food and refreshments will be provided. Note: QUESTCON CTF 2027 also features a separate 24-hour international online CTF with a ₹15,000 prize pool on 23&ndash;24 January 2027. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Online registration : https://questcon.ctf7.com/ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; This Unstop listing is exclusively for in-person participation. Rules and Regulations Registration through Unstop is mandatory. Participants must compete using their registered teams. Sharing flags or challenge solutions between teams is strictly prohibited. Attacking the competition platform, infrastructure or other participants is prohibited. Participants must only interact with designated challenge environments. Any form of cheating, unfair practice or misconduct may result in immediate disqualification. Participants must follow all instructions and announcements from the organizing team. The decisions of the organizing committee regarding scoring, rankings, disqualification and disputes will be final and binding. Community and Updates Discord: https://discord.gg/9BpjC2TxeK WhatsApp: https://chat.whatsapp.com/I6Tjfb6vfgDAngbbjI3Xiy?s=cl&amp;p=a&amp;iam=2 Contact the Organizers Suyog Jadhav: +91 98813 92295 Sarthak Warale: +91 80103 60482 Tanishka Nikam: +91 96691 92828 Email: owasp@pccoepune.org Think Beyond Limits. Hack the Challenge. Capture the Flag.",
     "organizer": "OWASP Student Chapter PCCoE",
     "venue": "offline",
     "mode": "In-Person",
@@ -2207,7 +2270,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.183297+00:00"
+    "discovered_at": "2026-12-28T09:07:33.932004+00:00"
   },
   {
     "id": "unstop:1896163",
@@ -2246,7 +2309,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.181778+00:00"
+    "discovered_at": "2026-12-28T09:07:33.929807+00:00"
   },
   {
     "id": "unstop:1883949",
@@ -2285,7 +2348,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.561545+00:00"
+    "discovered_at": "2026-12-28T09:07:36.340373+00:00"
   },
   {
     "id": "unstop:1895289",
@@ -2318,14 +2381,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.182028+00:00"
+    "discovered_at": "2026-12-28T09:07:33.930123+00:00"
   },
   {
     "id": "devpost:32387",
     "source": "Devpost",
     "title": "Agora Edtech Sprint (HCM)",
     "url": "https://agora-edtech-sprint-hcm.devpost.com/",
-    "description": "Devpost hackathon. about 20 hours left",
+    "description": "Devpost hackathon. about 13 hours left",
     "organizer": "VisionTech",
     "venue": "Vietnam",
     "mode": "In-Person",
@@ -2353,7 +2416,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.962942+00:00"
+    "discovered_at": "2026-12-28T09:07:39.456926+00:00"
   },
   {
     "id": "unstop:1883172",
@@ -2392,7 +2455,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.395850+00:00"
+    "discovered_at": "2026-12-28T09:07:35.239764+00:00"
   },
   {
     "id": "unstop:1877961",
@@ -2427,7 +2490,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.182073+00:00"
+    "discovered_at": "2026-12-28T09:07:33.930829+00:00"
   },
   {
     "id": "unstop:1875904",
@@ -2466,7 +2529,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.561585+00:00"
+    "discovered_at": "2026-12-28T09:07:36.340431+00:00"
   },
   {
     "id": "unstop:1875971",
@@ -2505,7 +2568,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.561623+00:00"
+    "discovered_at": "2026-12-28T09:07:36.340486+00:00"
   },
   {
     "id": "unstop:1877348",
@@ -2544,7 +2607,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.561662+00:00"
+    "discovered_at": "2026-12-28T09:07:36.340540+00:00"
   },
   {
     "id": "unstop:1877356",
@@ -2583,7 +2646,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.561705+00:00"
+    "discovered_at": "2026-12-28T09:07:36.340587+00:00"
   },
   {
     "id": "unstop:1883068",
@@ -2620,7 +2683,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.397607+00:00"
+    "discovered_at": "2026-12-28T09:07:36.339964+00:00"
   },
   {
     "id": "unstop:1888216",
@@ -2657,7 +2720,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.396306+00:00"
+    "discovered_at": "2026-12-28T09:07:35.240536+00:00"
   },
   {
     "id": "unstop:1868952",
@@ -2696,7 +2759,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.563987+00:00"
+    "discovered_at": "2026-12-28T09:07:36.343309+00:00"
   },
   {
     "id": "unstop:1872189",
@@ -2732,7 +2795,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.396517+00:00"
+    "discovered_at": "2026-12-28T09:07:35.240879+00:00"
   },
   {
     "id": "unstop:1869009",
@@ -2768,7 +2831,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.396549+00:00"
+    "discovered_at": "2026-12-28T09:07:35.240934+00:00"
   },
   {
     "id": "unstop:1887116",
@@ -2804,46 +2867,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.396235+00:00"
-  },
-  {
-    "id": "unstop:1858148",
-    "source": "Unstop",
-    "title": "Evolvers Hyderabad Season 2",
-    "url": "https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148",
-    "description": "Evolvers Hyderabad Season 2 is an innovation-driven hackathon designed to bring together students, developers, designers, creators and aspiring entrepreneurs to identify real-world challenges and develop innovative solutions. The competition provides participants with an opportunity to demonstrate their technical skills, creativity, teamwork, problem-solving abilities and entrepreneurial thinking. Competition Structure The hackathon will be conducted in three rounds: Round 1 &ndash; Initial Screening (Online) Participants submit their ideas or proposed solutions in the abstract format. Submissions will be evaluated based on innovation and necessity. Shortlisted teams advance to Round 2. Round 2 &ndash; Development and Evaluation (Online) Shortlisted teams further develop their proposed solutions. Teams present their projects in PPT format using the given template and following the guidelines, including the implementation approach and expected impact. Evaluation will determine eligibility for the Grand Finale. Round 3 &ndash; Grand Finale (Offline) Finalist teams complete their respective websites, software, projects, etc. Finalist teams present their completed projects before the evaluation panel. Projects will be assessed on innovation, technical implementation, feasibility, presentation and overall impact. Winners will be announced based on the final evaluation. Eligibility Open to all students. Students from different colleges and universities can participate. Students from different branches and specialisations can form teams. Participants must provide accurate academic and contact information. All team members must complete the registration process. Team Formation Team size: 1&ndash;6 members. Inter-college teams: Allowed. Inter-specialisation teams: Allowed. Each participant can register with only one team. Problem Statements Open domain. Original ideas and innovative approaches are encouraged. Evaluation Criteria Submissions will be evaluated based on: Innovation and originality. Problem understanding. Technical feasibility and implementation. Practical applicability. Creativity and user impact. Presentation and clarity. Rules and Regulations All submissions must be original work created by the participating team. Plagiarism, copied projects and fraudulent submissions are strictly prohibited. Teams must follow the announced submission guidelines and deadlines. Every team member must contribute meaningfully to the project. Any form of misconduct or unfair practice may result in disqualification. Decisions made by the organising committee and evaluation panel will be final. Participants must provide genuine information during registration. The organisers reserve the right to modify the schedule or competition guidelines when necessary, with prior communication to participants. Important Information Round 1: 11th February 2027, 12:00 AM IST to 20th February 2027, 11:59 PM IST. Round 2: 6th March 2027 to 26th March 2027. Grand Finale: 29th May 2027. Exact venues, submission requirements and round durations will be communicated through official EVOLVERS channels. Organised by Evolvers Hyderabad Where Ideas Evolve Into Impact.",
-    "organizer": "Evolvers Hyderabad",
-    "venue": "hybrid",
-    "mode": "In-Person",
-    "city": null,
-    "state": "hybrid",
-    "country": null,
-    "start_date": "2026-12-12T00:00:00+05:30",
-    "end_date": "2027-01-26T23:59:00+05:30",
-    "registration_deadline": "2027-01-26T23:59:00+05:30",
-    "min_team_size": 1,
-    "max_team_size": 6,
-    "solo_allowed": true,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate",
-      "Management",
-      "Medical",
-      "Law",
-      "Arts, Commerce, Sciences & Others"
-    ],
-    "score": 50,
-    "matched_reasons": [
-      "🌐 **Accessible In-Person Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.563625+00:00"
+    "discovered_at": "2026-12-28T09:07:35.240417+00:00"
   },
   {
     "id": "unstop:1889873",
@@ -2876,14 +2900,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.183630+00:00"
+    "discovered_at": "2026-12-28T09:07:35.238775+00:00"
   },
   {
     "id": "devpost:31108",
     "source": "Devpost",
     "title": "InnovArt 2027: Art and Technology Hack Day",
     "url": "https://innovart2027.devpost.com/",
-    "description": "Devpost hackathon. 6 days left",
+    "description": "Devpost hackathon. 5 days left",
     "organizer": "Binnovative",
     "venue": "Online",
     "mode": "Online",
@@ -2911,14 +2935,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.834191+00:00"
+    "discovered_at": "2026-12-28T09:07:39.317950+00:00"
   },
   {
     "id": "devpost:32134",
     "source": "Devpost",
     "title": "Dev Winter of Creativity",
     "url": "https://devwoc.devpost.com/",
-    "description": "Devpost hackathon. 1 day left",
+    "description": "Devpost hackathon. about 13 hours left",
     "organizer": "Hackspire AI",
     "venue": "Online",
     "mode": "Online",
@@ -2946,7 +2970,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.962914+00:00"
+    "discovered_at": "2026-12-28T09:07:39.456893+00:00"
   },
   {
     "id": "devpost:32103",
@@ -2979,7 +3003,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.694990+00:00"
+    "discovered_at": "2026-12-28T09:07:39.219374+00:00"
   },
   {
     "id": "devpost:32062",
@@ -3014,7 +3038,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.962946+00:00"
+    "discovered_at": "2026-12-28T09:07:39.456937+00:00"
   },
   {
     "id": "devpost:30455",
@@ -3049,7 +3073,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.694969+00:00"
+    "discovered_at": "2026-12-28T09:07:39.219347+00:00"
   },
   {
     "id": "devpost:30359",
@@ -3084,14 +3108,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.962952+00:00"
+    "discovered_at": "2026-12-28T09:07:39.456949+00:00"
   },
   {
     "id": "devpost:32340",
     "source": "Devpost",
     "title": "NUS FinTech Summit 2027",
     "url": "https://nus-fintech-summit-2027.devpost.com/",
-    "description": "Devpost hackathon. 16 days left",
+    "description": "Devpost hackathon. 15 days left",
     "organizer": "NUS Fintech Society",
     "venue": "Online",
     "mode": "Online",
@@ -3117,7 +3141,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.962959+00:00"
+    "discovered_at": "2026-12-28T09:07:39.456954+00:00"
   },
   {
     "id": "devpost:31873",
@@ -3152,14 +3176,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.834198+00:00"
+    "discovered_at": "2026-12-28T09:07:39.317962+00:00"
   },
   {
     "id": "devpost:32060",
     "source": "Devpost",
     "title": "Silicon Valley Buildathon",
     "url": "https://silicon-valley-buildathon.devpost.com/",
-    "description": "Devpost hackathon. 1 day left",
+    "description": "Devpost hackathon. about 20 hours left",
     "organizer": "Silicon Hacks Team",
     "venue": "Online",
     "mode": "Online",
@@ -3187,7 +3211,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:08.834180+00:00"
+    "discovered_at": "2026-12-28T09:07:39.317933+00:00"
   },
   {
     "id": "unstop:1857225",
@@ -3222,7 +3246,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.397307+00:00"
+    "discovered_at": "2026-12-28T09:07:35.242202+00:00"
   },
   {
     "id": "unstop:1889920",
@@ -3259,7 +3283,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.183036+00:00"
+    "discovered_at": "2026-12-28T09:07:33.931467+00:00"
   },
   {
     "id": "unstop:1888373",
@@ -3296,7 +3320,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.396278+00:00"
+    "discovered_at": "2026-12-28T09:07:35.240488+00:00"
   },
   {
     "id": "unstop:1883353",
@@ -3331,7 +3355,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.396618+00:00"
+    "discovered_at": "2026-12-28T09:07:35.241043+00:00"
   },
   {
     "id": "unstop:1881869",
@@ -3370,7 +3394,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.182188+00:00"
+    "discovered_at": "2026-12-28T09:07:33.930302+00:00"
   },
   {
     "id": "unstop:1884813",
@@ -3407,7 +3431,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.397475+00:00"
+    "discovered_at": "2026-12-28T09:07:35.242484+00:00"
   },
   {
     "id": "unstop:1884677",
@@ -3440,7 +3464,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.397582+00:00"
+    "discovered_at": "2026-12-28T09:07:36.339897+00:00"
   },
   {
     "id": "unstop:1881319",
@@ -3479,40 +3503,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:02.181925+00:00"
-  },
-  {
-    "id": "unstop:1877113",
-    "source": "Unstop",
-    "title": "आRAMBH",
-    "url": "https://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-1877113",
-    "description": "Imagine. Innovate. Build Beyond Limits. Organised by Catalyst Crew Dev Community Every great innovation begins with an idea. But can you turn that idea into a working solution when faced with an unexpected challenge? Welcome to AARAMBH, a national-level online hackathon bringing together developers, innovators and problem-solvers from across India to create technology-driven solutions for real-world challenges. AARAMBH is designed to test more than just your coding skills. It challenges your creativity, technical knowledge, teamwork and ability to adapt. The Challenge AARAMBH follows a unique three-round structure: Round 1 &ndash; Idea Blueprint (Qualifier) Present your innovative idea through a structured PPT/PDF covering the problem statement, proposed solution, key features, technology stack and implementation plan. Round 2 &ndash; Mentorship &amp; Feature Unlock Receive expert feedback on your idea and take on a surprise technical challenge! Each shortlisted participant must pay a mandatory participation fee of ₹49 per person to confirm their team's entry into Round 2. Each confirmed team will then receive a randomly assigned feature that must be integrated into its final project. Round 3 &ndash; 24-Hour Build Finale Turn your idea into reality in an intensive 24-hour online development challenge. Build your solution, integrate the assigned feature and demonstrate your technical capabilities. Hackathon Tracks LearnLoop &ndash; EdTech &amp; Student Life Civic &amp; Community Impact &ndash; Technology for Social Good FinSmart &ndash; Finance, Productivity &amp; Business Tools HealthHive &ndash; Health, Wellness &amp; Accessibility DevForge &ndash; Developer Tools &amp; Automation Who Can Participate? Students and aspiring developers from across India. Early-career technology enthusiasts. Inter-college and interdisciplinary teams are welcome. What to Expect? Solve real-world problems through technology. Receive expert mentorship and technical guidance. Experience an exciting Feature Unlock challenge. Participate in a 24-hour development finale. Connect with developers and innovators. Earn digital certificates and recognition. Rules &amp; Regulations &ndash; AARAMBH Each team must consist of 2&ndash;4 members. Individual participation is not allowed. Joining the official AARAMBH WhatsApp group is mandatory for all participants. Participants must provide accurate registration details. The team leader will be responsible for communication. All projects must be original. Plagiarism and submission of pre-built projects are strictly prohibited. AI tools and open-source resources are permitted with proper disclosure and attribution. Participants must follow all round-wise guidelines, submission formats and deadlines. Late submissions may not be accepted. The Feature Unlock assigned in Round 2 is mandatory for the final round. Participants must maintain professional conduct. Misconduct, harassment or spam may lead to disqualification. Organisers reserve the right to modify event schedules, guidelines or arrangements when necessary. The Organising Committee's decision shall be FINAL and BINDING in all matters related to AARAMBH, including eligibility, evaluation, disputes and disqualification. Your Idea. Your Team. Your Beginning. One idea. Three rounds. One unexpected twist. Twenty-four hours to build something extraordinary. Are you ready to take the first step? Register for AARAMBH and turn your imagination into innovation! Organised by Catalyst Crew Dev Community.",
-    "organizer": "Catalyst Crew Dev Community",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2026-12-21T17:00:00+05:30",
-    "end_date": "2027-02-07T10:00:00+05:30",
-    "registration_deadline": "2027-01-29T00:00:00+05:30",
-    "min_team_size": 2,
-    "max_team_size": 4,
-    "solo_allowed": false,
-    "eligibility": "Open to college students & coders",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "All"
-    ],
-    "score": 40,
-    "matched_reasons": [
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.563721+00:00"
+    "discovered_at": "2026-12-28T09:07:33.929970+00:00"
   },
   {
     "id": "unstop:1881125",
@@ -3547,7 +3538,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.562170+00:00"
+    "discovered_at": "2026-12-28T09:07:36.341263+00:00"
   },
   {
     "id": "unstop:1868404",
@@ -3586,7 +3577,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:06.562042+00:00"
+    "discovered_at": "2026-12-28T09:07:36.341068+00:00"
   },
   {
     "id": "unstop:1882198",
@@ -3625,6 +3616,6 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2026-12-28T01:52:04.395757+00:00"
+    "discovered_at": "2026-12-28T09:07:35.239621+00:00"
   }
 ]

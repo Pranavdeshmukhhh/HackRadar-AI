@@ -6739,5 +6739,41 @@
     "last_notified": "2026-12-27T21:44:56.176663+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1897033": {
+    "title": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+    "url": "https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-28T09:07:41.844547+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1897019": {
+    "title": "HealthTech 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+    "url": "https://unstop.com/hackathons/healthtech-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897019",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-28T09:07:41.844547+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1897001": {
+    "title": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+    "url": "https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-28T09:07:41.844547+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1896967": {
+    "title": "Invest-Thon 2027 | Hackathon by Zetheta | ₹5,00,000 Worth of Internship Stipends",
+    "url": "https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-28T09:07:41.844547+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

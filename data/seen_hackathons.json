@@ -6883,5 +6883,41 @@
     "last_notified": "2026-12-29T03:21:50.898983+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1901019": {
+    "title": "Sudo Code",
+    "url": "https://unstop.com/hackathons/sudo-code-anil-neerukonda-institute-of-technology-and-sciences-1901019",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T11:53:46.582169+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:31734": {
+    "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
+    "url": "https://305codefestdec2026.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-29T11:53:46.582169+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1899284": {
+    "title": "DEVWARS",
+    "url": "https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T11:53:46.582169+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1844684": {
+    "title": "CodeStorm",
+    "url": "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1844684",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T11:53:46.582169+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

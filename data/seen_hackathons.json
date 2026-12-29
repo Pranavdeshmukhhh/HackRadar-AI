@@ -6919,5 +6919,113 @@
     "last_notified": "2026-12-29T11:53:46.582169+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1901536": {
+    "title": "Code Club Online Assessment (SY and TY)",
+    "url": "https://unstop.com/hackathons/code-club-online-assessment-sy-and-ty-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1901536",
+    "score": 100,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T19:28:22.551790+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1901496": {
+    "title": "CyberSecurity Innovation Challenge 2.0",
+    "url": "https://unstop.com/hackathons/cybersecurity-innovation-challenge-20-cyber-security-innovation-challenge-20-pimpri-chinchwad-college-of-engi-1901496",
+    "score": 100,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T19:28:22.551790+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1901539": {
+    "title": "Prompt to Prototype Hackathon",
+    "url": "https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T19:28:22.551790+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1901533": {
+    "title": "Build with AI Hackahton",
+    "url": "https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T19:28:22.551790+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1902420": {
+    "title": "Skillinf Open Challenge 2027",
+    "url": "https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T19:28:22.551790+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1901174": {
+    "title": "Sudo Code",
+    "url": "https://unstop.com/hackathons/sudo-code-inventum-anil-neerukonda-institute-of-technology-and-sciences-1901174",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T19:28:22.551790+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1899652": {
+    "title": "Build for Viksit Bharat",
+    "url": "https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T19:28:22.551790+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1902457": {
+    "title": "Codeft 7.0",
+    "url": "https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ait-pune-1902457",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T19:28:22.551790+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1902873": {
+    "title": "Grand Hackathon – Technovation 2027",
+    "url": "https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T19:28:22.551790+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1902670": {
+    "title": "Hackers Inside",
+    "url": "https://unstop.com/hackathons/hackers-inside-ganeshi-lal-bajaj-institute-of-technology-and-management-glbitm-greater-noida-1902670",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T19:28:22.551790+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1899209": {
+    "title": "HackSync 2027 -24 hour hackathon",
+    "url": "https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T19:28:22.551790+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1875905": {
+    "title": "DataVerse 2.0",
+    "url": "https://unstop.com/hackathons/dataverse-20-kiet-deemed-to-univeristy-1875905",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-29T19:28:22.551790+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

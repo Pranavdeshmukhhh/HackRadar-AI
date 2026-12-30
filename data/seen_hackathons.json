@@ -7027,5 +7027,14 @@
     "last_notified": "2026-12-29T19:28:22.551790+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "devpost:31641": {
+    "title": "AGENTRA 2K26",
+    "url": "https://agentra-2k26.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2026-12-30T08:52:07.970357+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

@@ -7036,5 +7036,14 @@
     "last_notified": "2026-12-30T08:52:07.970357+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1882664": {
+    "title": "AndroForge '27",
+    "url": "https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-30T16:44:15.735710+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

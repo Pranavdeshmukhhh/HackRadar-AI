@@ -9,7 +9,7 @@
 |:---:|:---:|:---:|:---:|:---:|
 | **100** | **2** | **89** | **69** | **69** |
 
-*Last Updated:* **2026-12-30 12:58 AM IST** (`2026-12-29 19:28 UTC`)
+*Last Updated:* **2026-12-30 06:33 AM IST** (`2026-12-30 01:03 UTC`)
 
 ---
 
@@ -97,7 +97,7 @@
 | **`50`** | [Hackers Inside](https://unstop.com/hackathons/hackers-inside-ganeshi-lal-bajaj-institute-of-technology-and-management-glbitm-greater-noida-1902670) | 🏢 hybrid | ✅ Solo | `2027-01-31T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/hackers-inside-ganeshi-lal-bajaj-institute-of-technology-and-management-glbitm-greater-noida-1902670) |
 | **`50`** | [SSOJet Hackathon India 2027: Build a B2B SaaS App](https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873) | 🌐 Online | ✅ Solo | `2027-02-21T23:59:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873) |
 | **`50`** | [InnovArt 2027: Art and Technology Hack Day](https://innovart2027.devpost.com/) | 🌐 Online | ✅ Solo | `Aug 23, 2026 - Jan 02, 2027` | Music/Art, Beginner Friendly | Devpost | [Register](https://innovart2027.devpost.com/) |
-| **`50`** | [Dev Winter of Creativity](https://devwoc.devpost.com/) | 🌐 Online | ✅ Solo | `Dec 02 - 29, 2026` | Enterprise, Low/No Code | Devpost | [Register](https://devwoc.devpost.com/) |
+| **`50`** | [Dev Winter of Creativity](https://devwoc.devpost.com/) | 🌐 Online | ✅ Solo | `Dec 02 - 30, 2026` | Enterprise, Low/No Code | Devpost | [Register](https://devwoc.devpost.com/) |
 | **`50`** | [Syntax Hacks 2026](https://syntax-hacks-2026.devpost.com/) | 🌐 Online | ✅ Solo | `Dec 14, 2026 - Jan 17, 2027` | Open Ended | Devpost | [Register](https://syntax-hacks-2026.devpost.com/) |
 | **`50`** | [CodeTheCure Winter Hackathon: Advancing the Future of Oncology](https://codethecure-winter-hackathon.devpost.com/) | 🌐 Online | ✅ Solo | `Dec 19, 2026 - Jan 06, 2027` | Education, Health | Devpost | [Register](https://codethecure-winter-hackathon.devpost.com/) |
 | **`50`** | [Cosmo Hacks 2026](https://cosmohacks.devpost.com/) | 🌐 Online | ✅ Solo | `Dec 19, 2026 - Jan 18, 2027` | Beginner Friendly, Open E... | Devpost | [Register](https://cosmohacks.devpost.com/) |
@@ -1166,7 +1166,7 @@
 - **Platform:** `Devpost` | **Priority Score:** `50/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
-- **Registration Deadline:** `Dec 02 - 29, 2026`
+- **Registration Deadline:** `Dec 02 - 30, 2026`
 - **Prize Pool:** `$ 0`
 - **Tracks:** Enterprise, Low/No Code, Productivity
 - **Organizer:** Hackspire AI

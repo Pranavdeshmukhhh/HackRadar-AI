@@ -7045,5 +7045,113 @@
     "last_notified": "2026-12-30T16:44:15.735710+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1906840": {
+    "title": "HACKATHON- BEYOND AI VERSE",
+    "url": "https://unstop.com/hackathons/hackathon-beyond-ai-verse-dnyanvilas-college-of-engineering-pune-1906840",
+    "score": 85,
+    "source": "Unstop",
+    "last_notified": "2026-12-31T11:48:31.016631+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1903973": {
+    "title": "Bharat Edge Builders 2027",
+    "url": "https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-31T11:48:31.016631+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1906228": {
+    "title": "OrangeCat Hiring Hackathon 2027 – Build Sovereign AI for India",
+    "url": "https://unstop.com/hackathons/orangecat-hiring-hackathon-2027-build-sovereign-ai-for-india-orangecat-technologies-1906228",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-31T11:48:31.016631+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1907549": {
+    "title": "Vibe Coding Hackathon 2027",
+    "url": "https://unstop.com/hackathons/vibe-coding-hackathon-2027-builderunionlabs-1907549",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-31T11:48:31.016631+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1905771": {
+    "title": "AdaptBuildX",
+    "url": "https://unstop.com/hackathons/adaptbuildx-campus-code-1905771",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2026-12-31T11:48:31.016631+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1905076": {
+    "title": "Zenith",
+    "url": "https://unstop.com/hackathons/zenith-army-institute-of-technology-ait-pune-1905076",
+    "score": 65,
+    "source": "Unstop",
+    "last_notified": "2026-12-31T11:48:31.016631+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1906626": {
+    "title": "Robotic Innovation Challenge",
+    "url": "https://unstop.com/hackathons/robotic-innovation-challenge-technovation-2027-career-point-cp-university-kota-1906626",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-31T11:48:31.016631+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1906593": {
+    "title": "Project Expo",
+    "url": "https://unstop.com/hackathons/project-expo-technovation-2027-career-point-cp-university-kota-1906593",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2026-12-31T11:48:31.016631+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1906319": {
+    "title": "Parallax - Quantitative Trading Challenge",
+    "url": "https://unstop.com/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2026-12-31T11:48:31.016631+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:27097": {
+    "title": "evensonarisnord",
+    "url": "https://evensonarisnord.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-31T11:48:31.016631+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1905339": {
+    "title": "HackXelerate ’27 – National Level 24-Hour Hackathon",
+    "url": "https://unstop.com/hackathons/hackxelerate-27-national-level-24-hour-hackathon-kpr-institution-of-engineering-and-technology-1905339",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-31T11:48:31.016631+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
+  },
+  "unstop:1906321": {
+    "title": "Navonmesh 27",
+    "url": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2026-12-31T11:48:31.016631+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

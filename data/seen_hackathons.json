@@ -7153,5 +7153,14 @@
     "last_notified": "2026-12-31T11:48:31.016631+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "devpost:32495": {
+    "title": "BeyondTomorrow Summit",
+    "url": "https://beyondtomorrow-summit.devpost.com/",
+    "score": 50,
+    "source": "Devpost",
+    "last_notified": "2026-12-31T19:19:22.630607+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }

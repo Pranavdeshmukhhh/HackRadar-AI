@@ -7162,5 +7162,50 @@
     "last_notified": "2026-12-31T19:19:22.630607+00:00",
     "is_nagpur_local": false,
     "solo_allowed": true
+  },
+  "unstop:1908207": {
+    "title": "MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agents",
+    "url": "https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2027-01-01T09:06:03.983402+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1907017": {
+    "title": "QuillCTF January 2027",
+    "url": "https://unstop.com/hackathons/quillctf-january-2027-quillaudits-1907017",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2027-01-01T09:06:03.983402+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "devpost:31134": {
+    "title": "MACHINE AGE",
+    "url": "https://machineage.devpost.com/",
+    "score": 75,
+    "source": "Devpost",
+    "last_notified": "2027-01-01T09:06:03.983402+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "hackerearth:tata-innfuze-2027": {
+    "title": "Tata InnFuze 2027",
+    "url": "https://www.hackerearth.com/challenges/hackathon/tata-innfuze-2027/",
+    "score": 75,
+    "source": "HackerEarth",
+    "last_notified": "2027-01-01T09:06:03.983402+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1895527": {
+    "title": "Tesseract-2027",
+    "url": "https://unstop.com/hackathons/tesseract-2027-parsec-70-iit-dharwad-1895527",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2027-01-01T09:06:03.983402+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

@@ -7,9 +7,9 @@
 ### 📊 Quick Metrics
 | Total Qualified | 📍 Nagpur Local | 👤 Solo-Friendly | 🌐 Online/Virtual | ⭐ High Priority (60+ pts) |
 |:---:|:---:|:---:|:---:|:---:|
-| **69** | **3** | **59** | **38** | **54** |
+| **72** | **2** | **61** | **38** | **57** |
 
-*Last Updated:* **2027-01-01 02:36 PM IST** (`2027-01-01 09:06 UTC`)
+*Last Updated:* **2027-01-01 11:21 PM IST** (`2027-01-01 17:51 UTC`)
 
 ---
 
@@ -17,7 +17,6 @@
 
 | Score | Title | Mode / Venue | Solo? | Deadline | Tracks | Source | Action |
 |:---:|:---|:---|:---:|:---|:---|:---:|:---:|
-| **`105`** | [Wellness Vault – National Health-Tech Hackathon - ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity](https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657) | 📍 **Nagpur** | ✅ Solo | `2027-01-02T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657) |
 | **`105`** | [Maharashtra Student Innovation Hackathon 2027 ](https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838) | 📍 **Nagpur** | ✅ Solo | `2027-01-20T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838) |
 | **`105`** | [AXIS'27 - Central India's Largest Technical Fest - VNIT Nagpur](https://axisvnit.in) | 📍 **Nagpur** | ✅ Solo | `TBA` | Software, Web Development | CollegePortal | [Register](https://axisvnit.in) |
 | **`100`** | [FirstCheq's Build with AI challenge -- Entrepreneurship Cell](https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683) | 🏢 hybrid | ✅ Solo | `2027-01-10T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683) |
@@ -27,9 +26,9 @@
 | **`75`** | [Prompt to Prototype Hackathon](https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539) | 🌐 Online | ✅ Solo | `2027-01-03T23:59:20+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539) |
 | **`75`** | [Build with AI Hackahton](https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533) | 🌐 Online | ✅ Solo | `2027-01-03T23:59:43+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533) |
 | **`75`** | [Bharat Edge Builders 2027](https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973) | 🌐 Online | ✅ Solo | `2027-01-04T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973) |
-| **`75`** | [Aurora 3.0](https://unstop.com/hackathons/aurora-30-parsec-70-iit-dharwad-1877963) | 🏢 hybrid | ✅ Solo | `2027-01-04T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/aurora-30-parsec-70-iit-dharwad-1877963) |
 | **`75`** | [Skillinf Open Challenge 2027](https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420) | 🌐 Online | ✅ Solo | `2027-01-05T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420) |
 | **`75`** | [MechNova: New Year Edition](https://unstop.com/hackathons/mechnova-new-year-edition-vellore-institute-of-technology-vit-chennai-1894842) | 🏢 hybrid | ✅ Solo | `2027-01-06T12:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/mechnova-new-year-edition-vellore-institute-of-technology-vit-chennai-1894842) |
+| **`75`** | [Aurora 3.0](https://unstop.com/hackathons/aurora-30-parsec-70-iit-dharwad-1877963) | 🏢 hybrid | ✅ Solo | `2027-01-07T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/aurora-30-parsec-70-iit-dharwad-1877963) |
 | **`75`** | [Grand Hackathon – Technovation 2027](https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873) | 🌐 Online | ✅ Solo | `2027-01-08T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873) |
 | **`75`** | [Sudo Code](https://unstop.com/hackathons/sudo-code-inventum-anil-neerukonda-institute-of-technology-and-sciences-1901174) | 🌐 Online | ✅ Solo | `2027-01-08T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/sudo-code-inventum-anil-neerukonda-institute-of-technology-and-sciences-1901174) |
 | **`75`** | [Zenithon 2.0 – Zenith of Hacks Burst of Ideas](https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302) | 🏢 hybrid | ✅ Solo | `2027-01-08T23:59:00+05:30` | Engineering Students, Und... | Unstop | [Register](https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302) |
@@ -38,24 +37,24 @@
 | **`75`** | [Singularity 2.0](https://unstop.com/hackathons/singularity-20-parsec-70-iit-dharwad-1877801) | 🏢 hybrid | ✅ Solo | `2027-01-11T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/singularity-20-parsec-70-iit-dharwad-1877801) |
 | **`75`** | [Starquest](https://unstop.com/hackathons/starquest-parsec-70-iit-dharwad-1877977) | 🏢 hybrid | ✅ Solo | `2027-01-12T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/starquest-parsec-70-iit-dharwad-1877977) |
 | **`75`** | [SynapseForge 2026: Autonomous AI & Code Sprint](https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661) | 🌐 Online | ✅ Solo | `2027-01-13T16:01:06+05:30` | Experienced Professionals... | Unstop | [Register](https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661) |
-| **`75`** | [CodeStorm X – AI Cybersecurity Open Innovation Hackathon](https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876) | 🌐 Online | ✅ Solo | `2027-01-13T23:59:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876) |
 | **`75`** | [MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agents](https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207) | 🌐 Online | ✅ Solo | `2027-01-14T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207) |
 | **`75`** | [Marketing Strategy IdeaThon 2027 - Hackathon by Zetheta - ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/marketing-strategy-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorith-1897053) | 🌐 Online | ✅ Solo | `2027-01-14T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/marketing-strategy-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorith-1897053) |
 | **`75`** | [Fin-IdeaThon 2027 - Hackathon by Zetheta - ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033) | 🌐 Online | ✅ Solo | `2027-01-14T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033) |
 | **`75`** | [HealthTech 2027 - Hackathon by Zetheta - ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/healthtech-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897019) | 🌐 Online | ✅ Solo | `2027-01-14T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/healthtech-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897019) |
 | **`75`** | [Bank-a-Thon 2027 - Hackathon by Zetheta - ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001) | 🌐 Online | ✅ Solo | `2027-01-14T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001) |
 | **`75`** | [Invest-Thon 2027 - Hackathon by Zetheta - ₹30,00,000 Worth of Internship Stipends](https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967) | 🌐 Online | ✅ Solo | `2027-01-14T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967) |
+| **`75`** | [National Space Hackathon 2027](https://unstop.com/hackathons/national-space-hackathon-2027-tryst-iit-delhi-1909340) | 🌐 Online | ✅ Solo | `2027-01-15T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/national-space-hackathon-2027-tryst-iit-delhi-1909340) |
 | **`75`** | [Bengaluru Hacks 2027](https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199) | 🌐 Online | ✅ Solo | `2027-01-17T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199) |
-| **`75`** | [Build for Viksit Bharat](https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652) | 🌐 Online | ✅ Solo | `2027-01-20T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652) |
 | **`75`** | [Ignition: online project competition, January 2027](https://unstop.com/hackathons/ignition-online-project-competition-january-2027-onewho-1899726) | 🌐 Online | ✅ Solo | `2027-01-20T23:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/ignition-online-project-competition-january-2027-onewho-1899726) |
 | **`75`** | [KU Hackathon 2027 : A 24-Hour Non-Stop Innovation Challenge](https://unstop.com/hackathons/ku-hackathon-2027-a-24-hour-non-stop-innovation-challenge-kalinga-university-raipur-1878358) | 🏢 hybrid | ✅ Solo | `2027-01-21T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/ku-hackathon-2027-a-24-hour-non-stop-innovation-challenge-kalinga-university-raipur-1878358) |
 | **`75`** | [Codeft 7.0](https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ait-pune-1902457) | 🏢 hybrid | ✅ Solo | `2027-01-23T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ait-pune-1902457) |
+| **`75`** | [Build for Viksit Bharat](https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652) | 🌐 Online | ✅ Solo | `2027-01-24T23:59:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652) |
 | **`75`** | [QuillCTF January 2027](https://unstop.com/hackathons/quillctf-january-2027-quillaudits-1907017) | 🌐 Online | ✅ Solo | `2027-01-28T23:59:00+05:30` | Experienced Professionals... | Unstop | [Register](https://unstop.com/hackathons/quillctf-january-2027-quillaudits-1907017) |
 | **`75`** | [Speed Demon II: Golden Gate Grand Prix](https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258) | 🌐 Online | ✅ Solo | `2027-01-30T20:30:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258) |
 | **`75`** | [HACKAXIOS 2K27](https://unstop.com/hackathons/hackaxios-2k27-indian-institute-of-information-technology-iiit-bhopal-1898100) | 🌐 Online | ✅ Solo | `2027-01-30T23:59:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/hackaxios-2k27-indian-institute-of-information-technology-iiit-bhopal-1898100) |
 | **`75`** | [OrangeCat Hiring Hackathon 2027 – Build Sovereign AI for India](https://unstop.com/hackathons/orangecat-hiring-hackathon-2027-build-sovereign-ai-for-india-orangecat-technologies-1906228) | 🌐 Online | ✅ Solo | `2027-01-31T00:01:00+05:30` | Experienced Professionals... | Unstop | [Register](https://unstop.com/hackathons/orangecat-hiring-hackathon-2027-build-sovereign-ai-for-india-orangecat-technologies-1906228) |
-| **`75`** | [AdaptBuildX](https://unstop.com/hackathons/adaptbuildx-campus-code-1905771) | 🌐 Online | ✅ Solo | `2027-02-04T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/adaptbuildx-campus-code-1905771) |
-| **`75`** | [DevSprint India Hackathon](https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905) | 🌐 Online | ✅ Solo | `2027-02-06T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905) |
+| **`75`** | [AdaptBuildX](https://unstop.com/hackathons/adaptbuildx-campus-code-1905771) | 🌐 Online | ✅ Solo | `2027-02-04T23:59:19+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/adaptbuildx-campus-code-1905771) |
+| **`75`** | [DevSprint India Hackathon](https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905) | 🌐 Online | ✅ Solo | `2027-02-06T23:59:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905) |
 | **`75`** | [FORGE 2027](https://www.hackerearth.com/challenges/hackathon/forge-2027/) | 🌐 Online | ✅ Solo | `Feb 14, 2027` | Software, AI/ML | HackerEarth | [Register](https://www.hackerearth.com/challenges/hackathon/forge-2027/) |
 | **`75`** | [MACHINE AGE](https://machineage.devpost.com/) | 🌐 Online | ✅ Solo | `Jan 01 - Mar 31, 2027` | Machine Learning/AI | Devpost | [Register](https://machineage.devpost.com/) |
 | **`75`** | [ContextCon: Remember Everything](https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/) | 🌐 Online | ✅ Solo | `Jan 17, 2027` | Software, AI/ML | HackerEarth | [Register](https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/) |
@@ -66,18 +65,21 @@
 | **`65`** | [Navonmesh 27](https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321) | 🌐 Online | 👥 Team | `2027-02-27T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321) |
 | **`60`** | [Robotic Innovation Challenge](https://unstop.com/hackathons/robotic-innovation-challenge-technovation-2027-career-point-cp-university-kota-1906626) | 🏢 offline | ✅ Solo | `2027-01-07T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/robotic-innovation-challenge-technovation-2027-career-point-cp-university-kota-1906626) |
 | **`60`** | [Project Expo](https://unstop.com/hackathons/project-expo-technovation-2027-career-point-cp-university-kota-1906593) | 🏢 offline | ✅ Solo | `2027-01-07T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/project-expo-technovation-2027-career-point-cp-university-kota-1906593) |
+| **`60`** | [PROMPT TO PIXEL - VEKTO ’27 × OSEN Tech Fest](https://unstop.com/hackathons/prompt-to-pixel-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-col-1909299) | 🏢 offline | ✅ Solo | `2027-01-12T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/prompt-to-pixel-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-col-1909299) |
+| **`60`** | [HACK 60 - VEKTO ’27 × OSEN Tech Fest](https://unstop.com/hackathons/hack-60-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909294) | 🏢 offline | ✅ Solo | `2027-01-12T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/hack-60-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909294) |
+| **`60`** | [BLIND 30 - VEKTO ’27 × OSEN Tech Fest](https://unstop.com/hackathons/blind-30-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-at-1909296) | 🏢 offline | ✅ Solo | `2027-01-12T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/blind-30-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-at-1909296) |
+| **`60`** | [CLONE 5 - VEKTO ’27 × OSEN Tech Fest](https://unstop.com/hackathons/clone-5-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909297) | 🏢 offline | ✅ Solo | `2027-01-12T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/clone-5-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909297) |
 | **`60`** | [The Flutter Protocol ](https://unstop.com/hackathons/the-flutter-protocol-hackers-cult-1883760) | 🏢 offline | ✅ Solo | `2027-01-14T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/the-flutter-protocol-hackers-cult-1883760) |
 | **`60`** | [QUESTCON CTF 27](https://unstop.com/hackathons/questcon-ctf-27-owasp-student-chapter-pccoe-1879484) | 🏢 offline | ✅ Solo | `2027-01-16T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/questcon-ctf-27-owasp-student-chapter-pccoe-1879484) |
 | **`60`** | [DEVWARS](https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284) | 🏢 offline | ✅ Solo | `2027-01-17T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284) |
 | **`60`** | [Execute Hackathon](https://unstop.com/hackathons/execute-hackathon-dtu-new-delhi-1896163) | 🏢 offline | ✅ Solo | `2027-01-20T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/execute-hackathon-dtu-new-delhi-1896163) |
 | **`60`** | [SUPERBRAIN – The Ultimate Intelligence & Innovation Challenge](https://unstop.com/hackathons/superbrain-the-ultimate-intelligence-innovation-challenge-admiezo-solutions-pvt-lmtd-1895289) | 🏢 offline | ✅ Solo | `2027-03-16T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/superbrain-the-ultimate-intelligence-innovation-challenge-admiezo-solutions-pvt-lmtd-1895289) |
-| **`50`** | [Espresso - 100 Day DSA Challenge](https://unstop.com/hackathons/espresso-100-day-dsa-challenge-vellore-institute-of-technology-chennai-campus-1897756) | 🏢 hybrid | ✅ Solo | `2027-01-01T20:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/espresso-100-day-dsa-challenge-vellore-institute-of-technology-chennai-campus-1897756) |
 | **`50`** | [Electroverse](https://unstop.com/hackathons/electroverse-parsec-70-iit-dharwad-1877961) | 🏢 hybrid | ✅ Solo | `2027-01-02T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/electroverse-parsec-70-iit-dharwad-1877961) |
 | **`50`** | [QuantFest](https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952) | 🌐 Online | ✅ Solo | `2027-01-11T23:59:17+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952) |
 | **`50`** | [Ideathon](https://unstop.com/hackathons/ideathon-skill-learners-1896177) | 🌐 Online | ✅ Solo | `2027-01-12T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/ideathon-skill-learners-1896177) |
+| **`50`** | [DAWN 2027](https://unstop.com/hackathons/dawn-2027-httpschatwhatsappcomgamvf2eggsy0omplhfnw0esclpaiam2-stampers-1909377) | 🌐 Online | ✅ Solo | `2027-01-19T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/dawn-2027-httpschatwhatsappcomgamvf2eggsy0omplhfnw0esclpaiam2-stampers-1909377) |
 | **`50`** | [Parallax - Quantitative Trading Challenge](https://unstop.com/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319) | 🏢 hybrid | ✅ Solo | `2027-01-26T23:59:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319) |
 | **`50`** | [Hackers Inside](https://unstop.com/hackathons/hackers-inside-ganeshi-lal-bajaj-institute-of-technology-and-management-glbitm-greater-noida-1902670) | 🏢 hybrid | ✅ Solo | `2027-01-31T00:00:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/hackers-inside-ganeshi-lal-bajaj-institute-of-technology-and-management-glbitm-greater-noida-1902670) |
-| **`50`** | [SSOJet Hackathon India 2027: Build a B2B SaaS App](https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873) | 🌐 Online | ✅ Solo | `2027-02-21T23:59:00+05:30` | All | Unstop | [Register](https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873) |
 | **`40`** | [AndroForge '27](https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664) | 🌐 Online | 👥 Team | `2027-01-05T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664) |
 | **`40`** | [Code Kombat](https://unstop.com/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubane-1848744) | 🌐 Online | 👥 Team | `2027-01-05T23:59:17+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubane-1848744) |
 | **`40`** | [Tesseract-2027](https://unstop.com/hackathons/tesseract-2027-parsec-70-iit-dharwad-1895527) | 🏢 hybrid | 👥 Team | `2027-01-11T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/tesseract-2027-parsec-70-iit-dharwad-1895527) |
@@ -85,26 +87,14 @@
 | **`40`** | [HackSync 2027 -24 hour hackathon](https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209) | 🏢 hybrid | 👥 Team | `2027-01-15T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209) |
 | **`40`** | [HackXelerate ’27 – National Level 24-Hour Hackathon](https://unstop.com/hackathons/hackxelerate-27-national-level-24-hour-hackathon-kpr-institution-of-engineering-and-technology-1905339) | 🏢 hybrid | 👥 Team | `2027-01-20T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/hackxelerate-27-national-level-24-hour-hackathon-kpr-institution-of-engineering-and-technology-1905339) |
 | **`40`** | [DataVerse 2.0](https://unstop.com/hackathons/dataverse-20-kiet-deemed-to-univeristy-1875905) | 🏢 hybrid | 👥 Team | `2027-01-24T00:00:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/dataverse-20-kiet-deemed-to-univeristy-1875905) |
-| **`40`** | [DRONICS - Drone Hackathon](https://unstop.com/hackathons/dronics-drone-hackathon-national-forensic-science-university-goa-1881319) | 🏢 hybrid | 👥 Team | `2027-01-25T23:59:00+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/dronics-drone-hackathon-national-forensic-science-university-goa-1881319) |
+| **`40`** | [Echelon 2.0 AIxCyberSecurity Hackathon](https://unstop.com/hackathons/echelon-20-aixcybersecurity-hackathon-acm-nit-surat-1903911) | 🏢 hybrid | 👥 Team | `2027-01-28T23:59:18+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/echelon-20-aixcybersecurity-hackathon-acm-nit-surat-1903911) |
+| **`40`** | [DRONICS - Drone Hackathon](https://unstop.com/hackathons/dronics-drone-hackathon-national-forensic-science-university-goa-1881319) | 🏢 hybrid | 👥 Team | `2027-02-21T18:48:20+05:30` | Engineering Students, Pos... | Unstop | [Register](https://unstop.com/hackathons/dronics-drone-hackathon-national-forensic-science-university-goa-1881319) |
 
 ---
 
 ## 📋 Detailed Event Breakdowns
 
-### 1. [Wellness Vault – National Health-Tech Hackathon | ₹1.5 Lakh Prize Pool + 18-Month Incubation Opportunity](https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657)
-- **Platform:** `Unstop` | **Priority Score:** `105/100` | **Mode:** `In-Person`
-- **Venue / Location:** 📍 **Nagpur / Vidarbha Local** (offline)
-- **Participation:** 🟢 Solo Eligible (1 Member)
-- **Registration Deadline:** `2027-01-02T00:00:00+05:30`
-- **Prize Pool:** `Prizes & Certificates`
-- **Tracks:** All
-- **Organizer:** VNIT Ventures Vault Foundation (V3F)
-- **Match Factors:** 📍 **Nagpur / Vidarbha Local Match** (+45 pts) [Vnit] • 👤 **Solo Eligible (1 Member)** (+35 pts) • 🤖 **AI & Software Tracks** (+25 pts) [AI, Agentic Ai]
-
-👉 **[Direct Link to Apply](https://unstop.com/hackathons/wellness-vault-national-health-tech-hackathon-rs15-lakh-prize-pool-18-month-incubation-opportunity-vnit-ventu-1889657)**
-
----
-### 2. [Maharashtra Student Innovation Hackathon 2027 ](https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838)
+### 1. [Maharashtra Student Innovation Hackathon 2027 ](https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838)
 - **Platform:** `Unstop` | **Priority Score:** `105/100` | **Mode:** `In-Person`
 - **Venue / Location:** 📍 **Nagpur / Vidarbha Local** (offline)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -117,7 +107,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838)**
 
 ---
-### 3. [AXIS'27 - Central India's Largest Technical Fest | VNIT Nagpur](https://axisvnit.in)
+### 2. [AXIS'27 - Central India's Largest Technical Fest | VNIT Nagpur](https://axisvnit.in)
 - **Platform:** `CollegePortal` | **Priority Score:** `105/100` | **Mode:** `In-Person`
 - **Venue / Location:** 📍 **Nagpur / Vidarbha Local** (axisvnit.in)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -130,7 +120,7 @@
 👉 **[Direct Link to Apply](https://axisvnit.in)**
 
 ---
-### 4. [FirstCheq's Build with AI challenge || Entrepreneurship Cell](https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683)
+### 3. [FirstCheq's Build with AI challenge || Entrepreneurship Cell](https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683)
 - **Platform:** `Unstop` | **Priority Score:** `100/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 Maharashtra (hybrid)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -143,7 +133,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683)**
 
 ---
-### 5. [CyberSecurity Innovation Challenge 2.0](https://unstop.com/hackathons/cybersecurity-innovation-challenge-20-cyber-security-innovation-challenge-20-pimpri-chinchwad-college-of-engi-1901496)
+### 4. [CyberSecurity Innovation Challenge 2.0](https://unstop.com/hackathons/cybersecurity-innovation-challenge-20-cyber-security-innovation-challenge-20-pimpri-chinchwad-college-of-engi-1901496)
 - **Platform:** `Unstop` | **Priority Score:** `100/100` | **Mode:** `Online`
 - **Venue / Location:** 🏢 Maharashtra (Online)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -156,7 +146,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/cybersecurity-innovation-challenge-20-cyber-security-innovation-challenge-20-pimpri-chinchwad-college-of-engi-1901496)**
 
 ---
-### 6. [HACKATHON- BEYOND AI VERSE](https://unstop.com/hackathons/hackathon-beyond-ai-verse-dnyanvilas-college-of-engineering-pune-1906840)
+### 5. [HACKATHON- BEYOND AI VERSE](https://unstop.com/hackathons/hackathon-beyond-ai-verse-dnyanvilas-college-of-engineering-pune-1906840)
 - **Platform:** `Unstop` | **Priority Score:** `85/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 Maharashtra (offline)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -169,7 +159,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/hackathon-beyond-ai-verse-dnyanvilas-college-of-engineering-pune-1906840)**
 
 ---
-### 7. [CineSynth (🎬 AI Wizarding Film Challenge)](https://unstop.com/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850)
+### 6. [CineSynth (🎬 AI Wizarding Film Challenge)](https://unstop.com/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850)
 - **Platform:** `Unstop` | **Priority Score:** `85/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 Maharashtra (offline)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -182,7 +172,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850)**
 
 ---
-### 8. [Prompt to Prototype Hackathon](https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539)
+### 7. [Prompt to Prototype Hackathon](https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -195,7 +185,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539)**
 
 ---
-### 9. [Build with AI Hackahton](https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533)
+### 8. [Build with AI Hackahton](https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -208,7 +198,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533)**
 
 ---
-### 10. [Bharat Edge Builders 2027](https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973)
+### 9. [Bharat Edge Builders 2027](https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -221,20 +211,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973)**
 
 ---
-### 11. [Aurora 3.0](https://unstop.com/hackathons/aurora-30-parsec-70-iit-dharwad-1877963)
-- **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `In-Person`
-- **Venue / Location:** 🏢 In-Person (hybrid)
-- **Participation:** 🟢 Solo Eligible (1 Member)
-- **Registration Deadline:** `2027-01-04T23:59:00+05:30`
-- **Prize Pool:** `Prizes & Certificates`
-- **Tracks:** Engineering Students, Postgraduate, Undergraduate
-- **Organizer:** IIT Dharwad
-- **Match Factors:** 🌐 **Accessible In-Person Mode** (+15 pts) • 👤 **Solo Eligible (1 Member)** (+35 pts) • 🤖 **AI & Software Tracks** (+25 pts) [Artificial Intelligence, Machine Learning, Cloud]
-
-👉 **[Direct Link to Apply](https://unstop.com/hackathons/aurora-30-parsec-70-iit-dharwad-1877963)**
-
----
-### 12. [Skillinf Open Challenge 2027](https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420)
+### 10. [Skillinf Open Challenge 2027](https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -247,7 +224,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420)**
 
 ---
-### 13. [MechNova: New Year Edition](https://unstop.com/hackathons/mechnova-new-year-edition-vellore-institute-of-technology-vit-chennai-1894842)
+### 11. [MechNova: New Year Edition](https://unstop.com/hackathons/mechnova-new-year-edition-vellore-institute-of-technology-vit-chennai-1894842)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (hybrid)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -260,7 +237,20 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/mechnova-new-year-edition-vellore-institute-of-technology-vit-chennai-1894842)**
 
 ---
-### 14. [Grand Hackathon – Technovation 2027](https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873)
+### 12. [Aurora 3.0](https://unstop.com/hackathons/aurora-30-parsec-70-iit-dharwad-1877963)
+- **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `In-Person`
+- **Venue / Location:** 🏢 In-Person (hybrid)
+- **Participation:** 🟢 Solo Eligible (1 Member)
+- **Registration Deadline:** `2027-01-07T23:59:00+05:30`
+- **Prize Pool:** `Prizes & Certificates`
+- **Tracks:** Engineering Students, Postgraduate, Undergraduate
+- **Organizer:** IIT Dharwad
+- **Match Factors:** 🌐 **Accessible In-Person Mode** (+15 pts) • 👤 **Solo Eligible (1 Member)** (+35 pts) • 🤖 **AI & Software Tracks** (+25 pts) [Artificial Intelligence, Machine Learning, Cloud]
+
+👉 **[Direct Link to Apply](https://unstop.com/hackathons/aurora-30-parsec-70-iit-dharwad-1877963)**
+
+---
+### 13. [Grand Hackathon – Technovation 2027](https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -273,7 +263,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873)**
 
 ---
-### 15. [Sudo Code](https://unstop.com/hackathons/sudo-code-inventum-anil-neerukonda-institute-of-technology-and-sciences-1901174)
+### 14. [Sudo Code](https://unstop.com/hackathons/sudo-code-inventum-anil-neerukonda-institute-of-technology-and-sciences-1901174)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -286,7 +276,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/sudo-code-inventum-anil-neerukonda-institute-of-technology-and-sciences-1901174)**
 
 ---
-### 16. [Zenithon 2.0 – Zenith of Hacks Burst of Ideas](https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302)
+### 15. [Zenithon 2.0 – Zenith of Hacks Burst of Ideas](https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (hybrid)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -299,7 +289,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302)**
 
 ---
-### 17. [Vibe Coding Hackathon 2027](https://unstop.com/hackathons/vibe-coding-hackathon-2027-builderunionlabs-1907549)
+### 16. [Vibe Coding Hackathon 2027](https://unstop.com/hackathons/vibe-coding-hackathon-2027-builderunionlabs-1907549)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -312,7 +302,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/vibe-coding-hackathon-2027-builderunionlabs-1907549)**
 
 ---
-### 18. [SPICE 01](https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934)
+### 17. [SPICE 01](https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -325,7 +315,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934)**
 
 ---
-### 19. [Singularity 2.0](https://unstop.com/hackathons/singularity-20-parsec-70-iit-dharwad-1877801)
+### 18. [Singularity 2.0](https://unstop.com/hackathons/singularity-20-parsec-70-iit-dharwad-1877801)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (hybrid)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -338,7 +328,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/singularity-20-parsec-70-iit-dharwad-1877801)**
 
 ---
-### 20. [Starquest](https://unstop.com/hackathons/starquest-parsec-70-iit-dharwad-1877977)
+### 19. [Starquest](https://unstop.com/hackathons/starquest-parsec-70-iit-dharwad-1877977)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (hybrid)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -351,7 +341,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/starquest-parsec-70-iit-dharwad-1877977)**
 
 ---
-### 21. [SynapseForge 2026: Autonomous AI & Code Sprint](https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661)
+### 20. [SynapseForge 2026: Autonomous AI & Code Sprint](https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -364,20 +354,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661)**
 
 ---
-### 22. [CodeStorm X – AI Cybersecurity Open Innovation Hackathon](https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876)
-- **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
-- **Venue / Location:** 🌐 Online / Virtual
-- **Participation:** 🟢 Solo Eligible (1 Member)
-- **Registration Deadline:** `2027-01-13T23:59:00+05:30`
-- **Prize Pool:** `Prizes & Certificates`
-- **Tracks:** All
-- **Organizer:** RANKUP
-- **Match Factors:** 🌐 **Accessible Online Mode** (+15 pts) • 👤 **Solo Eligible (1 Member)** (+35 pts) • 🤖 **AI & Software Tracks** (+25 pts) [AI, Artificial Intelligence, Open Innovation]
-
-👉 **[Direct Link to Apply](https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876)**
-
----
-### 23. [MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agents](https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207)
+### 21. [MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agents](https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -390,7 +367,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207)**
 
 ---
-### 24. [Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/marketing-strategy-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorith-1897053)
+### 22. [Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/marketing-strategy-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorith-1897053)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -403,7 +380,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/marketing-strategy-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorith-1897053)**
 
 ---
-### 25. [Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033)
+### 23. [Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -416,7 +393,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033)**
 
 ---
-### 26. [HealthTech 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/healthtech-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897019)
+### 24. [HealthTech 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/healthtech-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897019)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -429,7 +406,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/healthtech-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897019)**
 
 ---
-### 27. [Bank-a-Thon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001)
+### 25. [Bank-a-Thon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends](https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -442,7 +419,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001)**
 
 ---
-### 28. [Invest-Thon 2027 | Hackathon by Zetheta | ₹30,00,000 Worth of Internship Stipends](https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967)
+### 26. [Invest-Thon 2027 | Hackathon by Zetheta | ₹30,00,000 Worth of Internship Stipends](https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -455,7 +432,20 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967)**
 
 ---
-### 29. [Bengaluru Hacks 2027](https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199)
+### 27. [National Space Hackathon 2027](https://unstop.com/hackathons/national-space-hackathon-2027-tryst-iit-delhi-1909340)
+- **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
+- **Venue / Location:** 🌐 Online / Virtual
+- **Participation:** 🟢 Solo Eligible (1 Member)
+- **Registration Deadline:** `2027-01-15T00:00:00+05:30`
+- **Prize Pool:** `Prizes & Certificates`
+- **Tracks:** Engineering Students, Postgraduate, Undergraduate
+- **Organizer:** Indian Institute of Technology (IIT), Delhi
+- **Match Factors:** 🌐 **Accessible Online Mode** (+15 pts) • 👤 **Solo Eligible (1 Member)** (+35 pts) • 🤖 **AI & Software Tracks** (+25 pts) [Software Development]
+
+👉 **[Direct Link to Apply](https://unstop.com/hackathons/national-space-hackathon-2027-tryst-iit-delhi-1909340)**
+
+---
+### 28. [Bengaluru Hacks 2027](https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -468,20 +458,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199)**
 
 ---
-### 30. [Build for Viksit Bharat](https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652)
-- **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
-- **Venue / Location:** 🌐 Online / Virtual
-- **Participation:** 🟢 Solo Eligible (1 Member)
-- **Registration Deadline:** `2027-01-20T00:00:00+05:30`
-- **Prize Pool:** `Prizes & Certificates`
-- **Tracks:** All
-- **Organizer:** Knownshare
-- **Match Factors:** 🌐 **Accessible Online Mode** (+15 pts) • 👤 **Solo Eligible (1 Member)** (+35 pts) • 🤖 **AI & Software Tracks** (+25 pts) [Artificial Intelligence, Machine Learning, Cloud]
-
-👉 **[Direct Link to Apply](https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652)**
-
----
-### 31. [Ignition: online project competition, January 2027](https://unstop.com/hackathons/ignition-online-project-competition-january-2027-onewho-1899726)
+### 29. [Ignition: online project competition, January 2027](https://unstop.com/hackathons/ignition-online-project-competition-january-2027-onewho-1899726)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -494,7 +471,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/ignition-online-project-competition-january-2027-onewho-1899726)**
 
 ---
-### 32. [KU Hackathon 2027 : A 24-Hour Non-Stop Innovation Challenge](https://unstop.com/hackathons/ku-hackathon-2027-a-24-hour-non-stop-innovation-challenge-kalinga-university-raipur-1878358)
+### 30. [KU Hackathon 2027 : A 24-Hour Non-Stop Innovation Challenge](https://unstop.com/hackathons/ku-hackathon-2027-a-24-hour-non-stop-innovation-challenge-kalinga-university-raipur-1878358)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (hybrid)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -507,7 +484,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/ku-hackathon-2027-a-24-hour-non-stop-innovation-challenge-kalinga-university-raipur-1878358)**
 
 ---
-### 33. [Codeft 7.0](https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ait-pune-1902457)
+### 31. [Codeft 7.0](https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ait-pune-1902457)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 Maharashtra (hybrid)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -520,7 +497,20 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ait-pune-1902457)**
 
 ---
-### 34. [QuillCTF January 2027](https://unstop.com/hackathons/quillctf-january-2027-quillaudits-1907017)
+### 32. [Build for Viksit Bharat](https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652)
+- **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
+- **Venue / Location:** 🌐 Online / Virtual
+- **Participation:** 🟢 Solo Eligible (1 Member)
+- **Registration Deadline:** `2027-01-24T23:59:00+05:30`
+- **Prize Pool:** `Prizes & Certificates`
+- **Tracks:** All
+- **Organizer:** Knownshare
+- **Match Factors:** 🌐 **Accessible Online Mode** (+15 pts) • 👤 **Solo Eligible (1 Member)** (+35 pts) • 🤖 **AI & Software Tracks** (+25 pts) [Artificial Intelligence, Machine Learning, Cloud]
+
+👉 **[Direct Link to Apply](https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652)**
+
+---
+### 33. [QuillCTF January 2027](https://unstop.com/hackathons/quillctf-january-2027-quillaudits-1907017)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -533,7 +523,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/quillctf-january-2027-quillaudits-1907017)**
 
 ---
-### 35. [Speed Demon II: Golden Gate Grand Prix](https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258)
+### 34. [Speed Demon II: Golden Gate Grand Prix](https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -546,7 +536,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258)**
 
 ---
-### 36. [HACKAXIOS 2K27](https://unstop.com/hackathons/hackaxios-2k27-indian-institute-of-information-technology-iiit-bhopal-1898100)
+### 35. [HACKAXIOS 2K27](https://unstop.com/hackathons/hackaxios-2k27-indian-institute-of-information-technology-iiit-bhopal-1898100)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -559,7 +549,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/hackaxios-2k27-indian-institute-of-information-technology-iiit-bhopal-1898100)**
 
 ---
-### 37. [OrangeCat Hiring Hackathon 2027 – Build Sovereign AI for India](https://unstop.com/hackathons/orangecat-hiring-hackathon-2027-build-sovereign-ai-for-india-orangecat-technologies-1906228)
+### 36. [OrangeCat Hiring Hackathon 2027 – Build Sovereign AI for India](https://unstop.com/hackathons/orangecat-hiring-hackathon-2027-build-sovereign-ai-for-india-orangecat-technologies-1906228)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -572,11 +562,11 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/orangecat-hiring-hackathon-2027-build-sovereign-ai-for-india-orangecat-technologies-1906228)**
 
 ---
-### 38. [AdaptBuildX](https://unstop.com/hackathons/adaptbuildx-campus-code-1905771)
+### 37. [AdaptBuildX](https://unstop.com/hackathons/adaptbuildx-campus-code-1905771)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
-- **Registration Deadline:** `2027-02-04T23:59:00+05:30`
+- **Registration Deadline:** `2027-02-04T23:59:19+05:30`
 - **Prize Pool:** `Prizes & Certificates`
 - **Tracks:** Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others
 - **Organizer:** Campus Code
@@ -585,11 +575,11 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/adaptbuildx-campus-code-1905771)**
 
 ---
-### 39. [DevSprint India Hackathon](https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905)
+### 38. [DevSprint India Hackathon](https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905)
 - **Platform:** `Unstop` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
-- **Registration Deadline:** `2027-02-06T00:00:00+05:30`
+- **Registration Deadline:** `2027-02-06T23:59:00+05:30`
 - **Prize Pool:** `Prizes & Certificates`
 - **Tracks:** All
 - **Organizer:** DevHarbour
@@ -598,7 +588,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905)**
 
 ---
-### 40. [FORGE 2027](https://www.hackerearth.com/challenges/hackathon/forge-2027/)
+### 39. [FORGE 2027](https://www.hackerearth.com/challenges/hackathon/forge-2027/)
 - **Platform:** `HackerEarth` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -611,7 +601,7 @@
 👉 **[Direct Link to Apply](https://www.hackerearth.com/challenges/hackathon/forge-2027/)**
 
 ---
-### 41. [MACHINE AGE](https://machineage.devpost.com/)
+### 40. [MACHINE AGE](https://machineage.devpost.com/)
 - **Platform:** `Devpost` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -624,7 +614,7 @@
 👉 **[Direct Link to Apply](https://machineage.devpost.com/)**
 
 ---
-### 42. [ContextCon: Remember Everything](https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/)
+### 41. [ContextCon: Remember Everything](https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/)
 - **Platform:** `HackerEarth` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -637,7 +627,7 @@
 👉 **[Direct Link to Apply](https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/)**
 
 ---
-### 43. [Full Stack Developer Specialist – Applied AI and Engineering](https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/)
+### 42. [Full Stack Developer Specialist – Applied AI and Engineering](https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/)
 - **Platform:** `HackerEarth` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -650,7 +640,7 @@
 👉 **[Direct Link to Apply](https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/)**
 
 ---
-### 44. [Developer Specialist (Front-End)](https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/)
+### 43. [Developer Specialist (Front-End)](https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/)
 - **Platform:** `HackerEarth` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -663,7 +653,7 @@
 👉 **[Direct Link to Apply](https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/)**
 
 ---
-### 45. [Tata InnFuze 2027](https://www.hackerearth.com/challenges/hackathon/tata-innfuze-2027/)
+### 44. [Tata InnFuze 2027](https://www.hackerearth.com/challenges/hackathon/tata-innfuze-2027/)
 - **Platform:** `HackerEarth` | **Priority Score:** `75/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -676,7 +666,7 @@
 👉 **[Direct Link to Apply](https://www.hackerearth.com/challenges/hackathon/tata-innfuze-2027/)**
 
 ---
-### 46. [Zenith](https://unstop.com/hackathons/zenith-army-institute-of-technology-ait-pune-1905076)
+### 45. [Zenith](https://unstop.com/hackathons/zenith-army-institute-of-technology-ait-pune-1905076)
 - **Platform:** `Unstop` | **Priority Score:** `65/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 Maharashtra (hybrid)
 - **Participation:** 👥 Teams Only (2-4 members)
@@ -689,7 +679,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/zenith-army-institute-of-technology-ait-pune-1905076)**
 
 ---
-### 47. [Navonmesh 27](https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321)
+### 46. [Navonmesh 27](https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321)
 - **Platform:** `Unstop` | **Priority Score:** `65/100` | **Mode:** `Online`
 - **Venue / Location:** 🏢 Maharashtra (Online)
 - **Participation:** 👥 Teams Only (2-4 members)
@@ -702,7 +692,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321)**
 
 ---
-### 48. [Robotic Innovation Challenge](https://unstop.com/hackathons/robotic-innovation-challenge-technovation-2027-career-point-cp-university-kota-1906626)
+### 47. [Robotic Innovation Challenge](https://unstop.com/hackathons/robotic-innovation-challenge-technovation-2027-career-point-cp-university-kota-1906626)
 - **Platform:** `Unstop` | **Priority Score:** `60/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (offline)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -715,7 +705,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/robotic-innovation-challenge-technovation-2027-career-point-cp-university-kota-1906626)**
 
 ---
-### 49. [Project Expo](https://unstop.com/hackathons/project-expo-technovation-2027-career-point-cp-university-kota-1906593)
+### 48. [Project Expo](https://unstop.com/hackathons/project-expo-technovation-2027-career-point-cp-university-kota-1906593)
 - **Platform:** `Unstop` | **Priority Score:** `60/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (offline)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -728,7 +718,59 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/project-expo-technovation-2027-career-point-cp-university-kota-1906593)**
 
 ---
-### 50. [The Flutter Protocol ](https://unstop.com/hackathons/the-flutter-protocol-hackers-cult-1883760)
+### 49. [PROMPT TO PIXEL | VEKTO ’27 × OSEN Tech Fest](https://unstop.com/hackathons/prompt-to-pixel-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-col-1909299)
+- **Platform:** `Unstop` | **Priority Score:** `60/100` | **Mode:** `In-Person`
+- **Venue / Location:** 🏢 In-Person (offline)
+- **Participation:** 🟢 Solo Eligible (1 Member)
+- **Registration Deadline:** `2027-01-12T23:59:00+05:30`
+- **Prize Pool:** `Prizes & Certificates`
+- **Tracks:** Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others
+- **Organizer:** Government Polytechnic College Attingal
+- **Match Factors:** 👤 **Solo Eligible (1 Member)** (+35 pts) • 🤖 **AI & Software Tracks** (+25 pts) [AI]
+
+👉 **[Direct Link to Apply](https://unstop.com/hackathons/prompt-to-pixel-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-col-1909299)**
+
+---
+### 50. [HACK 60 | VEKTO ’27 × OSEN Tech Fest](https://unstop.com/hackathons/hack-60-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909294)
+- **Platform:** `Unstop` | **Priority Score:** `60/100` | **Mode:** `In-Person`
+- **Venue / Location:** 🏢 In-Person (offline)
+- **Participation:** 🟢 Solo Eligible (1 Member)
+- **Registration Deadline:** `2027-01-12T23:59:00+05:30`
+- **Prize Pool:** `Prizes & Certificates`
+- **Tracks:** Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others
+- **Organizer:** Government Polytechnic College Attingal
+- **Match Factors:** 👤 **Solo Eligible (1 Member)** (+35 pts) • 🤖 **AI & Software Tracks** (+25 pts) [AI]
+
+👉 **[Direct Link to Apply](https://unstop.com/hackathons/hack-60-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909294)**
+
+---
+### 51. [BLIND 30 | VEKTO ’27 × OSEN Tech Fest](https://unstop.com/hackathons/blind-30-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-at-1909296)
+- **Platform:** `Unstop` | **Priority Score:** `60/100` | **Mode:** `In-Person`
+- **Venue / Location:** 🏢 In-Person (offline)
+- **Participation:** 🟢 Solo Eligible (1 Member)
+- **Registration Deadline:** `2027-01-12T23:59:00+05:30`
+- **Prize Pool:** `Prizes & Certificates`
+- **Tracks:** Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others
+- **Organizer:** Government Polytechnic College Attingal
+- **Match Factors:** 👤 **Solo Eligible (1 Member)** (+35 pts) • 🤖 **AI & Software Tracks** (+25 pts) [AI]
+
+👉 **[Direct Link to Apply](https://unstop.com/hackathons/blind-30-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-at-1909296)**
+
+---
+### 52. [CLONE 5 | VEKTO ’27 × OSEN Tech Fest](https://unstop.com/hackathons/clone-5-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909297)
+- **Platform:** `Unstop` | **Priority Score:** `60/100` | **Mode:** `In-Person`
+- **Venue / Location:** 🏢 In-Person (offline)
+- **Participation:** 🟢 Solo Eligible (1 Member)
+- **Registration Deadline:** `2027-01-12T23:59:00+05:30`
+- **Prize Pool:** `Prizes & Certificates`
+- **Tracks:** Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others
+- **Organizer:** Government Polytechnic College Attingal
+- **Match Factors:** 👤 **Solo Eligible (1 Member)** (+35 pts) • 🤖 **AI & Software Tracks** (+25 pts) [AI]
+
+👉 **[Direct Link to Apply](https://unstop.com/hackathons/clone-5-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909297)**
+
+---
+### 53. [The Flutter Protocol ](https://unstop.com/hackathons/the-flutter-protocol-hackers-cult-1883760)
 - **Platform:** `Unstop` | **Priority Score:** `60/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (offline)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -741,7 +783,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/the-flutter-protocol-hackers-cult-1883760)**
 
 ---
-### 51. [QUESTCON CTF 27](https://unstop.com/hackathons/questcon-ctf-27-owasp-student-chapter-pccoe-1879484)
+### 54. [QUESTCON CTF 27](https://unstop.com/hackathons/questcon-ctf-27-owasp-student-chapter-pccoe-1879484)
 - **Platform:** `Unstop` | **Priority Score:** `60/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (offline)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -754,7 +796,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/questcon-ctf-27-owasp-student-chapter-pccoe-1879484)**
 
 ---
-### 52. [DEVWARS](https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284)
+### 55. [DEVWARS](https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284)
 - **Platform:** `Unstop` | **Priority Score:** `60/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (offline)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -767,7 +809,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284)**
 
 ---
-### 53. [Execute Hackathon](https://unstop.com/hackathons/execute-hackathon-dtu-new-delhi-1896163)
+### 56. [Execute Hackathon](https://unstop.com/hackathons/execute-hackathon-dtu-new-delhi-1896163)
 - **Platform:** `Unstop` | **Priority Score:** `60/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (offline)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -780,7 +822,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/execute-hackathon-dtu-new-delhi-1896163)**
 
 ---
-### 54. [SUPERBRAIN – The Ultimate Intelligence & Innovation Challenge](https://unstop.com/hackathons/superbrain-the-ultimate-intelligence-innovation-challenge-admiezo-solutions-pvt-lmtd-1895289)
+### 57. [SUPERBRAIN – The Ultimate Intelligence & Innovation Challenge](https://unstop.com/hackathons/superbrain-the-ultimate-intelligence-innovation-challenge-admiezo-solutions-pvt-lmtd-1895289)
 - **Platform:** `Unstop` | **Priority Score:** `60/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (offline)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -793,20 +835,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/superbrain-the-ultimate-intelligence-innovation-challenge-admiezo-solutions-pvt-lmtd-1895289)**
 
 ---
-### 55. [Espresso - 100 Day DSA Challenge](https://unstop.com/hackathons/espresso-100-day-dsa-challenge-vellore-institute-of-technology-chennai-campus-1897756)
-- **Platform:** `Unstop` | **Priority Score:** `50/100` | **Mode:** `In-Person`
-- **Venue / Location:** 🏢 In-Person (hybrid)
-- **Participation:** 🟢 Solo Eligible (1 Member)
-- **Registration Deadline:** `2027-01-01T20:00:00+05:30`
-- **Prize Pool:** `Prizes & Certificates`
-- **Tracks:** Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others
-- **Organizer:** Vellore Institute of Technology, Chennai Campus
-- **Match Factors:** 🌐 **Accessible In-Person Mode** (+15 pts) • 👤 **Solo Eligible (1 Member)** (+35 pts)
-
-👉 **[Direct Link to Apply](https://unstop.com/hackathons/espresso-100-day-dsa-challenge-vellore-institute-of-technology-chennai-campus-1897756)**
-
----
-### 56. [Electroverse](https://unstop.com/hackathons/electroverse-parsec-70-iit-dharwad-1877961)
+### 58. [Electroverse](https://unstop.com/hackathons/electroverse-parsec-70-iit-dharwad-1877961)
 - **Platform:** `Unstop` | **Priority Score:** `50/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (hybrid)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -819,7 +848,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/electroverse-parsec-70-iit-dharwad-1877961)**
 
 ---
-### 57. [QuantFest](https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952)
+### 59. [QuantFest](https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952)
 - **Platform:** `Unstop` | **Priority Score:** `50/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -832,7 +861,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952)**
 
 ---
-### 58. [Ideathon](https://unstop.com/hackathons/ideathon-skill-learners-1896177)
+### 60. [Ideathon](https://unstop.com/hackathons/ideathon-skill-learners-1896177)
 - **Platform:** `Unstop` | **Priority Score:** `50/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -845,7 +874,20 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/ideathon-skill-learners-1896177)**
 
 ---
-### 59. [Parallax - Quantitative Trading Challenge](https://unstop.com/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319)
+### 61. [DAWN 2027](https://unstop.com/hackathons/dawn-2027-httpschatwhatsappcomgamvf2eggsy0omplhfnw0esclpaiam2-stampers-1909377)
+- **Platform:** `Unstop` | **Priority Score:** `50/100` | **Mode:** `Online`
+- **Venue / Location:** 🌐 Online / Virtual
+- **Participation:** 🟢 Solo Eligible (1 Member)
+- **Registration Deadline:** `2027-01-19T00:00:00+05:30`
+- **Prize Pool:** `Prizes & Certificates`
+- **Tracks:** Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others
+- **Organizer:** STAMPERS
+- **Match Factors:** 🌐 **Accessible Online Mode** (+15 pts) • 👤 **Solo Eligible (1 Member)** (+35 pts)
+
+👉 **[Direct Link to Apply](https://unstop.com/hackathons/dawn-2027-httpschatwhatsappcomgamvf2eggsy0omplhfnw0esclpaiam2-stampers-1909377)**
+
+---
+### 62. [Parallax - Quantitative Trading Challenge](https://unstop.com/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319)
 - **Platform:** `Unstop` | **Priority Score:** `50/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (hybrid)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -858,7 +900,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319)**
 
 ---
-### 60. [Hackers Inside](https://unstop.com/hackathons/hackers-inside-ganeshi-lal-bajaj-institute-of-technology-and-management-glbitm-greater-noida-1902670)
+### 63. [Hackers Inside](https://unstop.com/hackathons/hackers-inside-ganeshi-lal-bajaj-institute-of-technology-and-management-glbitm-greater-noida-1902670)
 - **Platform:** `Unstop` | **Priority Score:** `50/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (hybrid)
 - **Participation:** 🟢 Solo Eligible (1 Member)
@@ -871,20 +913,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/hackers-inside-ganeshi-lal-bajaj-institute-of-technology-and-management-glbitm-greater-noida-1902670)**
 
 ---
-### 61. [SSOJet Hackathon India 2027: Build a B2B SaaS App](https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873)
-- **Platform:** `Unstop` | **Priority Score:** `50/100` | **Mode:** `Online`
-- **Venue / Location:** 🌐 Online / Virtual
-- **Participation:** 🟢 Solo Eligible (1 Member)
-- **Registration Deadline:** `2027-02-21T23:59:00+05:30`
-- **Prize Pool:** `Prizes & Certificates`
-- **Tracks:** All
-- **Organizer:** SSOJET
-- **Match Factors:** 🌐 **Accessible Online Mode** (+15 pts) • 👤 **Solo Eligible (1 Member)** (+35 pts)
-
-👉 **[Direct Link to Apply](https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873)**
-
----
-### 62. [AndroForge '27](https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664)
+### 64. [AndroForge '27](https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664)
 - **Platform:** `Unstop` | **Priority Score:** `40/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 👥 Teams Only (2-4 members)
@@ -897,7 +926,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664)**
 
 ---
-### 63. [Code Kombat](https://unstop.com/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubane-1848744)
+### 65. [Code Kombat](https://unstop.com/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubane-1848744)
 - **Platform:** `Unstop` | **Priority Score:** `40/100` | **Mode:** `Online`
 - **Venue / Location:** 🌐 Online / Virtual
 - **Participation:** 👥 Teams Only (3-3 members)
@@ -910,7 +939,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/code-kombat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubane-1848744)**
 
 ---
-### 64. [Tesseract-2027](https://unstop.com/hackathons/tesseract-2027-parsec-70-iit-dharwad-1895527)
+### 66. [Tesseract-2027](https://unstop.com/hackathons/tesseract-2027-parsec-70-iit-dharwad-1895527)
 - **Platform:** `Unstop` | **Priority Score:** `40/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (hybrid)
 - **Participation:** 👥 Teams Only (4-4 members)
@@ -923,7 +952,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/tesseract-2027-parsec-70-iit-dharwad-1895527)**
 
 ---
-### 65. [DevHack 8.0](https://unstop.com/hackathons/devhack-80-parsec-70-iit-dharwad-1881869)
+### 67. [DevHack 8.0](https://unstop.com/hackathons/devhack-80-parsec-70-iit-dharwad-1881869)
 - **Platform:** `Unstop` | **Priority Score:** `40/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (hybrid)
 - **Participation:** 👥 Teams Only (3-5 members)
@@ -936,10 +965,10 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/devhack-80-parsec-70-iit-dharwad-1881869)**
 
 ---
-### 66. [HackSync 2027 -24 hour hackathon](https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209)
+### 68. [HackSync 2027 -24 hour hackathon](https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209)
 - **Platform:** `Unstop` | **Priority Score:** `40/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (hybrid)
-- **Participation:** 👥 Teams Only (2-4 members)
+- **Participation:** 👥 Teams Only (3-4 members)
 - **Registration Deadline:** `2027-01-15T00:00:00+05:30`
 - **Prize Pool:** `Prizes & Certificates`
 - **Tracks:** Engineering Students, Postgraduate, Undergraduate
@@ -949,7 +978,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209)**
 
 ---
-### 67. [HackXelerate ’27 – National Level 24-Hour Hackathon](https://unstop.com/hackathons/hackxelerate-27-national-level-24-hour-hackathon-kpr-institution-of-engineering-and-technology-1905339)
+### 69. [HackXelerate ’27 – National Level 24-Hour Hackathon](https://unstop.com/hackathons/hackxelerate-27-national-level-24-hour-hackathon-kpr-institution-of-engineering-and-technology-1905339)
 - **Platform:** `Unstop` | **Priority Score:** `40/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (hybrid)
 - **Participation:** 👥 Teams Only (2-4 members)
@@ -962,7 +991,7 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/hackxelerate-27-national-level-24-hour-hackathon-kpr-institution-of-engineering-and-technology-1905339)**
 
 ---
-### 68. [DataVerse 2.0](https://unstop.com/hackathons/dataverse-20-kiet-deemed-to-univeristy-1875905)
+### 70. [DataVerse 2.0](https://unstop.com/hackathons/dataverse-20-kiet-deemed-to-univeristy-1875905)
 - **Platform:** `Unstop` | **Priority Score:** `40/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (hybrid)
 - **Participation:** 👥 Teams Only (3-4 members)
@@ -975,11 +1004,24 @@
 👉 **[Direct Link to Apply](https://unstop.com/hackathons/dataverse-20-kiet-deemed-to-univeristy-1875905)**
 
 ---
-### 69. [DRONICS - Drone Hackathon](https://unstop.com/hackathons/dronics-drone-hackathon-national-forensic-science-university-goa-1881319)
+### 71. [Echelon 2.0 AIxCyberSecurity Hackathon](https://unstop.com/hackathons/echelon-20-aixcybersecurity-hackathon-acm-nit-surat-1903911)
+- **Platform:** `Unstop` | **Priority Score:** `40/100` | **Mode:** `In-Person`
+- **Venue / Location:** 🏢 In-Person (hybrid)
+- **Participation:** 👥 Teams Only (3-4 members)
+- **Registration Deadline:** `2027-01-28T23:59:18+05:30`
+- **Prize Pool:** `Prizes & Certificates`
+- **Tracks:** Engineering Students, Postgraduate, Undergraduate, Management, Arts, Commerce, Sciences & Others
+- **Organizer:** ACM NIT Surat
+- **Match Factors:** 🌐 **Accessible In-Person Mode** (+15 pts) • 🤖 **AI & Software Tracks** (+25 pts) [AI, Artificial Intelligence, Machine Learning]
+
+👉 **[Direct Link to Apply](https://unstop.com/hackathons/echelon-20-aixcybersecurity-hackathon-acm-nit-surat-1903911)**
+
+---
+### 72. [DRONICS - Drone Hackathon](https://unstop.com/hackathons/dronics-drone-hackathon-national-forensic-science-university-goa-1881319)
 - **Platform:** `Unstop` | **Priority Score:** `40/100` | **Mode:** `In-Person`
 - **Venue / Location:** 🏢 In-Person (hybrid)
 - **Participation:** 👥 Teams Only (4-4 members)
-- **Registration Deadline:** `2027-01-25T23:59:00+05:30`
+- **Registration Deadline:** `2027-02-21T18:48:20+05:30`
 - **Prize Pool:** `Prizes & Certificates`
 - **Tracks:** Engineering Students, Postgraduate, Undergraduate, Management, Medical, Law, Arts, Commerce, Sciences & Others
 - **Organizer:** National Forensic science University, Goa

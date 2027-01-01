@@ -7207,5 +7207,68 @@
     "last_notified": "2027-01-01T09:06:03.983402+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "unstop:1909340": {
+    "title": "National Space Hackathon 2027",
+    "url": "https://unstop.com/hackathons/national-space-hackathon-2027-tryst-iit-delhi-1909340",
+    "score": 75,
+    "source": "Unstop",
+    "last_notified": "2027-01-01T17:51:13.263249+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1909299": {
+    "title": "PROMPT TO PIXEL | VEKTO ’27 × OSEN Tech Fest",
+    "url": "https://unstop.com/hackathons/prompt-to-pixel-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-col-1909299",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2027-01-01T17:51:13.263249+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1909294": {
+    "title": "HACK 60 | VEKTO ’27 × OSEN Tech Fest",
+    "url": "https://unstop.com/hackathons/hack-60-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909294",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2027-01-01T17:51:13.263249+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1909296": {
+    "title": "BLIND 30 | VEKTO ’27 × OSEN Tech Fest",
+    "url": "https://unstop.com/hackathons/blind-30-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-at-1909296",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2027-01-01T17:51:13.263249+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1909297": {
+    "title": "CLONE 5 | VEKTO ’27 × OSEN Tech Fest",
+    "url": "https://unstop.com/hackathons/clone-5-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909297",
+    "score": 60,
+    "source": "Unstop",
+    "last_notified": "2027-01-01T17:51:13.263249+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1909377": {
+    "title": "DAWN 2027",
+    "url": "https://unstop.com/hackathons/dawn-2027-httpschatwhatsappcomgamvf2eggsy0omplhfnw0esclpaiam2-stampers-1909377",
+    "score": 50,
+    "source": "Unstop",
+    "last_notified": "2027-01-01T17:51:13.263249+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
+  },
+  "unstop:1903911": {
+    "title": "Echelon 2.0 AIxCyberSecurity Hackathon",
+    "url": "https://unstop.com/hackathons/echelon-20-aixcybersecurity-hackathon-acm-nit-surat-1903911",
+    "score": 40,
+    "source": "Unstop",
+    "last_notified": "2027-01-01T17:51:13.263249+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": false
   }
 }

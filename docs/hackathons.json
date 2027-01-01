@@ -37,7 +37,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.678877+00:00"
+    "discovered_at": "2027-01-01T23:04:40.321589+00:00"
   },
   {
     "id": "college:axisvnitin",
@@ -73,7 +73,7 @@
     "is_nagpur_local": true,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:13.083514+00:00"
+    "discovered_at": "2027-01-01T23:04:45.995552+00:00"
   },
   {
     "id": "unstop:1892683",
@@ -108,7 +108,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.677155+00:00"
+    "discovered_at": "2027-01-01T23:04:40.319872+00:00"
   },
   {
     "id": "unstop:1901496",
@@ -143,7 +143,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.445371+00:00"
+    "discovered_at": "2027-01-01T23:04:38.959977+00:00"
   },
   {
     "id": "unstop:1906840",
@@ -179,7 +179,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.434129+00:00"
+    "discovered_at": "2027-01-01T23:04:37.047853+00:00"
   },
   {
     "id": "unstop:1888850",
@@ -217,7 +217,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.677809+00:00"
+    "discovered_at": "2027-01-01T23:04:40.320519+00:00"
   },
   {
     "id": "unstop:1901539",
@@ -255,7 +255,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.445727+00:00"
+    "discovered_at": "2027-01-01T23:04:38.960342+00:00"
   },
   {
     "id": "unstop:1901533",
@@ -293,7 +293,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.445678+00:00"
+    "discovered_at": "2027-01-01T23:04:38.960293+00:00"
   },
   {
     "id": "unstop:1903973",
@@ -331,7 +331,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.436193+00:00"
+    "discovered_at": "2027-01-01T23:04:37.049950+00:00"
   },
   {
     "id": "unstop:1902420",
@@ -365,7 +365,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.445524+00:00"
+    "discovered_at": "2027-01-01T23:04:38.960134+00:00"
   },
   {
     "id": "unstop:1894842",
@@ -405,7 +405,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.676909+00:00"
+    "discovered_at": "2027-01-01T23:04:40.319566+00:00"
   },
   {
     "id": "unstop:1877963",
@@ -441,7 +441,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.676727+00:00"
+    "discovered_at": "2027-01-01T23:04:40.319387+00:00"
   },
   {
     "id": "unstop:1902873",
@@ -481,7 +481,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.444284+00:00"
+    "discovered_at": "2027-01-01T23:04:37.050065+00:00"
   },
   {
     "id": "unstop:1901174",
@@ -521,7 +521,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.444806+00:00"
+    "discovered_at": "2027-01-01T23:04:38.958952+00:00"
   },
   {
     "id": "unstop:1891302",
@@ -556,7 +556,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.444755+00:00"
+    "discovered_at": "2027-01-01T23:04:38.958895+00:00"
   },
   {
     "id": "unstop:1907549",
@@ -594,7 +594,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.435999+00:00"
+    "discovered_at": "2027-01-01T23:04:37.049743+00:00"
   },
   {
     "id": "unstop:1856934",
@@ -631,7 +631,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.679006+00:00"
+    "discovered_at": "2027-01-01T23:04:40.321729+00:00"
   },
   {
     "id": "unstop:1877801",
@@ -669,7 +669,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.676613+00:00"
+    "discovered_at": "2027-01-01T23:04:40.319271+00:00"
   },
   {
     "id": "unstop:1877977",
@@ -705,7 +705,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.676790+00:00"
+    "discovered_at": "2027-01-01T23:04:40.319450+00:00"
   },
   {
     "id": "unstop:1801661",
@@ -747,7 +747,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.446214+00:00"
+    "discovered_at": "2027-01-01T23:04:38.960865+00:00"
   },
   {
     "id": "unstop:1908207",
@@ -785,7 +785,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.434045+00:00"
+    "discovered_at": "2027-01-01T23:04:37.047770+00:00"
   },
   {
     "id": "unstop:1897053",
@@ -819,7 +819,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.446880+00:00"
+    "discovered_at": "2027-01-01T23:04:38.961565+00:00"
   },
   {
     "id": "unstop:1897033",
@@ -853,7 +853,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.447180+00:00"
+    "discovered_at": "2027-01-01T23:04:38.961895+00:00"
   },
   {
     "id": "unstop:1897019",
@@ -887,7 +887,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.675581+00:00"
+    "discovered_at": "2027-01-01T23:04:40.318173+00:00"
   },
   {
     "id": "unstop:1897001",
@@ -921,7 +921,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.675719+00:00"
+    "discovered_at": "2027-01-01T23:04:40.318319+00:00"
   },
   {
     "id": "unstop:1896967",
@@ -955,7 +955,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.675842+00:00"
+    "discovered_at": "2027-01-01T23:04:40.318447+00:00"
   },
   {
     "id": "unstop:1909340",
@@ -991,7 +991,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.433665+00:00"
+    "discovered_at": "2027-01-01T23:04:37.047385+00:00"
   },
   {
     "id": "unstop:1891199",
@@ -1029,7 +1029,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.677668+00:00"
+    "discovered_at": "2027-01-01T23:04:40.320381+00:00"
   },
   {
     "id": "unstop:1899726",
@@ -1063,7 +1063,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.446045+00:00"
+    "discovered_at": "2027-01-01T23:04:38.960673+00:00"
   },
   {
     "id": "unstop:1878358",
@@ -1097,7 +1097,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.678341+00:00"
+    "discovered_at": "2027-01-01T23:04:40.321052+00:00"
   },
   {
     "id": "unstop:1902457",
@@ -1137,7 +1137,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.444344+00:00"
+    "discovered_at": "2027-01-01T23:04:38.958428+00:00"
   },
   {
     "id": "unstop:1899652",
@@ -1171,7 +1171,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.443988+00:00"
+    "discovered_at": "2027-01-01T23:04:38.959502+00:00"
   },
   {
     "id": "unstop:1907017",
@@ -1211,7 +1211,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.433493+00:00"
+    "discovered_at": "2027-01-01T23:04:37.047216+00:00"
   },
   {
     "id": "unstop:1842258",
@@ -1245,7 +1245,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.446554+00:00"
+    "discovered_at": "2027-01-01T23:04:38.961218+00:00"
   },
   {
     "id": "unstop:1898100",
@@ -1279,7 +1279,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.446301+00:00"
+    "discovered_at": "2027-01-01T23:04:38.960956+00:00"
   },
   {
     "id": "unstop:1906228",
@@ -1321,7 +1321,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.435501+00:00"
+    "discovered_at": "2027-01-01T23:04:37.049324+00:00"
   },
   {
     "id": "unstop:1905771",
@@ -1359,14 +1359,14 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.436158+00:00"
+    "discovered_at": "2027-01-01T23:04:37.049911+00:00"
   },
   {
     "id": "unstop:1893905",
     "source": "Unstop",
     "title": "DevSprint India Hackathon",
     "url": "https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905",
-    "description": "₹7,500 in cash prizes &middot; DevSprint India Hackathon 7 February 2027 &middot; Online &middot; Individual &middot; Free entry Choose one problem, build a working prototype and show how it solves a real need. Students, developers and tech enthusiasts can enter using any technology stack. Join the DevSprint WhatsApp community &mdash; mandatory for all participants. We&rsquo;ll share instructions, problem statements and any changes to the schedule, rules or rewards in the group. Essential updates will also appear on Unstop. Schedule &middot; All times in IST 6 February, 11:59 PM &mdash; Registration closes on Unstop. 7 February, 12:00 AM &mdash; Problem statements go live on Unstop and development begins. 7 February, 11:59 PM &mdash; Submit your project on Unstop. Results will be announced separately. Cash prizes and certificates Winner &middot; ₹5,000 &mdash; Winner certificate and an internship opportunity. First runner-up &middot; ₹2,000 &mdash; First runner-up certificate. Second runner-up &middot; ₹500 &mdash; Second runner-up certificate. Valid submissions qualify for a personalised participation certificate. Proposed AI credits and .xyz domains for the top three are subject to sponsor confirmation. These extras are separate from the cash pool. How to submit Paste one accessible project page or repository link into the Unstop submission form. Include the project name, selected problem statement, short description, technologies used, source code repository, working prototype or live demo, and a demo video. Test all links before submitting. Judging &middot; 100 points Innovation and originality &mdash; 25 Technical implementation &mdash; 20 Functionality and execution &mdash; 20 Relevance to the problem &mdash; 15 UI/UX and usability &mdash; 10 Presentation and demo &mdash; 10 Rules and updates Build individually during the announced development window. Pre-built projects and plagiarism are prohibited. You may use AI tools and open-source resources with appropriate disclosure and licensing. You retain ownership of your original work. Sponsor promotions, repository stars and third-party sponsor registrations are voluntary and do not affect eligibility, judging or certificates. The schedule, rules and prize details may change subject to Unstop&rsquo;s rules. We&rsquo;ll announce changes in the mandatory DevSprint WhatsApp group and on this listing. Organisers and privacy Onion Air organises DevSprint India with community support from DevHarbour. This independent educational event has no government or university affiliation. Onion Air certificates recognise participation or achievement and do not confer academic credit, professional licensing or guaranteed employment. Registration, evaluation and certificates are free. Participant data is used only for event administration, communication, evaluation and certificates. Sponsor marketing requires separate consent. For questions, grievances or privacy requests, contact the organisers through this listing.",
+    "description": "&nbsp;&middot; DevSprint India Hackathon 7 February 2027 &middot; Online &middot; Individual &middot; Free entry Choose one problem, build a working prototype and show how it solves a real need. Students, developers and tech enthusiasts can enter using any technology stack. Join the DevSprint WhatsApp community &mdash; mandatory for all participants. We&rsquo;ll share instructions, problem statements and any changes to the schedule, rules or rewards in the group. Essential updates will also appear on Unstop. Schedule &middot; All times in IST 6 February, 11:59 PM &mdash; Registration closes on Unstop. 7 February, 12:00 AM &mdash; Problem statements go live on Unstop and development begins. 7 February, 11:59 PM &mdash; Submit your project on Unstop. Results will be announced separately. Prizes and Certificates ​Rank 1 &ndash; Grand Champion (Winner) &middot; ₹5,000 + 30M AI tokens of Fulminare Maximus for 3 months, Winner certificate, and an internship opportunity.&nbsp;&nbsp; ​Rank 2 &ndash; First Runner-Up &middot; ₹2,000 &mdash; 30M AI tokens of Fulminare Maximus for 3 months, First runner-up certificate, and an internship opportunity.&nbsp;&nbsp; ​Rank 3 &ndash; Second Runner-Up &middot; ₹1,000 &mdash; 30M AI tokens of Fulminare Maximus for 3 months and Second runner-up certificate.&nbsp;&nbsp; ​Rank 4&ndash;10 &ndash; Finalists &mdash; 30M AI tokens of Fulminare Maximus for 3 months each (TBD in-kind). &nbsp;&nbsp; ​Additional Participant Rewards&nbsp;&nbsp; ​$30,000 Tin Computer Credits &mdash; $ 300 in credits each for the first 100 eligible claimants (₹25,500 in-kind per person).&nbsp;&nbsp; ​$12,000 Fulminare Lumen Subscriptions &mdash; 1 month worth $8 with 1M AI tokens each for the first 1,500 claimants (₹680 in-kind per person).&nbsp;&nbsp; ​ Valid submissions qualify for a personalised participation certificate. Proposed . xyz domains for the top three are subject to sponsor confirmation and are separate from the cash pool. In-kind values are estimated at ₹85/USD. How to submit Paste one accessible project page or repository link into the Unstop submission form. Include the project name, selected problem statement, short description, technologies used, source code repository, working prototype or live demo, and a demo video. Test all links before submitting. Judging &middot; 100 points Innovation and originality &mdash; 25 Technical implementation &mdash; 20 Functionality and execution &mdash; 20 Relevance to the problem &mdash; 15 UI/UX and usability &mdash; 10 Presentation and demo &mdash; 10 Rules and updates Build individually during the announced development window. Pre-built projects and plagiarism are prohibited. You may use AI tools and open-source resources with appropriate disclosure and licensing. You retain ownership of your original work. Sponsor promotions, repository stars and third-party sponsor registrations are voluntary and do not affect eligibility, judging or certificates. The schedule, rules and prize details may change subject to Unstop&rsquo;s rules. We&rsquo;ll announce changes in the mandatory DevSprint WhatsApp group and on this listing. Organisers and privacy Onion Air organises DevSprint India with community support from DevHarbour. This independent educational event has no government or university affiliation. Onion Air certificates recognise participation or achievement and do not confer academic credit, professional licensing or guaranteed employment. Registration, evaluation and certificates are free. Participant data is used only for event administration, communication, evaluation and certificates. Sponsor marketing requires separate consent. For questions, grievances or privacy requests, contact the organisers through this listing.",
     "organizer": "DevHarbour",
     "venue": "Online",
     "mode": "Online",
@@ -1393,7 +1393,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.677035+00:00"
+    "discovered_at": "2027-01-01T23:04:40.319732+00:00"
   },
   {
     "id": "hackerearth:forge-2027",
@@ -1429,7 +1429,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:11.325133+00:00"
+    "discovered_at": "2027-01-01T23:04:44.235605+00:00"
   },
   {
     "id": "devpost:31134",
@@ -1463,7 +1463,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:10.372024+00:00"
+    "discovered_at": "2027-01-01T23:04:43.237233+00:00"
   },
   {
     "id": "hackerearth:contextcon-remember-everything",
@@ -1499,7 +1499,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:11.325114+00:00"
+    "discovered_at": "2027-01-01T23:04:44.235568+00:00"
   },
   {
     "id": "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2",
@@ -1535,7 +1535,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:11.325142+00:00"
+    "discovered_at": "2027-01-01T23:04:44.235618+00:00"
   },
   {
     "id": "hackerearth:google-operations-center-codequest-front-end-developer-specialist",
@@ -1571,7 +1571,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:11.325150+00:00"
+    "discovered_at": "2027-01-01T23:04:44.235626+00:00"
   },
   {
     "id": "hackerearth:tata-innfuze-2027",
@@ -1607,7 +1607,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:11.325160+00:00"
+    "discovered_at": "2027-01-01T23:04:44.235644+00:00"
   },
   {
     "id": "unstop:1905076",
@@ -1647,47 +1647,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": true,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.434830+00:00"
-  },
-  {
-    "id": "unstop:1906321",
-    "source": "Unstop",
-    "title": "Navonmesh 27",
-    "url": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
-    "description": "Navonmesh 2027 &nbsp;is a 24-hour National-Level Hackathon organized by Maharashtra Education Society&rsquo;s Institute of Management and Career Courses (IMCC), Pune (Autonomous). The hackathon aims to foster innovation, problem-solving, teamwork, and real-world application of technology among students across India. The event will be conducted in 3 rounds , starting with an online idea submission round , followed by a 24-hour on-ground hackathon , and concluding with a Grand Finale for shortlisted teams. Registration &amp; Fees Round 1 (Online Idea Submission): Entry Fee:No Fees&nbsp; Round 2 (On-Ground Hackathon &ndash; Shortlisted Teams Only): Participation Fee: ₹500 (exclusive applicable taxes) per team&nbsp; Fees once paid are non-refundable. Guidelines: Eligibility: Open to students from any college across India Participants must be currently enrolled students Inter-college teams are allowed Inter-specialization teams are allowed Participants must carry a valid college ID during the on-ground event Team Composition: Team size: Minimum 2 &ndash; Maximum 4 members Solo participation is not allowed A participant can be part of only one team Team members cannot be changed after Round 1 submission Development &amp; Tool Usage Guidelines: All code must be developed during the hackathon period. Pre-built or previously developed code is not allowed . Use of open-source libraries and AI tools is allowed , provided proper attribution is given and teams demonstrate understanding of their solution. On-Ground Facilities &amp; Logistics: During the on-ground hackathon, food, accommodation, internet connectivity, and charging points will be provided by the organizing institute. Participants are required to bring their own laptops and any other personal electrical or technical equipment needed for development. &nbsp;",
-    "organizer": "MES Institute of Management & Career Courses (IMCC), Pune",
-    "venue": "Online",
-    "mode": "Online",
-    "city": null,
-    "state": "online",
-    "country": null,
-    "start_date": "2027-01-01T09:00:00+05:30",
-    "end_date": "2027-02-27T18:00:00+05:30",
-    "registration_deadline": "2027-02-27T00:00:00+05:30",
-    "min_team_size": 2,
-    "max_team_size": 4,
-    "solo_allowed": false,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate",
-      "Management",
-      "Medical",
-      "Law",
-      "Arts, Commerce, Sciences & Others"
-    ],
-    "score": 65,
-    "matched_reasons": [
-      "🏢 **Maharashtra Proximity** (+25 pts) [Pune]",
-      "🌐 **Accessible Online Mode** (+15 pts)",
-      "🤖 **AI & Software Tracks** (+25 pts) [AI]"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": true,
-    "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.434528+00:00"
+    "discovered_at": "2027-01-01T23:04:37.048458+00:00"
   },
   {
     "id": "unstop:1906626",
@@ -1726,7 +1686,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.434431+00:00"
+    "discovered_at": "2027-01-01T23:04:37.048047+00:00"
   },
   {
     "id": "unstop:1906593",
@@ -1766,7 +1726,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.434656+00:00"
+    "discovered_at": "2027-01-01T23:04:37.048286+00:00"
   },
   {
     "id": "unstop:1909299",
@@ -1803,7 +1763,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.433105+00:00"
+    "discovered_at": "2027-01-01T23:04:37.046855+00:00"
   },
   {
     "id": "unstop:1909294",
@@ -1840,7 +1800,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.433153+00:00"
+    "discovered_at": "2027-01-01T23:04:37.046904+00:00"
   },
   {
     "id": "unstop:1909296",
@@ -1877,7 +1837,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.433200+00:00"
+    "discovered_at": "2027-01-01T23:04:37.046949+00:00"
   },
   {
     "id": "unstop:1909297",
@@ -1914,7 +1874,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.433247+00:00"
+    "discovered_at": "2027-01-01T23:04:37.046993+00:00"
   },
   {
     "id": "unstop:1883760",
@@ -1947,7 +1907,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.446682+00:00"
+    "discovered_at": "2027-01-01T23:04:38.961354+00:00"
   },
   {
     "id": "unstop:1879484",
@@ -1980,7 +1940,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.677305+00:00"
+    "discovered_at": "2027-01-01T23:04:40.320027+00:00"
   },
   {
     "id": "unstop:1899284",
@@ -2016,7 +1976,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.445924+00:00"
+    "discovered_at": "2027-01-01T23:04:38.960546+00:00"
   },
   {
     "id": "unstop:1896163",
@@ -2055,7 +2015,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.675957+00:00"
+    "discovered_at": "2027-01-01T23:04:40.318566+00:00"
   },
   {
     "id": "unstop:1895289",
@@ -2088,42 +2048,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.676113+00:00"
-  },
-  {
-    "id": "unstop:1877961",
-    "source": "Unstop",
-    "title": "Electroverse",
-    "url": "https://unstop.com/hackathons/electroverse-parsec-70-iit-dharwad-1877961",
-    "description": "Step into the world of electronics and hardware innovation at ELECTROVERSE, featuring three distinct tracks designed to challenge your engineering skills, creativity, and technical knowledge. CHIPATHON &ndash; Digital Design: Dive into digital hardware design, processor architecture, and RTL development. Challenge yourself to explore processor design and implementation using Verilog HDL. Participants will begin with a 7 day qualifing round after which the qualified participants compete on campus in round 2. Round 1 details will be shared on 3rd Jan.&nbsp; &nbsp;&nbsp; Focus Areas: RISC-V, Verilog HDL, Digital Logic and Computer Architecture. Team Size:&nbsp; 1 - 4&nbsp; LIVEWIRE &ndash; Analog Electronics: Explore the world of analog electronics and communication systems. Put your circuit design, signal processing, and electronics fundamentals to the test.Participation will begin with a qualifying quiz , through which teams will be shortlisted for the main event that will take place at the IIT Dharwad campus . Quiz will be conducted on 13th Jan (Subject to change). Focus Areas: Analog Circuits, Communication Systems and Signal Processing. Team Size: 1&nbsp;- 4&nbsp; BLINK_LED &ndash; Hands-on Hardware Workshop: An exclusive hands-on workshop for IIT Dharwad students, introducing participants to FPGA-based hardware development through the Vicharak Shrike Lite platform. Get practical exposure to embedded systems, programmable logic, and hardware-software interfacing. This workshop is exclusive to the students of IIT Dharwad. Qualifying quiz to be held on 22nd Jan (Subject to change). Focus Areas: FPGA Development, Embedded Systems and Hardware Interfacing. Team Size:&nbsp; 4&nbsp; Join the WhatsApp community for further discussions Community link: https://chat.whatsapp.com/I3HROMDddCt1RrqXtuEHdi",
-    "organizer": "IIT Dharwad",
-    "venue": "hybrid",
-    "mode": "In-Person",
-    "city": null,
-    "state": "hybrid",
-    "country": null,
-    "start_date": "2026-12-25T00:00:00+05:30",
-    "end_date": "2027-01-30T23:59:00+05:30",
-    "registration_deadline": "2027-01-02T23:59:00+05:30",
-    "min_team_size": 1,
-    "max_team_size": 4,
-    "solo_allowed": true,
-    "eligibility": "Undergraduate / Postgraduate & Engineering students",
-    "prize_pool": "Prizes & Certificates",
-    "tracks": [
-      "Engineering Students",
-      "Postgraduate",
-      "Undergraduate"
-    ],
-    "score": 50,
-    "matched_reasons": [
-      "🌐 **Accessible In-Person Mode** (+15 pts)",
-      "👤 **Solo Eligible (1 Member)** (+35 pts)"
-    ],
-    "is_nagpur_local": false,
-    "is_maharashtra": false,
-    "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.676679+00:00"
+    "discovered_at": "2027-01-01T23:04:40.318740+00:00"
   },
   {
     "id": "unstop:1868952",
@@ -2162,7 +2087,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.678622+00:00"
+    "discovered_at": "2027-01-01T23:04:40.321329+00:00"
   },
   {
     "id": "unstop:1896177",
@@ -2201,7 +2126,42 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.446735+00:00"
+    "discovered_at": "2027-01-01T23:04:38.961412+00:00"
+  },
+  {
+    "id": "unstop:1877961",
+    "source": "Unstop",
+    "title": "Electroverse",
+    "url": "https://unstop.com/hackathons/electroverse-parsec-70-iit-dharwad-1877961",
+    "description": "Step into the world of electronics and hardware innovation at ELECTROVERSE, featuring three distinct tracks designed to challenge your engineering skills, creativity, and technical knowledge. CHIPATHON &ndash; Digital Design: Dive into digital hardware design, processor architecture, and RTL development. Challenge yourself to explore processor design and implementation using Verilog HDL. Participants will begin with a 7 day qualifing round after which the qualified participants compete on campus in round 2. Round 1 details will be shared on 3rd Jan.&nbsp; &nbsp;&nbsp; Focus Areas: RISC-V, Verilog HDL, Digital Logic and Computer Architecture. Team Size:&nbsp; 1 - 4&nbsp; LIVEWIRE &ndash; Analog Electronics: Explore the world of analog electronics and communication systems. Put your circuit design, signal processing, and electronics fundamentals to the test.Participation will begin with a qualifying quiz , through which teams will be shortlisted for the main event that will take place at the IIT Dharwad campus . Quiz will be conducted on 13th Jan (Subject to change). Focus Areas: Analog Circuits, Communication Systems and Signal Processing. Team Size: 1&nbsp;- 4&nbsp; BLINK_LED &ndash; Hands-on Hardware Workshop: An exclusive hands-on workshop for IIT Dharwad students, introducing participants to FPGA-based hardware development through the Vicharak Shrike Lite platform. Get practical exposure to embedded systems, programmable logic, and hardware-software interfacing. This workshop is exclusive to the students of IIT Dharwad. Qualifying quiz to be held on 22nd Jan (Subject to change). Focus Areas: FPGA Development, Embedded Systems and Hardware Interfacing. Team Size:&nbsp; 4&nbsp; Join the WhatsApp community for further discussions Community link: https://chat.whatsapp.com/I3HROMDddCt1RrqXtuEHdi",
+    "organizer": "IIT Dharwad",
+    "venue": "hybrid",
+    "mode": "In-Person",
+    "city": null,
+    "state": "hybrid",
+    "country": null,
+    "start_date": "2026-12-25T00:00:00+05:30",
+    "end_date": "2027-01-30T23:59:00+05:30",
+    "registration_deadline": "2027-01-12T23:59:00+05:30",
+    "min_team_size": 1,
+    "max_team_size": 4,
+    "solo_allowed": true,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate"
+    ],
+    "score": 50,
+    "matched_reasons": [
+      "🌐 **Accessible In-Person Mode** (+15 pts)",
+      "👤 **Solo Eligible (1 Member)** (+35 pts)"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": false,
+    "is_active": true,
+    "discovered_at": "2027-01-01T23:04:40.319338+00:00"
   },
   {
     "id": "unstop:1909377",
@@ -2238,7 +2198,46 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.433707+00:00"
+    "discovered_at": "2027-01-01T23:04:37.047429+00:00"
+  },
+  {
+    "id": "unstop:1906321",
+    "source": "Unstop",
+    "title": "Navonmesh 2027",
+    "url": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
+    "description": "Navonmesh 2027 &nbsp;is a 24-hour National-Level Hackathon organized by Maharashtra Education Society&rsquo;s Institute of Management and Career Courses (IMCC), Pune (Autonomous). The hackathon aims to foster innovation, problem-solving, teamwork, and real-world application of technology among students across India. The event will be conducted in 3 rounds , starting with an online idea submission round , followed by a 24-hour on-ground hackathon , and concluding with a Grand Finale for shortlisted teams. Registration &amp; Fees Round 1 (Online Idea Submission): Entry Fee:No Fees&nbsp; Round 2 (On-Ground Hackathon &ndash; Shortlisted Teams Only): Participation Fee: ₹500 (exclusive applicable taxes) per team&nbsp; Fees once paid are non-refundable. Guidelines: Eligibility: Open to students from any college across India Participants must be currently enrolled students Inter-college teams are allowed Inter-specialization teams are allowed Participants must carry a valid college ID during the on-ground event Team Composition: Team size: Minimum 2 &ndash; Maximum 4 members Solo participation is not allowed A participant can be part of only one team Team members cannot be changed after Round 1 submission Development &amp; Tool Usage Guidelines: All code must be developed during the hackathon period. Pre-built or previously developed code is not allowed . Use of open-source libraries and AI tools is allowed , provided proper attribution is given and teams demonstrate understanding of their solution. On-Ground Facilities &amp; Logistics: During the on-ground hackathon, food, accommodation, internet connectivity, and charging points will be provided by the organizing institute. Participants are required to bring their own laptops and any other personal electrical or technical equipment needed for development. &nbsp;",
+    "organizer": "MES Institute of Management & Career Courses (IMCC), Pune",
+    "venue": "offline",
+    "mode": "In-Person",
+    "city": null,
+    "state": "offline",
+    "country": null,
+    "start_date": "2027-01-01T09:00:00+05:30",
+    "end_date": "2027-02-27T18:00:00+05:30",
+    "registration_deadline": "2027-01-23T23:59:30+05:30",
+    "min_team_size": 2,
+    "max_team_size": 4,
+    "solo_allowed": false,
+    "eligibility": "Undergraduate / Postgraduate & Engineering students",
+    "prize_pool": "Prizes & Certificates",
+    "tracks": [
+      "Engineering Students",
+      "Postgraduate",
+      "Undergraduate",
+      "Management",
+      "Medical",
+      "Law",
+      "Arts, Commerce, Sciences & Others"
+    ],
+    "score": 50,
+    "matched_reasons": [
+      "🏢 **Maharashtra Proximity** (+25 pts) [Pune]",
+      "🤖 **AI & Software Tracks** (+25 pts) [AI]"
+    ],
+    "is_nagpur_local": false,
+    "is_maharashtra": true,
+    "is_active": true,
+    "discovered_at": "2027-01-01T23:04:37.048150+00:00"
   },
   {
     "id": "unstop:1906319",
@@ -2271,7 +2270,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.436254+00:00"
+    "discovered_at": "2027-01-01T23:04:37.050014+00:00"
   },
   {
     "id": "unstop:1902670",
@@ -2304,7 +2303,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.445606+00:00"
+    "discovered_at": "2027-01-01T23:04:38.960217+00:00"
   },
   {
     "id": "unstop:1882664",
@@ -2343,7 +2342,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.435135+00:00"
+    "discovered_at": "2027-01-01T23:04:37.048793+00:00"
   },
   {
     "id": "unstop:1848744",
@@ -2382,7 +2381,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:07.679425+00:00"
+    "discovered_at": "2027-01-01T23:04:40.322139+00:00"
   },
   {
     "id": "unstop:1895527",
@@ -2417,7 +2416,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.433401+00:00"
+    "discovered_at": "2027-01-01T23:04:37.047128+00:00"
   },
   {
     "id": "unstop:1881869",
@@ -2456,7 +2455,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.444651+00:00"
+    "discovered_at": "2027-01-01T23:04:38.958786+00:00"
   },
   {
     "id": "unstop:1899209",
@@ -2491,7 +2490,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.445231+00:00"
+    "discovered_at": "2027-01-01T23:04:38.959848+00:00"
   },
   {
     "id": "unstop:1905339",
@@ -2526,7 +2525,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.436103+00:00"
+    "discovered_at": "2027-01-01T23:04:37.049853+00:00"
   },
   {
     "id": "unstop:1875905",
@@ -2561,7 +2560,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.444148+00:00"
+    "discovered_at": "2027-01-01T23:04:38.959655+00:00"
   },
   {
     "id": "unstop:1903911",
@@ -2598,7 +2597,7 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:05.433028+00:00"
+    "discovered_at": "2027-01-01T23:04:37.046771+00:00"
   },
   {
     "id": "unstop:1881319",
@@ -2637,6 +2636,6 @@
     "is_nagpur_local": false,
     "is_maharashtra": false,
     "is_active": true,
-    "discovered_at": "2027-01-01T17:51:06.444598+00:00"
+    "discovered_at": "2027-01-01T23:04:38.958726+00:00"
   }
 ]

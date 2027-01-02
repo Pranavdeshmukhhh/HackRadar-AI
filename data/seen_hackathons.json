@@ -7270,5 +7270,14 @@
     "last_notified": "2027-01-01T17:51:13.263249+00:00",
     "is_nagpur_local": false,
     "solo_allowed": false
+  },
+  "devpost:32320": {
+    "title": "Interloop AI Hackathon",
+    "url": "https://interloop-ai-hackathon.devpost.com/",
+    "score": 60,
+    "source": "Devpost",
+    "last_notified": "2027-01-02T04:18:57.175880+00:00",
+    "is_nagpur_local": false,
+    "solo_allowed": true
   }
 }
